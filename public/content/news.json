@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:46:17.967Z",
+  "updatedAt": "2026-11-29T20:13:52.776Z",
   "items": [
     {
       "id": "rss-f52ac37ca1f4",
@@ -8,13 +8,13 @@
       "lesson": "Separate But Equal: Homer Plessy and the Case That Upheld the Color Line — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=RpY_T5dYjgo",
-      "publishedAt": "2026-11-28T19:46:13.424Z",
+      "publishedAt": "2026-11-29T20:13:47.128Z",
       "expiresAt": "2026-12-08T21:13:33.822Z",
       "topicIds": [
         "history"
       ],
       "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/RpY_T5dYjgo/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCFdmNhZKUUpGsjrVH2zz25xqIxTw",
+      "imageUrl": "https://i.ytimg.com/vi/RpY_T5dYjgo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBuAvgoq9Mk1Jr83nAHs4EUZkE78g",
       "angles": [
         {
           "label": "Watch",
@@ -33,13 +33,13 @@
       "lesson": "The Fisk Jubilee Singers: Perform the Spirituals and Save Their University — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=ylD4zvvN79Y",
-      "publishedAt": "2026-11-28T19:45:13.424Z",
+      "publishedAt": "2026-11-29T20:12:47.128Z",
       "expiresAt": "2026-12-08T21:13:33.822Z",
       "topicIds": [
         "history"
       ],
       "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/ylD4zvvN79Y/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDp_0BLelO2LXZDBtphJ6YzcyVwYA",
+      "imageUrl": "https://i.ytimg.com/vi/ylD4zvvN79Y/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAsAV3zY_cu3x1ApqbEpqBWiS0k7A",
       "angles": [
         {
           "label": "Watch",
@@ -58,13 +58,13 @@
       "lesson": "The Tulsa Massacre | Black History in Two Minutes — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=vUA0Ez8NnfM",
-      "publishedAt": "2026-11-28T19:44:13.424Z",
+      "publishedAt": "2026-11-29T20:11:47.128Z",
       "expiresAt": "2026-12-08T21:13:33.822Z",
       "topicIds": [
         "history"
       ],
       "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/vUA0Ez8NnfM/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCH1M5qcn2TNr8H0ZiwtCvADBTgFw",
+      "imageUrl": "https://i.ytimg.com/vi/vUA0Ez8NnfM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqnfd4aTFmafNmENhOnyUdSayfVw",
       "angles": [
         {
           "label": "Watch",
@@ -73,6 +73,1504 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-dcd4b26ed27d",
+      "hook": "Ida B. Wells: Fearless Investigative Reporter of Southern Horrors",
+      "title": "Ida B. Wells: Fearless Investigative Reporter of Southern Horrors",
+      "lesson": "Ida B. Wells: Fearless Investigative Reporter of Southern Horrors — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=pEfLFpLlhqI",
+      "publishedAt": "2026-11-29T20:10:47.128Z",
+      "expiresAt": "2026-12-08T21:13:33.822Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/pEfLFpLlhqI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2j24xtTeRmx2c3j9rdj4SbQ7mEQ",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=pEfLFpLlhqI"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-83607e92130e",
+      "hook": "Black Feminist Organizations",
+      "title": "Black Feminist Organizations",
+      "lesson": "Black Feminist Organizations — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=OSTPOoOIC6o",
+      "publishedAt": "2026-11-29T20:09:47.128Z",
+      "expiresAt": "2026-12-08T21:13:33.822Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/OSTPOoOIC6o/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBuaJEgUbcqJYjPaWVznszWDQ7QQQ",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=OSTPOoOIC6o"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-549d9a350846",
+      "hook": "3pm ET, November 29 | The latest headlines from NPR",
+      "title": "3pm ET, November 29 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6c447ce2-ba36-4844-83ad-e2e15fd21ad0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6c447ce2-ba36-4844-83ad-e2e15fd21ad0&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-1500-long&p=500005&d=280&size=4586729",
+      "publishedAt": "2026-11-29T20:09:33.000Z",
+      "expiresAt": "2026-12-13T20:13:30.045Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6c447ce2-ba36-4844-83ad-e2e15fd21ad0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6c447ce2-ba36-4844-83ad-e2e15fd21ad0&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-1500-long&p=500005&d=280&size=4586729"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-ad8238271c0b",
+      "hook": "Black Power and the Birth of Black Studies",
+      "title": "Black Power and the Birth of Black Studies",
+      "lesson": "Black Power and the Birth of Black Studies — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=La3-IgfsE9E",
+      "publishedAt": "2026-11-29T20:08:47.128Z",
+      "expiresAt": "2026-12-08T21:13:33.822Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/La3-IgfsE9E/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzWtezBAJw0t2o4soJiOYKGWkIKw",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=La3-IgfsE9E"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-00c76ab1bce4",
+      "hook": "Brenda Travis",
+      "title": "Brenda Travis",
+      "lesson": "Brenda Travis — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=RUhiTbsrhKc",
+      "publishedAt": "2026-11-29T20:07:47.128Z",
+      "expiresAt": "2026-12-08T21:13:33.822Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/RUhiTbsrhKc/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZLbgwr7Y5r-xir6_vbX4HZdg84A",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=RUhiTbsrhKc"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-65416fa98580",
+      "hook": "Black Greek Letter Organizations",
+      "title": "Black Greek Letter Organizations",
+      "lesson": "Black Greek Letter Organizations — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=fmnpq_q29Bk",
+      "publishedAt": "2026-11-29T20:06:47.128Z",
+      "expiresAt": "2026-12-08T21:13:33.822Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/fmnpq_q29Bk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUbUIzKfUmEqeWolp2vcweeu-UUA",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=fmnpq_q29Bk"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-ae6b06cbaa09",
+      "hook": "Former colonel arrested for alleged atrocities during Guatemala’s…",
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "lesson": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:34:45.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f43a75863053",
+      "hook": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "lesson": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:34:45.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1922f6935e92",
+      "hook": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "lesson": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:32:45.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-a84d6a0ed89a",
+      "hook": "Forty-FINE! Kyla Pratt Has Fans Saying Black Doesn’t Crack After…",
+      "title": "Forty-FINE! Kyla Pratt Has Fans Saying Black Doesn’t Crack After Repping The ’80s Babies In Viral Video (WATCH)",
+      "lesson": "Kyla Pratt has the internet gushing over her timeless beauty and saying that her face card NEVER declined! After a video of her made rounds online, fans couldn’t stop pointing out how gorgeous she is. If there’s one thing the Roomies seem to agree on, it’s that Kyla is living proof that Black doesn’t crack, [...] The",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/kyla-pratt-fans-react-tiktok-video-80s-baby-aging-backwards-the-shade-room/",
+      "publishedAt": "2026-11-29T19:32:09.000Z",
+      "expiresAt": "2026-12-13T20:13:36.306Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/11/Kyla-Pratt-Has-Fans-Saying-Black-Doesnt-Crack-After-Showing-Off-Her-Timeless-Beauty-e1795979320807.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/kyla-pratt-fans-react-tiktok-video-80s-baby-aging-backwards-the-shade-room/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a6147f754e75",
+      "hook": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "lesson": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government with caretaker Prime Minister Benjamin Netanyahu after the two rivals met on Sunday for “businesslike” discussions. Al Jazeera’s Nour Odeh has the details. Subscribe to our channel: http://bit.ly/AJSubscribe",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/6673cbe6-0275-4e24-962e-b5110141c1bb/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T19:31:38.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/6673cbe6-0275-4e24-962e-b5110141c1bb/image.jpg?t=1795980691&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/6673cbe6-0275-4e24-962e-b5110141c1bb/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-413c23d4a266",
+      "hook": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "lesson": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:30:23.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-2452bf33d524",
+      "hook": "Over 1,000 migrants rescued off Greek coast",
+      "title": "Over 1,000 migrants rescued off Greek coast",
+      "lesson": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:25:44.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-6c44358e1a1d",
+      "hook": "Electric vehicles hitting Africa's roads | Across Africa",
+      "title": "Electric vehicles hitting Africa's roads | Across Africa",
+      "lesson": "Electric vehicles are taking off in East Africa, but much of the change is happening on two wheels. In Kenya and Uganda, motorbike taxi riders are switching from petrol to battery power. Malcolm Webb visits two electric motorbike assembly plants in Nairobi, Kenya. Riders can pay less upfront and swap batteries for a",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/a575ff40-0ee4-41cb-8a44-b51101400e41/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T19:25:43.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/a575ff40-0ee4-41cb-8a44-b51101400e41/image.jpg?t=1795980318&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/a575ff40-0ee4-41cb-8a44-b51101400e41/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-1101ff637fdd",
+      "hook": "Exit poll puts Spain’s conservatives and far right within reach of…",
+      "title": "Exit poll puts Spain’s conservatives and far right within reach of majority",
+      "lesson": "Socialist Prime Minister Pedro Sanchez's party projected to finish second.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:20:37.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1aedfbc7f49d",
+      "hook": "Over 1,000 migrants rescued off Greek coast",
+      "title": "Over 1,000 migrants rescued off Greek coast",
+      "lesson": "Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook: https://www.facebook.com/aljazeera Check our website: http://www.aljazeera.com/ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/ Download AJE Mobile App:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7272c9d9-0162-4978-9eff-b511013def62/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T19:17:43.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7272c9d9-0162-4978-9eff-b511013def62/image.jpg?t=1795979870&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7272c9d9-0162-4978-9eff-b511013def62/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b851916abebd",
+      "hook": "Saudi-led coalition urges Houthis to return to negotiations",
+      "title": "Saudi-led coalition urges Houthis to return to negotiations",
+      "lesson": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+      "publishedAt": "2026-11-29T19:14:13.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-ace861451509",
+      "hook": "Saudi-led coalition urges Houthis to return to negotiations",
+      "title": "Saudi-led coalition urges Houthis to return to negotiations",
+      "lesson": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis accept a UN-backed peace plan. He insists it is “not our war” while defending Saudi military intervention and rejecting Houthi control of territory along its southern border. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/9f2c6637-3417-42ec-b00b-b511013bcbbe/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T19:09:55.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/9f2c6637-3417-42ec-b00b-b511013bcbbe/image.jpg?t=1795979388&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/9f2c6637-3417-42ec-b00b-b511013bcbbe/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f130bee03593",
+      "hook": "2pm ET, November 29 | The latest headlines from NPR",
+      "title": "2pm ET, November 29 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/88af6551-ddd0-4ad2-b13e-66d256abfb05/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=88af6551-ddd0-4ad2-b13e-66d256abfb05&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-1400-long&p=500005&d=280&size=4586729",
+      "publishedAt": "2026-11-29T19:09:34.000Z",
+      "expiresAt": "2026-12-13T20:13:30.045Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/88af6551-ddd0-4ad2-b13e-66d256abfb05/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=88af6551-ddd0-4ad2-b13e-66d256abfb05&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-1400-long&p=500005&d=280&size=4586729"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-bcecd0b1d7ac",
+      "hook": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+      "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+      "lesson": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
+      "publishedAt": "2026-11-29T18:57:53.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-8105bd39d66c",
+      "hook": "Spain election results live: Exit polls project People’s Party win",
+      "title": "Spain election results live: Exit polls project People’s Party win",
+      "lesson": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+      "publishedAt": "2026-11-29T18:27:24.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f02e98cb2dfc",
+      "hook": "Megan Thee Stallion Serves Hot Girl Summer Vibes In Sizzling Bikini…",
+      "title": "Megan Thee Stallion Serves Hot Girl Summer Vibes In Sizzling Bikini & Fans Can’t Look Away (VIDEO)",
+      "lesson": "Megan Thee Stallion is giving fans another reason to stop scrolling, and let’s just say she knows exactly how to make an entrance! The rapper recently popped up on social media with a little something that has timelines buzzing, reminding everyone that confidence looks good on her.RELATED: Who Fake?! Megan Thee",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/megan-thee-stallion-brings-hot-girl-summer-bikini-fans-cant-look-away-video/",
+      "publishedAt": "2026-11-29T18:25:00.000Z",
+      "expiresAt": "2026-12-13T20:13:36.306Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/11/Megan-Thee-Stallion-Brings-Hot-Girl-Summer-To-Winter-With-Her-Body-Body-Body-And-Fans-Cant-Look-Away-VIDEO-.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/megan-thee-stallion-brings-hot-girl-summer-bikini-fans-cant-look-away-video/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ff580a61cf25",
+      "hook": "Hit by 3 cars in one year #comedy #standupcomedy #crowdworksunday",
+      "title": "Hit by 3 cars in one year #comedy #standupcomedy #crowdworksunday",
+      "lesson": "Hit by 3 cars in one year #comedy #standupcomedy #crowdworksunday",
+      "source": "Mojo Brookzz · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/WO4OcmuwXA0",
+      "publishedAt": "2026-11-29T18:12:50.000Z",
+      "expiresAt": "2026-12-13T20:13:50.359Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "yt-mojo-brookzz-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/WO4OcmuwXA0/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/WO4OcmuwXA0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@mojobrookzz"
+        }
+      ]
+    },
+    {
+      "id": "rss-d73bead946c7",
+      "hook": "1pm ET, November 29 | The latest headlines from NPR",
+      "title": "1pm ET, November 29 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0759009d-a65f-45a1-9f36-2b96be7a3aac/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=0759009d-a65f-45a1-9f36-2b96be7a3aac&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-1300-long&p=500005&d=280&size=4586729",
+      "publishedAt": "2026-11-29T18:09:29.000Z",
+      "expiresAt": "2026-12-13T20:13:30.045Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0759009d-a65f-45a1-9f36-2b96be7a3aac/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=0759009d-a65f-45a1-9f36-2b96be7a3aac&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-1300-long&p=500005&d=280&size=4586729"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-ee7a85563828",
+      "hook": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s…",
+      "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+      "lesson": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+      "publishedAt": "2026-11-29T18:08:22.000Z",
+      "expiresAt": "2026-12-02T20:13:29.594Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-033fbd50f69a",
+      "hook": "The Plot Thickens! Blueface Reacts To Chrisean Rock’s Pregnancy &…",
+      "title": "The Plot Thickens! Blueface Reacts To Chrisean Rock’s Pregnancy & Addresses Paternity Speculation (VIDEOS)",
+      "lesson": "Roommates, the plot continues to thicken following Chrisean Rock’s pregnancy announcement. Ever since Rock dropped her big baby news, folks online have been questioning whether Blueface is the father of her unborn child. Well, Blue has officially entered the chat, and he’s got a WHOLE lot to say!RELATED: Baby On",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/blueface-reacts-chrisean-rock-pregnancy-paternity-speculation-videos-shade-room/",
+      "publishedAt": "2026-11-29T17:49:36.000Z",
+      "expiresAt": "2026-12-13T20:13:36.306Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/11/Blueface-Reacts-To-Chrisean-Rocks-Pregnancy-Addresses-Paternity-Speculation.png?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/blueface-reacts-chrisean-rock-pregnancy-paternity-speculation-videos-shade-room/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d83d150f6eab",
+      "hook": "Joe Burrow breaks down all the ways he’s found success throwing the…",
+      "title": "Joe Burrow breaks down all the ways he’s found success throwing the football ✍️",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/XyOpdEMd-iU",
+      "publishedAt": "2026-11-29T17:48:14.000Z",
+      "expiresAt": "2026-12-13T20:13:52.047Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/XyOpdEMd-iU/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/XyOpdEMd-iU"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-3c94796f2a22",
+      "hook": "😅😅😅",
+      "title": "😅😅😅",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/zW_79djEMa4",
+      "publishedAt": "2026-11-29T17:30:03.000Z",
+      "expiresAt": "2026-12-13T20:13:52.047Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/zW_79djEMa4/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/zW_79djEMa4"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-195fa9ef446e",
+      "hook": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+      "lesson": "Israeli politician Moshe Feiglin vowed to build a Jewish temple on the site of Al-Aqsa Mosque in occupied East Jerusalem, after performing Jewish rituals there in violation of rules governing the site. Palestinian religious affairs officials say such rituals have become a daily occurrence under Israeli police",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/83122750-2a4c-44f5-96bd-b511011d17f5/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T17:18:07.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/83122750-2a4c-44f5-96bd-b511011d17f5/image.jpg?t=1795972682&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/83122750-2a4c-44f5-96bd-b511011d17f5/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-92abb40f1b11",
+      "hook": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+      "lesson": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his main rival Gadi Eisenkot as he tries to cling to power. Meanwhile settler pogroms sweep across the occupied West Bank. Al Jazeera’s Nada Qaddourah has the latest in Jerusalem Daily. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7181296f-758f-40bf-b154-b511011a7288/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T17:08:36.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7181296f-758f-40bf-b154-b511011a7288/image.jpg?t=1795972104&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7181296f-758f-40bf-b154-b511011a7288/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-8563d3171078",
+      "hook": "Study: GLP-1s may lead to higher breast density",
+      "title": "Study: GLP-1s may lead to higher breast density",
+      "lesson": "New research shows people taking GLP-1 drugs for weight loss may also see higher breast density in subsequent mammograms.⁠ ⁠ The study looked back at 107 women, ages 39-79, who had gotten mammograms before and after starting a regimen of GLP-1 drugs, like Wegovy or Zepbound. Breast density increased for 62.5% of",
+      "source": "NPR · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/qg0thZ0-CdQ",
+      "publishedAt": "2026-11-29T17:00:43.000Z",
+      "expiresAt": "2026-12-02T20:13:51.527Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "yt-npr-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/qg0thZ0-CdQ/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/qg0thZ0-CdQ"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@NPR"
+        }
+      ]
+    },
+    {
+      "id": "rss-cdd83c3b8d38",
+      "hook": "This detail 👏 (via @sloanemassie/TT, @warrenart/TT)",
+      "title": "This detail 👏 (via @sloanemassie/TT, @warrenart/TT)",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/xA5OxyNzyXI",
+      "publishedAt": "2026-11-29T16:50:04.000Z",
+      "expiresAt": "2026-12-13T20:13:52.047Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/xA5OxyNzyXI/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/xA5OxyNzyXI"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-b84b7879f87a",
+      "hook": "What voters in Madrid say they want from Spain’s election",
+      "title": "What voters in Madrid say they want from Spain’s election",
+      "lesson": "Early figures suggest a record turnout in Spain’s general election, where socialist Prime Minister Pedro Sanchez is fighting to stay in power after eight years. Here’s what people queuing at a polling station in Madrid have been saying about what they want from the election. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/d6a75cb9-1f3a-48c4-9177-b5110114e41e/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T16:48:15.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/d6a75cb9-1f3a-48c4-9177-b5110114e41e/image.jpg?t=1795970890&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/d6a75cb9-1f3a-48c4-9177-b5110114e41e/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b40f1f78e163",
+      "hook": "The stock-market warning signs just beneath the surface of last…",
+      "title": "The stock-market warning signs just beneath the surface of last week’s rebound",
+      "lesson": "The stock-market warning signs just beneath the surface of last week’s rebound",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-29T16:18:25.000Z",
+      "expiresAt": "2026-12-02T20:13:36.948Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-3a86eb43414a",
+      "hook": "Eisenkot and Netanyahu unlikely to form Israeli unity government,…",
+      "title": "Eisenkot and Netanyahu unlikely to form Israeli unity government, analyst says",
+      "lesson": "Israel's prime minister-designate, Gadi Eisenkot, says he remains committed to his bloc. He's also downplayed the prospects of a unity government. Eisenkot has met with Benjamin Netanyahu, Israel’s caretaker Prime Minister, at the Defence Ministry headquarters. Netanyahu earlier proposed a unity government, offering",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/5bc80bd7-1d05-4563-a835-b511010ad7b1/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-11-29T16:12:08.000Z",
+      "expiresAt": "2026-12-02T20:13:29.814Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/5bc80bd7-1d05-4563-a835-b511010ad7b1/image.jpg?t=1795968694&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/5bc80bd7-1d05-4563-a835-b511010ad7b1/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ea01996cdfd0",
+      "hook": "Iyanla Vanvant: A Man Can Call Me UGLY To My Face … And I’ll Still…",
+      "title": "Iyanla Vanvant: A Man Can Call Me UGLY To My Face … And I’ll Still DATE HIM!!",
+      "lesson": "CALL HER ‘UGLY’ AND SHE’LL STILL DATE YOU—CALL HER ‘FAT’ AND YOU’RE PACKING YOUR BAGS?! IYANLA VANZANT LEAVES SCOTT EVANS SPEECHLESS WITH WILD DATING CONFESSION! Hold onto your healing crystals and grab a glass of water, because life coach legend Iyanla Vanzant just dropped a dating confession so unfiltered it left",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/iyanla-vanvant-a-man-can-call-me-ugly-to-my-face-and-ill-still-date-him/",
+      "publishedAt": "2026-11-29T16:10:09.000Z",
+      "expiresAt": "2026-12-13T20:13:36.445Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/iyanla-vanvant-a-man-can-call-me-ugly-to-my-face-and-ill-still-date-him/"
+        }
+      ]
+    },
+    {
+      "id": "rss-31f50b2aa037",
+      "hook": "Kate Middleton Tells The ONE THING That’s Helping Her Through Cancer…",
+      "title": "Kate Middleton Tells The ONE THING That’s Helping Her Through Cancer Treatments!",
+      "lesson": "The post Kate Middleton Tells The ONE THING That’s Helping Her Through Cancer Treatments! appeared first on Media Take Out",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/kate-middleton-tells-the-one-thing-thats-helping-her-through-cancer-treatments/",
+      "publishedAt": "2026-11-29T16:04:43.000Z",
+      "expiresAt": "2026-12-13T20:13:36.445Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/kate-middleton-tells-the-one-thing-thats-helping-her-through-cancer-treatments/"
+        }
+      ]
+    },
+    {
+      "id": "rss-dc6b91c8bd4c",
+      "hook": "Meghan Markle Gives The SECRET To Hosting The Perfect Holiday Party!",
+      "title": "Meghan Markle Gives The SECRET To Hosting The Perfect Holiday Party!",
+      "lesson": "The post Meghan Markle Gives The SECRET To Hosting The Perfect Holiday Party! appeared first on Media Take Out .",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/meghan-markle-gives-the-secret-to-hosting-the-perfect-holiday-party/",
+      "publishedAt": "2026-11-29T16:02:50.000Z",
+      "expiresAt": "2026-12-13T20:13:36.445Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/meghan-markle-gives-the-secret-to-hosting-the-perfect-holiday-party/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ede0a1bf26c1",
+      "hook": "Seattle San Fran Preview: No Brock Purdy as 49ers look to keep 1st…",
+      "title": "Seattle San Fran Preview: No Brock Purdy as 49ers look to keep 1st in NFC West over JSN and Seahawks",
+      "lesson": "Pivot Family! hit the button to SUBSCRIBE HERE: https://www.youtube.com/channel/UCUnxiP7q4RDDyeioZFZLnXA?sub_confirmation=1 GET MERCH HERE: https://www.pivotpodcast.com FOLLOW THE PIVOT PODCAST: INSTAGRAM | https://instagram.com/thepivot TWITTER | https://twitter.com/thepivot TIKTOK | https://tiktok.com/@thepivot",
+      "source": "The Pivot Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=oOiEJxxBlqY",
+      "publishedAt": "2026-11-29T16:00:15.000Z",
+      "expiresAt": "2026-12-13T20:13:47.581Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot",
+      "imageUrl": "https://i4.ytimg.com/vi/oOiEJxxBlqY/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=oOiEJxxBlqY"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-460aca9d8300",
+      "hook": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+      "lesson": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T15:50:48.000Z",
+      "expiresAt": "2026-12-02T20:13:30.995Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbc5/live/f8f7a8c0-ebee-11f1-a13d-afbe46c7013a.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1b26df7fcfef",
+      "hook": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "lesson": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "expiresAt": "2026-12-13T20:13:37.297Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    },
+    {
+      "id": "rss-004c5ffb4a32",
+      "hook": "Economic calendar: It’s a big week for job-market data",
+      "title": "Economic calendar: It’s a big week for job-market data",
+      "lesson": "Economic calendar: It’s a big week for job-market data",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-29T14:37:47.000Z",
+      "expiresAt": "2026-12-02T20:13:36.948Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-4f07bc3fbd48",
+      "hook": "A stock-market bottom may be forming. The Fed remains a wild card.",
+      "title": "A stock-market bottom may be forming. The Fed remains a wild card.",
+      "lesson": "A stock-market bottom may be forming. The Fed remains a wild card.",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-29T14:08:58.000Z",
+      "expiresAt": "2026-12-02T20:13:36.948Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-58fecf799201",
+      "hook": "Education secretary says curriculum shake-up will help teenagers…",
+      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+      "lesson": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T13:38:36.000Z",
+      "expiresAt": "2026-12-02T20:13:30.995Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5225/live/e1674410-ebe7-11f1-8b3e-2f7fe53d3e04.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-33a323a23da3",
+      "hook": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+      "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+      "lesson": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+      "publishedAt": "2026-11-29T13:06:18.000Z",
+      "expiresAt": "2026-12-02T20:13:29.982Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6053857",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress"
+        }
+      ]
+    },
+    {
+      "id": "rss-0de5ff93eba6",
+      "hook": "5 ways states could expand voting access after Democrats' election gains",
+      "title": "5 ways states could expand voting access after Democrats' election gains",
+      "lesson": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "expiresAt": "2026-12-02T20:13:29.982Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2F3d%2Fdbc590ce4f35b9e39ac3b4cfaa35%2Fgettyimages-2302892630.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats"
+        }
+      ]
+    },
+    {
+      "id": "rss-4042289dd6d1",
+      "hook": "Spaniards vote in contentious election that could see far-right gains",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "lesson": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+      "publishedAt": "2026-11-29T09:38:16.000Z",
+      "expiresAt": "2026-12-02T20:13:29.982Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+        }
+      ]
+    },
+    {
+      "id": "rss-60eea3dc505c",
+      "hook": "The economics of podcasting and NPR+",
+      "title": "The economics of podcasting and NPR+",
+      "lesson": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work? Today, we’re sharing a bonus episode from our friends at NPR’s Planet Money . It’s a look under the hood of our subscriptions business: unpacking where the money goes and how our",
+      "source": "NPR Politics Podcast",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/e1cf59e7-5ef8-4656-8146-96d0d2fd792f/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=e1cf59e7-5ef8-4656-8146-96d0d2fd792f&feed=iDPaKWvZ&t=podcast&e=nx-s1-6049135&p=510310&d=1381&size=22107996",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "expiresAt": "2026-12-02T20:13:30.261Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics-podcast",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F80%2Fc9%2F54e03c6f4f9aa301da0bfc74d740%2F95a356f4-387b-4cca-a414-c2abe01f4ae0.png",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/e1cf59e7-5ef8-4656-8146-96d0d2fd792f/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=e1cf59e7-5ef8-4656-8146-96d0d2fd792f&feed=iDPaKWvZ&t=podcast&e=nx-s1-6049135&p=510310&d=1381&size=22107996"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/510310/npr-politics-podcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-68be0ed3d077",
+      "hook": "Teens in Spain are backing the far right. Machismo is fueling the fire",
+      "title": "Teens in Spain are backing the far right. Machismo is fueling the fire",
+      "lesson": "They live in one of the most progressive countries in Europe—and they aren’t old enough to vote. So why are teenage boys in Spain backing a far-right, anti-feminist party they can’t vote for? NPR’s Miguel Macias takes us straight to the battleground where a decade of progressivism meets a resurging machismo movement:",
+      "source": "Up First",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/590f6142-9887-4aad-ad8a-11c9fac51537/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=590f6142-9887-4aad-ad8a-11c9fac51537&feed=HMwRVgVt&t=podcast&e=nx-s1-6053985&p=510318&d=1630&size=26082390",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "expiresAt": "2026-12-02T20:13:30.336Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-up-first",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3635x2045+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2Ffb%2F98c629da42198216d37a6c14169f%2F4f583d7b-c13c-4699-bbf1-b6da0fafdcb1.png",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/590f6142-9887-4aad-ad8a-11c9fac51537/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=590f6142-9887-4aad-ad8a-11c9fac51537&feed=HMwRVgVt&t=podcast&e=nx-s1-6053985&p=510318&d=1630&size=26082390"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/510318/up-first"
+        }
+      ]
+    },
+    {
+      "id": "rss-44be69e77d21",
+      "hook": "What a night for La Primera 😈",
+      "title": "What a night for La Primera 😈",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/1Uc7W6trwus",
+      "publishedAt": "2026-11-29T05:28:45.000Z",
+      "expiresAt": "2026-12-13T20:13:52.047Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/1Uc7W6trwus/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/1Uc7W6trwus"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-d40766901032",
+      "hook": "Coach Golesh is fired up after winning the Iron Bowl 🔥",
+      "title": "Coach Golesh is fired up after winning the Iron Bowl 🔥",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/gQssjX2y298",
+      "publishedAt": "2026-11-29T04:41:28.000Z",
+      "expiresAt": "2026-12-13T20:13:52.047Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/gQssjX2y298/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/gQssjX2y298"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-4290f626f57a",
+      "hook": "The scenes after Auburn upset No. 6 Alabama",
+      "title": "The scenes after Auburn upset No. 6 Alabama",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/xPWZd3sTGrQ",
+      "publishedAt": "2026-11-29T04:35:19.000Z",
+      "expiresAt": "2026-12-13T20:13:52.047Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/xPWZd3sTGrQ/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/xPWZd3sTGrQ"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-1b2a9215ae80",
+      "hook": "Christian gets ARRESTED IN CAMPUS for THIS",
+      "title": "Christian gets ARRESTED IN CAMPUS for THIS",
+      "lesson": "Christian gets ARRESTED IN CAMPUS for THIS",
+      "source": "Ruslan KD · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/sEZ6zdjQfKc",
+      "publishedAt": "2026-11-29T03:02:08.000Z",
+      "expiresAt": "2026-12-13T20:13:48.281Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "yt-ruslan-kd-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/sEZ6zdjQfKc/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/sEZ6zdjQfKc"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@RuslanKD"
+        }
+      ]
+    },
+    {
+      "id": "rss-60da63bcd9d6",
+      "hook": "Dallas Cowboys worst loss in franchise history? Joe Milton &…",
+      "title": "Dallas Cowboys worst loss in franchise history? Joe Milton & Philadelphia Eagles spoil Turkey Day",
+      "lesson": "Pivot Family! hit the button to SUBSCRIBE HERE: https://www.youtube.com/channel/UCUnxiP7q4RDDyeioZFZLnXA?sub_confirmation=1 GET MERCH HERE: https://www.pivotpodcast.com FOLLOW THE PIVOT PODCAST: INSTAGRAM | https://instagram.com/thepivot TWITTER | https://twitter.com/thepivot TIKTOK | https://tiktok.com/@thepivot",
+      "source": "The Pivot Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=zRuWKjpDGFw",
+      "publishedAt": "2026-11-29T02:30:04.000Z",
+      "expiresAt": "2026-12-13T20:13:47.581Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot",
+      "imageUrl": "https://i3.ytimg.com/vi/zRuWKjpDGFw/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=zRuWKjpDGFw"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-95349f5a40dd",
+      "hook": "Y’all Heard Her! Stella Parton Says 2026 Soul Train Awards Tribute…",
+      "title": "Y’all Heard Her! Stella Parton Says 2026 Soul Train Awards Tribute To Her Sister Dolly Parton Was “One For The Books”",
+      "lesson": "Three months after Dolly Parton passed away, the 2026 BET Soul Train Awards presented a tribute that the internet can’t stop yapping about! Parton died in August at age 80 following a brief cancer battle. On Friday (Nov. 27), country singers like Mickey Guyton and Brittney Spencer had their mics ON and the crowd",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/dolly-parton-sister-stella-parton-reacts-2026-soul-train-awards-tribute-mickey-guyton-brittney-spencer/",
+      "publishedAt": "2026-11-29T02:03:48.000Z",
+      "expiresAt": "2026-12-13T20:13:36.306Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/11/Dolly-Parton-Sister-Stella-Parton-Reacts-2026-Soul-Train-Awards-Tribute-Mickey-Guyton-Brittney-Spencer-e1795916687581.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/dolly-parton-sister-stella-parton-reacts-2026-soul-train-awards-tribute-mickey-guyton-brittney-spencer/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b1bd287f2a51",
+      "hook": "Nvidia Shares Reverse Gains After Huang's Return",
+      "title": "Nvidia Shares Reverse Gains After Huang's Return",
+      "lesson": "Analysts reassessed Nvidia after Jensen Huang returned as CEO, with Bernstein and Melius upgrading the stock and Wedbush maintaining an Outperform rating; Baird kept a Neutral rating while adding a bullish note. Firms cited renewed confidence in Huang's leadership but warned that governance questions, export controls",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-11-28-0800/technology-nvidia-shares-reverse-gains-after-huangs-return",
+      "publishedAt": "2026-11-29T01:13:13.000Z",
+      "expiresAt": "2026-12-02T20:13:29.362Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-11-28-0800/technology-nvidia-shares-reverse-gains-after-huangs-return"
+        }
+      ]
+    },
+    {
+      "id": "rss-527fa084572f",
+      "hook": "'Fast Money' traders react to Nvidia shares retreating from Monday rally",
+      "title": "'Fast Money' traders react to Nvidia shares retreating from Monday rally",
+      "lesson": "The 'Fast Money' traders react to Nvidia shares retreating from Monday rally.",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-11-28-0800/technology-fast-money-traders-react-nvidia-shares-retreating-monday-rally",
+      "publishedAt": "2026-11-29T01:13:13.000Z",
+      "expiresAt": "2026-12-02T20:13:29.362Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-11-28-0800/technology-fast-money-traders-react-nvidia-shares-retreating-monday-rally"
+        }
+      ]
+    },
+    {
+      "id": "rss-cbdfa327fdbc",
+      "hook": "Nvidia Shares Fall in Premarket Trading Again",
+      "title": "Nvidia Shares Fall in Premarket Trading Again",
+      "lesson": "The chipmaker's stock has been falling, even after skyrocketing on Monday following CEO Jensen Huang's reinstatement.",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-11-28-0800/technology-nvidia-shares-fall-premarket-trading-again",
+      "publishedAt": "2026-11-29T01:13:13.000Z",
+      "expiresAt": "2026-12-02T20:13:29.362Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-11-28-0800/technology-nvidia-shares-fall-premarket-trading-again"
+        }
+      ]
+    },
+    {
+      "id": "rss-d2a7b901f954",
+      "hook": "Sean Taylor 19 years ago, Ryan Clark, Bart Scott and Torrey Smith…",
+      "title": "Sean Taylor 19 years ago, Ryan Clark, Bart Scott and Torrey Smith remember stories of legend",
+      "lesson": "Pivot Family! hit the button to SUBSCRIBE HERE: https://www.youtube.com/channel/UCUnxiP7q4RDDyeioZFZLnXA?sub_confirmation=1 GET MERCH HERE: https://www.pivotpodcast.com FOLLOW THE PIVOT PODCAST: INSTAGRAM | https://instagram.com/thepivot TWITTER | https://twitter.com/thepivot TIKTOK | https://tiktok.com/@thepivot",
+      "source": "The Pivot Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=bueCKClt5_s",
+      "publishedAt": "2026-11-29T00:00:05.000Z",
+      "expiresAt": "2026-12-13T20:13:47.581Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot",
+      "imageUrl": "https://i3.ytimg.com/vi/bueCKClt5_s/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=bueCKClt5_s"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-61803412fba0",
+      "hook": "Ryan Clark on Antonio Brown's Hall of Fame case: if character…",
+      "title": "Ryan Clark on Antonio Brown's Hall of Fame case: if character counts, so does Aaron Rodgers'",
+      "lesson": "Ryan Clark on Antonio Brown and the Hall of Fame: \"What they're going to try to hold against Antonio Brown should not be held against Antonio Brown. And if it's going to be about the character that you display, then it should be held against Aaron Rodgers as well.\" Full NFL Wild Turkey Day episode on the channel. #NFL",
+      "source": "The Pivot Podcast · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/xkKBI6TWi_I",
+      "publishedAt": "2026-11-28T23:00:17.000Z",
+      "expiresAt": "2026-12-13T20:13:47.581Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/xkKBI6TWi_I/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/xkKBI6TWi_I"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-0b01b74e3798",
+      "hook": "AI Is Already Better Than the Median Economist",
+      "title": "AI Is Already Better Than the Median Economist",
+      "lesson": "AI Is Already Better Than the Median Economist",
+      "source": "Dwarkesh Patel · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/gN_3rAJqd2E",
+      "publishedAt": "2026-11-28T20:59:27.000Z",
+      "expiresAt": "2026-12-13T20:13:42.445Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "current-events"
+      ],
+      "feedId": "yt-dwarkesh-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/gN_3rAJqd2E/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/gN_3rAJqd2E"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@DwarkeshPatel"
+        }
+      ]
+    },
+    {
+      "id": "rss-22ec09c3be2b",
+      "hook": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "lesson": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "expiresAt": "2026-12-13T20:13:37.297Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7c7040188d6e",
+      "hook": "Torrey Smith outraged, \"Buffalo spent $2 billion to build a house…",
+      "title": "Torrey Smith outraged, \"Buffalo spent $2 billion to build a house with no roof\" talking Bills Chiefs",
+      "lesson": "Torrey Smith on Bills vs. Chiefs: \"Buffalo spent $2 billion to build a house with no roof. And it robbed us of the opportunity of watching one of the best quarterback duels we could have ever seen.\" Full NFL Wild Turkey Day episode on the channel. #NFL #Bills #TorreySmith",
+      "source": "The Pivot Podcast · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/iqZrJjxgJVc",
+      "publishedAt": "2026-11-28T20:00:24.000Z",
+      "expiresAt": "2026-12-13T20:13:47.581Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/iqZrJjxgJVc/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/iqZrJjxgJVc"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
         }
       ]
     },
@@ -99,131 +1597,6 @@
         {
           "label": "Show page",
           "url": "https://www.aljazeera.com/podcasts/news-updates/"
-        }
-      ]
-    },
-    {
-      "id": "rss-dcd4b26ed27d",
-      "hook": "Ida B. Wells: Fearless Investigative Reporter of Southern Horrors",
-      "title": "Ida B. Wells: Fearless Investigative Reporter of Southern Horrors",
-      "lesson": "Ida B. Wells: Fearless Investigative Reporter of Southern Horrors — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=pEfLFpLlhqI",
-      "publishedAt": "2026-11-28T19:43:13.424Z",
-      "expiresAt": "2026-12-08T21:13:33.822Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/pEfLFpLlhqI/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBTqRmGsek6pfSri0MbHXZBvv4uLg",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=pEfLFpLlhqI"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-83607e92130e",
-      "hook": "Black Feminist Organizations",
-      "title": "Black Feminist Organizations",
-      "lesson": "Black Feminist Organizations — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=OSTPOoOIC6o",
-      "publishedAt": "2026-11-28T19:42:13.424Z",
-      "expiresAt": "2026-12-08T21:13:33.822Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/OSTPOoOIC6o/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCnq29mdS1EE9_qpOQzWpLd_gDd2Q",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=OSTPOoOIC6o"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-ad8238271c0b",
-      "hook": "Black Power and the Birth of Black Studies",
-      "title": "Black Power and the Birth of Black Studies",
-      "lesson": "Black Power and the Birth of Black Studies — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=La3-IgfsE9E",
-      "publishedAt": "2026-11-28T19:41:13.424Z",
-      "expiresAt": "2026-12-08T21:13:33.822Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/La3-IgfsE9E/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDrMS1uM62_X9mpjzENO-Cjb-AGqQ",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=La3-IgfsE9E"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-00c76ab1bce4",
-      "hook": "Brenda Travis",
-      "title": "Brenda Travis",
-      "lesson": "Brenda Travis — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=RUhiTbsrhKc",
-      "publishedAt": "2026-11-28T19:40:13.424Z",
-      "expiresAt": "2026-12-08T21:13:33.822Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/RUhiTbsrhKc/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCjrJYajL1Nh5xoFlX12n2yqsu1nQ",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=RUhiTbsrhKc"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-65416fa98580",
-      "hook": "Black Greek Letter Organizations",
-      "title": "Black Greek Letter Organizations",
-      "lesson": "Black Greek Letter Organizations — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=fmnpq_q29Bk",
-      "publishedAt": "2026-11-28T19:39:13.424Z",
-      "expiresAt": "2026-12-08T21:13:33.822Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/fmnpq_q29Bk/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDqgyL_Uo9mZJuHBCRV3iTUdv_O3Q",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=fmnpq_q29Bk"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
         }
       ]
     },
@@ -1459,6 +2832,29 @@
         {
           "label": "Show page",
           "url": "https://www.c-span.org/"
+        }
+      ]
+    },
+    {
+      "id": "rss-aab6f9eeaa27",
+      "hook": "datasette-charts-pie 0.1a0",
+      "title": "datasette-charts-pie 0.1a0",
+      "lesson": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "expiresAt": "2026-12-13T20:13:39.090Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "imageUrl": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
         }
       ]
     },
@@ -3193,7 +4589,7 @@
       "source": "CNBC · Finance",
       "sourceUrl": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
       "publishedAt": "2026-11-27T13:29:43.000Z",
-      "expiresAt": "2026-11-28T21:26:11.995Z",
+      "expiresAt": "2026-12-02T20:13:37.159Z",
       "topicIds": [
         "finance",
         "current-events"
@@ -3589,7 +4985,7 @@
       "id": "rss-dedc1f6a204f",
       "hook": "DeepMind’s New AI Just Changed The AI Race",
       "title": "DeepMind’s New AI Just Changed The AI Race",
-      "lesson": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Sources: - https://x.com/PromptLLM/status/2124894800654504419 -",
+      "lesson": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper:",
       "source": "Two Minute Papers",
       "sourceUrl": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "publishedAt": "2026-11-27T08:42:30.000Z",
@@ -6334,32 +7730,6 @@
       ]
     },
     {
-      "id": "rss-cddff3d25359",
-      "hook": "Nigeria’s president pledges to restore security at Borno rally",
-      "title": "Nigeria’s president pledges to restore security at Borno rally",
-      "lesson": "Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook: https://www.facebook.com/aljazeera Check our website: http://www.aljazeera.com/ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/ Download AJE Mobile App:",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/0a16a384-e429-4268-bb66-b50d015f02b7/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T21:18:10.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/0a16a384-e429-4268-bb66-b50d015f02b7/image.jpg?t=1795641486&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/0a16a384-e429-4268-bb66-b50d015f02b7/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
-        }
-      ]
-    },
-    {
       "id": "rss-4fc00a35d7f6",
       "hook": "4pm ET, November 25 | The latest headlines from NPR",
       "title": "4pm ET, November 25 | The latest headlines from NPR",
@@ -6384,48 +7754,6 @@
       ]
     },
     {
-      "id": "rss-7ffdf313cc56",
-      "hook": "Winter rains threaten 1,000 Gaza shelter sites, councils warn",
-      "title": "Winter rains threaten 1,000 Gaza shelter sites, councils warn",
-      "lesson": "About 200,000 tents need replacing, Gaza’s municipalities say, as the EU urges Israel to reopen all crossings.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn?traffic_source=rss",
-      "publishedAt": "2026-11-25T21:03:51.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-d20920fa8b3a",
-      "hook": "Dow closes higher after big comeback; S&P 500, Nasdaq fall but end…",
-      "title": "Dow closes higher after big comeback; S&P 500, Nasdaq fall but end well off lows",
-      "lesson": "Dow closes higher after big comeback; S&P 500, Nasdaq fall but end well off lows",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=3e0785ac-4ee8-482e-96ea-bb9b37898ccd&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T21:02:45.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e0785ac-4ee8-482e-96ea-bb9b37898ccd&mod=mw_rss_bulletins"
-        }
-      ]
-    },
-    {
       "id": "rss-3e5963343de6",
       "hook": "Federal Judge RIPS ICE officials a new one, and finds them in…",
       "title": "Federal Judge RIPS ICE officials a new one, and finds them in contempt of court!",
@@ -6433,7 +7761,7 @@
       "source": "Legal AF · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/lXeydFThuYg",
       "publishedAt": "2026-11-25T21:00:33.000Z",
-      "expiresAt": "2026-11-28T21:26:29.874Z",
+      "expiresAt": "2026-12-02T20:13:52.771Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -6448,27 +7776,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@LegalAFMTN"
-        }
-      ]
-    },
-    {
-      "id": "rss-c401f6cb2891",
-      "hook": "US Education Department probes Virginia schools after sexual abuse…",
-      "title": "US Education Department probes Virginia schools after sexual abuse scandal",
-      "lesson": "Virginia schools face scrutiny after revelations of abuse and widespread failures in mandatory staff background checks.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/25/us-education-department-probes-virginia-schools-after-sexual-abuse-scandal?traffic_source=rss",
-      "publishedAt": "2026-11-25T20:52:32.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/news/2026/11/25/us-education-department-probes-virginia-schools-after-sexual-abuse-scandal?traffic_source=rss"
         }
       ]
     },
@@ -6490,74 +7797,6 @@
         {
           "label": "Full story",
           "url": "https://theshaderoom.com/saucy-santana-sharing-thoughts-yung-miami-jt-reuniting-city-girls-video/"
-        }
-      ]
-    },
-    {
-      "id": "rss-c80a6018e394",
-      "hook": "Baby Aliyah steals the show during Australian Senate debate",
-      "title": "Baby Aliyah steals the show during Australian Senate debate",
-      "lesson": "Australian Senator Fatima Payman addressed the Senate with her six-month-old daughter, Aliyah, in her arms",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/25/baby-aliyah-steals-the-show-during-australian-senate-debate?traffic_source=rss",
-      "publishedAt": "2026-11-25T20:42:41.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/baby-aliyah-steals-the-show-during-australian-senate-debate?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-4abd57dc02e5",
-      "hook": "Nvidia heading for first ‘death cross’ since March 2025 as the stock…",
-      "title": "Nvidia heading for first ‘death cross’ since March 2025 as the stock struggles",
-      "lesson": "Nvidia heading for first ‘death cross’ since March 2025 as the stock struggles",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=792b6c57-7eb1-45a0-9bf0-d84258507eea&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T20:42:10.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=792b6c57-7eb1-45a0-9bf0-d84258507eea&mod=mw_rss_bulletins"
-        }
-      ]
-    },
-    {
-      "id": "rss-633e8f6c7f32",
-      "hook": "Baby Aliyah steals the show during Australian Senate debate",
-      "title": "Baby Aliyah steals the show during Australian Senate debate",
-      "lesson": "Australian Senator Fatima Payman addressed the Senate with her six-month-old daughter, Aliyah, in her arms while seeking support for amendments to online safety reforms. Fellow senator Lidia Thorpe couldn't resist engaging the little one in a game of peekaboo. Subscribe to our channel: http://bit.ly/AJSubscribe Follow",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/2d171c92-a41d-4f97-8e6f-b50d0154e2f8/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T20:41:13.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/2d171c92-a41d-4f97-8e6f-b50d0154e2f8/image.jpg?t=1795639270&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/2d171c92-a41d-4f97-8e6f-b50d0154e2f8/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
         }
       ]
     },
@@ -6639,48 +7878,6 @@
       ]
     },
     {
-      "id": "rss-7ebe47e5147e",
-      "hook": "What’s behind Europe’s protests?",
-      "title": "What’s behind Europe’s protests?",
-      "lesson": "Increase in protests and industrial disputes across EU and UK.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/11/25/whats-behind-europes-protests?traffic_source=rss",
-      "publishedAt": "2026-11-25T20:30:22.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/11/25/whats-behind-europes-protests?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-098efdcda996",
-      "hook": "Netanyahu says corruption trial ‘must end’ as court suggests…",
-      "title": "Netanyahu says corruption trial ‘must end’ as court suggests dropping case",
-      "lesson": "The judges' recommendations came as Israel's longest-serving prime minister fights for his political survival.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case?traffic_source=rss",
-      "publishedAt": "2026-11-25T20:29:22.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case?traffic_source=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-fbe47ff0b8a4",
       "hook": "Live Stream! (Nick Fuentes Explodes On Tucker Carlson, Jubilee…",
       "title": "Live Stream! (Nick Fuentes Explodes On Tucker Carlson, Jubilee Debate, Dave Ramsey, )",
@@ -6714,7 +7911,7 @@
       "source": "C-SPAN · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/OTvWWNBJh8c",
       "publishedAt": "2026-11-25T20:21:38.000Z",
-      "expiresAt": "2026-11-28T21:26:28.474Z",
+      "expiresAt": "2026-12-02T20:13:50.675Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -6729,70 +7926,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@CSPAN"
-        }
-      ]
-    },
-    {
-      "id": "rss-26a007e23874",
-      "hook": "Trump Admin Officials Praise Stephen Miller Over Iowa Lead Azide…",
-      "title": "Trump Admin Officials Praise Stephen Miller Over Iowa Lead Azide Detonation",
-      "lesson": "Trump administration officials are praising White House Chief of Staff Stephen Miller for coordinating the federal response to the controlled detonation of roughly 5 tons of unstable lead azide at the Iowa Army Ammunition Plant on Wednesday. The U.S. Army detonated 68 drums containing more than 9,700 pounds in net",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/environment-trump-admin-officials-praise-stephen-miller-over-iowa-lead-azide-detonation",
-      "publishedAt": "2026-11-25T20:21:30.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/environment-trump-admin-officials-praise-stephen-miller-over-iowa-lead-azide-detonation"
-        }
-      ]
-    },
-    {
-      "id": "rss-604db75b6785",
-      "hook": "EPA monitors detect no lead after Iowa detonation, Zeldin tells CNN",
-      "title": "EPA monitors detect no lead after Iowa detonation, Zeldin tells CNN",
-      "lesson": "Environmental Protection Agency air monitors have detected no lead more than half an hour after the controlled detonation of unstable lead azide at the Iowa Army Ammunition Plant, EPA Administrator Lee Zeldin told CNN on Wednesday. Zeldin called the early readings \"an extraordinarily good sign,\" while cautioning that",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/environment-epa-monitors-detect-no-lead-after-iowa-detonation-zeldin-tells-cnn",
-      "publishedAt": "2026-11-25T20:21:30.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "imageUrl": "https://img.allsides.com/sites/default/files/a5e05961-3a41-4dd8-93f4-c4060f6b74f4-media.webp",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/environment-epa-monitors-detect-no-lead-after-iowa-detonation-zeldin-tells-cnn"
-        }
-      ]
-    },
-    {
-      "id": "rss-5fda1d82a4d4",
-      "hook": "The impact of Iowa lead detonation on water and soil, and how far it…",
-      "title": "The impact of Iowa lead detonation on water and soil, and how far it will spread",
-      "lesson": "State officials, environmental groups and residents have raised alarms over the Army's detonation of a cache of degraded lead explosives in an Iowa ammunition plant Wednesday — a move that could send a plume of hazardous chemicals into the air as far as 100 miles from the blast site. The detonation went forward",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/environment-impact-iowa-lead-detonation-water-and-soil-and-how-far-it-will-spread",
-      "publishedAt": "2026-11-25T20:21:30.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/environment-impact-iowa-lead-detonation-water-and-soil-and-how-far-it-will-spread"
         }
       ]
     },
@@ -6814,48 +7947,6 @@
         {
           "label": "Full story",
           "url": "https://theshaderoom.com/whew-chile-princess-love-goes-off-after-allegedly-finding-ray-j-with-celina-powell-inside-of-her-home-video/"
-        }
-      ]
-    },
-    {
-      "id": "rss-1d6a6b74aacd",
-      "hook": "Army detonates nearly 5 tons of lead azide at Iowa ammunition plant",
-      "title": "Army detonates nearly 5 tons of lead azide at Iowa ammunition plant",
-      "lesson": "After multiple delays and a federal court intervention, the U.S. Army has detonated nearly five tons of degraded lead azide at its ammunition plant in Middletown, Iowa. Two explosions could be heard in the vicinity of the site at around 9 a.m. local time (10 a.m. ET), according to a video",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/environment-army-detonates-nearly-5-tons-lead-azide-iowa-ammunition-plant",
-      "publishedAt": "2026-11-25T20:15:05.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/environment-army-detonates-nearly-5-tons-lead-azide-iowa-ammunition-plant"
-        }
-      ]
-    },
-    {
-      "id": "rss-8d4257fc285e",
-      "hook": "Migrant wrongly deported by Trump leaves US for Spain",
-      "title": "Migrant wrongly deported by Trump leaves US for Spain",
-      "lesson": "Kilmar Abrego Garcia has arrived in Spain with his wife after a 20-month legal battle with the Trump administration.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/25/migrant-wrongly-deported-by-trump-leaves-us-for-spain?traffic_source=rss",
-      "publishedAt": "2026-11-25T20:14:28.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/migrant-wrongly-deported-by-trump-leaves-us-for-spain?traffic_source=rss"
         }
       ]
     },
@@ -6884,32 +7975,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@espn"
-        }
-      ]
-    },
-    {
-      "id": "rss-1333c48f491f",
-      "hook": "Kilmar Abrego Garcia self-deports to Spain",
-      "title": "Kilmar Abrego Garcia self-deports to Spain",
-      "lesson": "Kilmar Abrego Garcia has self-deported to Spain. The Salvadoran immigrant became a symbol of the Trump administration’s immigration crackdown after he was wrongfully deported and then brought back to the U.S. last year.⁠ ⁠ The details of Abrego Garcia’s voluntary departure are unclear, but it comes after months of",
-      "source": "NPR · Shorts",
-      "sourceUrl": "https://www.youtube.com/shorts/V_IRp_699VI",
-      "publishedAt": "2026-11-25T20:10:38.000Z",
-      "expiresAt": "2026-11-28T21:26:28.853Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "yt-npr-shorts",
-      "imageUrl": "https://i3.ytimg.com/vi/V_IRp_699VI/hqdefault.jpg",
-      "angles": [
-        {
-          "label": "Watch Short",
-          "url": "https://www.youtube.com/shorts/V_IRp_699VI"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@NPR"
         }
       ]
     },
@@ -6962,27 +8027,6 @@
         {
           "label": "Show page",
           "url": "https://www.npr.org/podcasts/500005/npr-news-now"
-        }
-      ]
-    },
-    {
-      "id": "rss-390403e00fd3",
-      "hook": "Dow up 200 points, S&P 500 and Nasdaq pare back losses as stocks…",
-      "title": "Dow up 200 points, S&P 500 and Nasdaq pare back losses as stocks bounce off lows",
-      "lesson": "Dow up 200 points, S&P 500 and Nasdaq pare back losses as stocks bounce off lows",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=8729df74-1dfa-472b-a24a-3dbbd60045df&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T20:07:30.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=8729df74-1dfa-472b-a24a-3dbbd60045df&mod=mw_rss_bulletins"
         }
       ]
     },
@@ -7071,7 +8115,7 @@
       "source": "NPR Politics Podcast",
       "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/ebf9175b-dc3f-4424-a6f0-f8613f4c22cb/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=ebf9175b-dc3f-4424-a6f0-f8613f4c22cb&feed=iDPaKWvZ&t=podcast&e=nx-s1-6052460&p=510310&d=1344&size=21504879",
       "publishedAt": "2026-11-25T20:00:01.000Z",
-      "expiresAt": "2026-11-28T21:26:04.953Z",
+      "expiresAt": "2026-12-02T20:13:30.261Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -7086,53 +8130,6 @@
         {
           "label": "Show page",
           "url": "https://www.npr.org/podcasts/510310/npr-politics-podcast"
-        }
-      ]
-    },
-    {
-      "id": "rss-5cb157fc8bf2",
-      "hook": "Elderly man with Alzheimer’s rescued after 11 days in Amazon jungle",
-      "title": "Elderly man with Alzheimer’s rescued after 11 days in Amazon jungle",
-      "lesson": "A 74-year-old man with Alzheimer's has been found alive after missing for 11 days in Brazil's Amazon rainforest. Park rangers managed to find him by clues he left behind and the scent of his urine. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook:",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/4bead5cb-ec23-4d23-b9ec-b50d0148dd3a/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T19:57:32.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/4bead5cb-ec23-4d23-b9ec-b50d0148dd3a/image.jpg?t=1795636644&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/4bead5cb-ec23-4d23-b9ec-b50d0148dd3a/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
-        }
-      ]
-    },
-    {
-      "id": "rss-e326211640bb",
-      "hook": "Elderly man with Alzheimer’s rescued after 11 days in Amazon jungle",
-      "title": "Elderly man with Alzheimer’s rescued after 11 days in Amazon jungle",
-      "lesson": "A 74-year-old man with Alzheimer's has been found alive after missing for 11 days in Brazil's Amazon rainforest.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_man-with-alzheimers-rescued-after-11-days-in-amazon-251126?traffic_source=rss",
-      "publishedAt": "2026-11-25T19:57:08.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_man-with-alzheimers-rescued-after-11-days-in-amazon-251126?traffic_source=rss"
         }
       ]
     },
@@ -7159,27 +8156,6 @@
       ]
     },
     {
-      "id": "rss-392a6b9bf963",
-      "hook": "Fed says inflation hasn’t gotten any better ahead of key December…",
-      "title": "Fed says inflation hasn’t gotten any better ahead of key December vote on rates",
-      "lesson": "Fed says inflation hasn’t gotten any better ahead of key December vote on rates",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1a90f8-948c-4f54-b8df-e4b29931f037&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T19:49:47.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1a90f8-948c-4f54-b8df-e4b29931f037&mod=mw_rss_bulletins"
-        }
-      ]
-    },
-    {
       "id": "rss-011ec0d91b45",
       "hook": "Anthropic’s Dario Amodei calls accusations of surrendering human…",
       "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
@@ -7198,74 +8174,6 @@
         {
           "label": "Full story",
           "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f843026c7c3a",
-      "hook": "US Army declares Iowa lead azide detonation ‘tremendously successful’",
-      "title": "US Army declares Iowa lead azide detonation ‘tremendously successful’",
-      "lesson": "Army hails Iowa's lead azide disposal operation as some experts warn of potentially hidden toxins.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/25/us-army-declares-iowa-lead-azide-detonation-tremendously-successful?traffic_source=rss",
-      "publishedAt": "2026-11-25T19:41:49.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/news/2026/11/25/us-army-declares-iowa-lead-azide-detonation-tremendously-successful?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-956a6d5cf193",
-      "hook": "Dozens killed in Egypt vehicle fire",
-      "title": "Dozens killed in Egypt vehicle fire",
-      "lesson": "At least 30 have been ⁠killed and ⁠15 injured when a vehicle carrying ‌petroleum products caught fire in Egypt.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_dozens-killed-in-egypt-vehicle-fire-251126?traffic_source=rss",
-      "publishedAt": "2026-11-25T19:41:14.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_dozens-killed-in-egypt-vehicle-fire-251126?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-74211b7ee552",
-      "hook": "Dozens killed in Egypt vehicle fire",
-      "title": "Dozens killed in Egypt vehicle fire",
-      "lesson": "At least 30 have been ⁠killed and ⁠15 injured when a vehicle carrying ‌petroleum products overturned and caught fire on a major ⁠ring road ⁠in Egypt, the ⁠health ministry said. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook:",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/250112c0-adcb-418f-bb96-b50d01434b26/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T19:37:11.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/250112c0-adcb-418f-bb96-b50d01434b26/image.jpg?t=1795635426&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/250112c0-adcb-418f-bb96-b50d01434b26/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
         }
       ]
     },
@@ -7297,28 +8205,6 @@
       ]
     },
     {
-      "id": "rss-0517ab547ea3",
-      "hook": "FDA to Expand Prescription Drug Testing After ProPublica Revealed…",
-      "title": "FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns",
-      "lesson": "The post FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns appeared first on ProPublica .",
-      "source": "ProPublica",
-      "sourceUrl": "https://www.propublica.org/article/fda-prescription-generic-medication-testing",
-      "publishedAt": "2026-11-25T19:30:00.000Z",
-      "expiresAt": "2026-11-28T21:26:05.722Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "propublica",
-      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/11/20261125-Thilesen-FDA-Testing_DSC5742.jpg?w=1149",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.propublica.org/article/fda-prescription-generic-medication-testing"
-        }
-      ]
-    },
-    {
       "id": "rss-30cdbdd800d0",
       "hook": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through…",
       "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
@@ -7341,75 +8227,24 @@
       ]
     },
     {
-      "id": "rss-7700f3ca9e20",
-      "hook": "Bellingham’s wondergoal sparks Zidane comparisons",
-      "title": "Bellingham’s wondergoal sparks Zidane comparisons",
-      "lesson": "Jude Bellingham’s spectacular goal in Real Madrid’s 5-1 thrashing of PSV has prompted comparisons with club legend.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/25/bellinghams-wondergoal-sparks-zidane-comparisons?traffic_source=rss",
-      "publishedAt": "2026-11-25T19:27:56.000Z",
-      "expiresAt": "2026-11-28T21:26:04.236Z",
+      "id": "rss-0517ab547ea3",
+      "hook": "FDA to Expand Prescription Drug Testing After ProPublica Revealed…",
+      "title": "FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns",
+      "lesson": "The post FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns appeared first on ProPublica .",
+      "source": "ProPublica",
+      "sourceUrl": "https://www.propublica.org/article/fda-prescription-generic-medication-testing",
+      "publishedAt": "2026-11-25T19:30:00.000Z",
+      "expiresAt": "2026-12-02T20:13:30.801Z",
       "topicIds": [
-        "current-events",
-        "politics"
+        "politics",
+        "current-events"
       ],
-      "feedId": "al-jazeera",
+      "feedId": "propublica",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/11/20261125-Thilesen-FDA-Testing_DSC5742.jpg?w=1149",
       "angles": [
         {
           "label": "Full story",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/bellinghams-wondergoal-sparks-zidane-comparisons?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-8d388829348b",
-      "hook": "Bellingham’s wondergoal sparks Zidane comparisons",
-      "title": "Bellingham’s wondergoal sparks Zidane comparisons",
-      "lesson": "Jude Bellingham’s spectacular goal in Real Madrid’s 5-1 thrashing of PSV has prompted comparisons with club legend Zinedine Zidane. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook: https://www.facebook.com/aljazeera Check our website:",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/153840a9-a96b-474c-840c-b50d01405110/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T19:26:23.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/153840a9-a96b-474c-840c-b50d01405110/image.jpg?t=1795634782&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/153840a9-a96b-474c-840c-b50d01405110/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
-        }
-      ]
-    },
-    {
-      "id": "rss-30de5c0e3703",
-      "hook": "Ukrainian laser downs Russian jet-powered drone in world first",
-      "title": "Ukrainian laser downs Russian jet-powered drone in world first",
-      "lesson": "Ukraine says that its Blysk laser system has intercepted a Russian jet-powered drone in combat for the first time. The development marks a significant milestone for experimental air-defence technology. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/5896e43c-5a09-4197-b77f-b50d013ce144/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T19:13:49.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/5896e43c-5a09-4197-b77f-b50d013ce144/image.jpg?t=1795634024&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/5896e43c-5a09-4197-b77f-b50d013ce144/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+          "url": "https://www.propublica.org/article/fda-prescription-generic-medication-testing"
         }
       ]
     },
@@ -7473,7 +8308,7 @@
       "source": "NPR Podcasts · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/6zC2lo_wNHI",
       "publishedAt": "2026-11-25T19:00:06.000Z",
-      "expiresAt": "2026-11-28T21:26:28.686Z",
+      "expiresAt": "2026-12-02T20:13:50.942Z",
       "topicIds": [
         "current-events",
         "politics"
@@ -7541,28 +8376,6 @@
       ]
     },
     {
-      "id": "rss-7dc776a64e23",
-      "hook": "Farage helps launch new campaign against the UK rejoining the EU",
-      "title": "Farage helps launch new campaign against the UK rejoining the EU",
-      "lesson": "The Reform UK leader reunites with businessman Arron Banks in support of the Keep Britain Out campaign.",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmewv071817po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T18:42:44.000Z",
-      "expiresAt": "2026-11-28T21:26:05.930Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6774/live/900d4c00-e8f8-11f1-99b6-a35a62fa4264.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/cmewv071817po?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-90ca95dde29e",
       "hook": "Vance and his son serve Thanksgiving lunch to troops",
       "title": "Vance and his son serve Thanksgiving lunch to troops",
@@ -7570,7 +8383,7 @@
       "source": "C-SPAN · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/HKaDDdxOCjY",
       "publishedAt": "2026-11-25T18:38:35.000Z",
-      "expiresAt": "2026-11-28T21:26:28.474Z",
+      "expiresAt": "2026-12-02T20:13:50.675Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -7596,7 +8409,7 @@
       "source": "C-SPAN · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/m9re5KUb7Cs",
       "publishedAt": "2026-11-25T18:30:14.000Z",
-      "expiresAt": "2026-11-28T21:26:28.474Z",
+      "expiresAt": "2026-12-02T20:13:50.675Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -7611,32 +8424,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@CSPAN"
-        }
-      ]
-    },
-    {
-      "id": "rss-9223246aa438",
-      "hook": "China space mission sends Pakistan’s first astronaut to orbit",
-      "title": "China space mission sends Pakistan’s first astronaut to orbit",
-      "lesson": "Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook: https://www.facebook.com/aljazeera Check our website: http://www.aljazeera.com/ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/ Download AJE Mobile App:",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/468817e4-0eff-4ff5-a90b-b50d012e8400/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T18:21:50.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/468817e4-0eff-4ff5-a90b-b50d012e8400/image.jpg?t=1795630887&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/468817e4-0eff-4ff5-a90b-b50d012e8400/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
         }
       ]
     },
@@ -7781,7 +8568,7 @@
       "source": "Legal AF · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/NrwSyP3rAJs",
       "publishedAt": "2026-11-25T18:00:26.000Z",
-      "expiresAt": "2026-11-28T21:26:29.874Z",
+      "expiresAt": "2026-12-02T20:13:52.771Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -7796,27 +8583,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@LegalAFMTN"
-        }
-      ]
-    },
-    {
-      "id": "rss-24b385109a4b",
-      "hook": "This Thanksgiving: Celebrating a peaceful election",
-      "title": "This Thanksgiving: Celebrating a peaceful election",
-      "lesson": "Too often we fail to celebrate things that don’t happen. Even when people work their butts off to achieve this. Perhaps now is time to celebrate the peacefulness of the election we had this month. And the honoring of the",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/blog/thanksgiving-celebrating-peaceful-election",
-      "publishedAt": "2026-11-25T17:58:03.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/blog/thanksgiving-celebrating-peaceful-election"
         }
       ]
     },
@@ -7849,7 +8615,7 @@
       "source": "C-SPAN · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/ClUqVSc2NvQ",
       "publishedAt": "2026-11-25T17:55:39.000Z",
-      "expiresAt": "2026-11-28T21:26:28.474Z",
+      "expiresAt": "2026-12-02T20:13:50.675Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -7885,27 +8651,6 @@
         {
           "label": "Full story",
           "url": "https://www.xxlmag.com/ilovemakonnen-grocery-store-job/"
-        }
-      ]
-    },
-    {
-      "id": "rss-2af6e31b6f16",
-      "hook": "Why this stock-market selloff will probably get worse before it gets…",
-      "title": "Why this stock-market selloff will probably get worse before it gets better",
-      "lesson": "Why this stock-market selloff will probably get worse before it gets better",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=37d5b1a0-e24e-4ef0-b107-915f97d852fb&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T17:44:50.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=37d5b1a0-e24e-4ef0-b107-915f97d852fb&mod=mw_rss_bulletins"
         }
       ]
     },
@@ -7953,54 +8698,6 @@
       ]
     },
     {
-      "id": "rss-fb9e9ebfa2aa",
-      "hook": "Group of Senate Democrats push to add freshman to leadership",
-      "title": "Group of Senate Democrats push to add freshman to leadership",
-      "lesson": "Several Democratic senators have been signaling this move, saying the party needs to acknowledge the diverse class of incoming freshman that catapulted the party to victory in",
-      "source": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen",
-      "publishedAt": "2026-11-25T17:30:47.000Z",
-      "expiresAt": "2026-11-28T21:26:04.736Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "npr-politics",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5890x3927+0+0/resize/5890x3927!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F3b%2F29bab78c4dbabe5ff0b0354fe457%2Fgettyimages-2184408117.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen"
-        }
-      ]
-    },
-    {
-      "id": "rss-9f0c69c47a4f",
-      "hook": "Trump pardons turkeys Freedom and Feathers, touts White House…",
-      "title": "Trump pardons turkeys Freedom and Feathers, touts White House construction projects",
-      "lesson": "Ahead of the Thanksgiving holiday, President Trump pardoned two turkeys from West Virginia — Freedom and Feathers — at the White House this week. The president said the two large white birds, both born in July, weighed a combined 82 pounds. The president used the event to also show off various construction projects",
-      "source": "NPR · Shorts",
-      "sourceUrl": "https://www.youtube.com/shorts/UAgb7tE7iGE",
-      "publishedAt": "2026-11-25T17:30:33.000Z",
-      "expiresAt": "2026-11-28T21:26:28.853Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "yt-npr-shorts",
-      "imageUrl": "https://i2.ytimg.com/vi/UAgb7tE7iGE/hqdefault.jpg",
-      "angles": [
-        {
-          "label": "Watch Short",
-          "url": "https://www.youtube.com/shorts/UAgb7tE7iGE"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@NPR"
-        }
-      ]
-    },
-    {
       "id": "rss-ca0eb70cc644",
       "hook": "Prediction markets push OpenAI IPO expectations later into 2027",
       "title": "Prediction markets push OpenAI IPO expectations later into 2027",
@@ -8008,7 +8705,7 @@
       "source": "CNBC · Finance",
       "sourceUrl": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
       "publishedAt": "2026-11-25T17:08:03.000Z",
-      "expiresAt": "2026-11-28T21:26:11.995Z",
+      "expiresAt": "2026-12-02T20:13:37.159Z",
       "topicIds": [
         "finance",
         "current-events"
@@ -8018,32 +8715,6 @@
         {
           "label": "Full story",
           "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-c5ed85dabdff",
-      "hook": "Maduro turns 64 behind bars, son leads celebrations in Caracas",
-      "title": "Maduro turns 64 behind bars, son leads celebrations in Caracas",
-      "lesson": "Nicolas Maduro’s son led birthday celebrations in Caracas as the detained former Venezuelan president turned 64 in a federal detention facility in the United States. The lawmaker relayed a message from his father urging supporters to remain united. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X :",
-      "source": "Al Jazeera News Feed",
-      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/9d135f8c-fc10-4ef1-978d-b50d01187c8a/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
-      "publishedAt": "2026-11-25T17:01:21.000Z",
-      "expiresAt": "2026-11-28T21:26:04.616Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "al-jazeera-news-feed",
-      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/9d135f8c-fc10-4ef1-978d-b50d01187c8a/image.jpg?t=1795626075&size=Large",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/9d135f8c-fc10-4ef1-978d-b50d01187c8a/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.aljazeera.com/podcasts/news-updates/"
         }
       ]
     },
@@ -8096,28 +8767,6 @@
       ]
     },
     {
-      "id": "rss-03ce1f7d811a",
-      "hook": "Badenoch challenges Burnham over university fees for EU students",
-      "title": "Badenoch challenges Burnham over university fees for EU students",
-      "lesson": "The PM says EU students paying the same as British students is the European position and \"won't be put on the table\".",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw4gn8lxj5r1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T16:46:17.000Z",
-      "expiresAt": "2026-11-28T21:26:05.930Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74c8/live/27d45290-e8ef-11f1-8808-1d4222955d7e.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn8lxj5r1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-5fc93f25cfac",
       "hook": "School Day | Make a day do anything with ChatGPT (Official)",
       "title": "School Day | Make a day do anything with ChatGPT (Official)",
@@ -8140,49 +8789,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@OpenAI"
-        }
-      ]
-    },
-    {
-      "id": "rss-a3cb2d20c27c",
-      "hook": "EU offers UK fresh deal on 'Made in Europe' scheme",
-      "title": "EU offers UK fresh deal on 'Made in Europe' scheme",
-      "lesson": "The draft proposal could see the UK join the scheme without having to increase import taxes on Chinese cars.",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c50md8x9gdgro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T16:45:09.000Z",
-      "expiresAt": "2026-11-28T21:26:05.930Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22a9/live/f650dee0-e8d1-11f1-99b6-a35a62fa4264.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/c50md8x9gdgro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-d862e1bffa4f",
-      "hook": "Nvidia’s stock is giving back more than half of Monday’s rally",
-      "title": "Nvidia’s stock is giving back more than half of Monday’s rally",
-      "lesson": "Nvidia’s stock is giving back more than half of Monday’s rally",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7bec7d-3ade-46f3-91a7-da9946c220a4&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T16:37:37.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7bec7d-3ade-46f3-91a7-da9946c220a4&mod=mw_rss_bulletins"
         }
       ]
     },
@@ -8245,32 +8851,6 @@
         {
           "label": "Full story",
           "url": "https://mediatakeout.com/shanunie-oneil-marriage-in-trouble-after-podcast-w-husband/"
-        }
-      ]
-    },
-    {
-      "id": "rss-e7b6197cc548",
-      "hook": "Experts offer tips to keeping your holiday spread safe to eat",
-      "title": "Experts offer tips to keeping your holiday spread safe to eat",
-      "lesson": "As Americans gather to celebrate Thanksgiving, experts recommend following a few key food-safety tips to keep foodborne illness away from your holiday table.⁠ ⁠ First, keep a clean kitchen. Wash your hands before preparing food. Clean and sanitize surfaces and cutting boards. And make sure to keep raw meats separate",
-      "source": "NPR · Shorts",
-      "sourceUrl": "https://www.youtube.com/shorts/ZeDGLptavvo",
-      "publishedAt": "2026-11-25T16:00:40.000Z",
-      "expiresAt": "2026-11-28T21:26:28.853Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "yt-npr-shorts",
-      "imageUrl": "https://i3.ytimg.com/vi/ZeDGLptavvo/hqdefault.jpg",
-      "angles": [
-        {
-          "label": "Watch Short",
-          "url": "https://www.youtube.com/shorts/ZeDGLptavvo"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@NPR"
         }
       ]
     },
@@ -8344,7 +8924,7 @@
       "source": "NPR Podcasts · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/kpHJuEJc9k0",
       "publishedAt": "2026-11-25T15:30:18.000Z",
-      "expiresAt": "2026-11-28T21:26:28.686Z",
+      "expiresAt": "2026-12-02T20:13:50.942Z",
       "topicIds": [
         "current-events",
         "politics"
@@ -8370,7 +8950,7 @@
       "source": "ProPublica",
       "sourceUrl": "https://www.propublica.org/article/smithsonian-white-house-plans-pingree",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "expiresAt": "2026-11-28T21:26:05.722Z",
+      "expiresAt": "2026-12-02T20:13:30.801Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -8385,49 +8965,6 @@
       ]
     },
     {
-      "id": "rss-202dd96b6bc0",
-      "hook": "No 10 does not rule out inviting back influencer at centre of video row",
-      "title": "No 10 does not rule out inviting back influencer at centre of video row",
-      "lesson": "It comes after Kemi Badenoch called on the PM to apologise for allowing an \"obscene\" video to be recorded outside Number 10.",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cx987j6e26elo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T14:41:27.000Z",
-      "expiresAt": "2026-11-28T21:26:05.930Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/986a/live/d5127130-e8e0-11f1-99b6-a35a62fa4264.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/cx987j6e26elo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-492605079177",
-      "hook": "Dow, S&P 500 and Nasdaq open with sharp losses",
-      "title": "Dow, S&P 500 and Nasdaq open with sharp losses",
-      "lesson": "Dow, S&P 500 and Nasdaq open with sharp losses",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=2f92d12e-9193-4dc2-a798-8d5314a27384&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T14:30:47.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2f92d12e-9193-4dc2-a798-8d5314a27384&mod=mw_rss_bulletins"
-        }
-      ]
-    },
-    {
       "id": "rss-3269e2405cb3",
       "hook": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about…",
       "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
@@ -8435,7 +8972,7 @@
       "source": "CNBC · Finance",
       "sourceUrl": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
       "publishedAt": "2026-11-25T14:29:00.000Z",
-      "expiresAt": "2026-11-28T21:26:11.995Z",
+      "expiresAt": "2026-12-02T20:13:37.159Z",
       "topicIds": [
         "finance",
         "current-events"
@@ -8476,91 +9013,6 @@
       ]
     },
     {
-      "id": "rss-41b282d0201c",
-      "hook": "Jensen Huang Returns",
-      "title": "Jensen Huang Returns",
-      "lesson": "The prodigal son of one of the world’s largest companies returns. In his first all hands since his reinstatement as CEO of Nvidia, Jensen Huang apologized to his employees and noted he is in therapy for over an hour each day. What more can a man",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/blog/jesen-huang-returns",
-      "publishedAt": "2026-11-25T14:25:50.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/blog/jesen-huang-returns"
-        }
-      ]
-    },
-    {
-      "id": "rss-acc64ef077eb",
-      "hook": "Pentagon Delays Patriot Missile Shipments to Ukraine, Zelenskyy Says",
-      "title": "Pentagon Delays Patriot Missile Shipments to Ukraine, Zelenskyy Says",
-      "lesson": "Ukrainian President Volodymyr Zelenskyy said on Tuesday the United States had delayed the delivery of Patriot missiles. \"It is deeply troubling when, amid all the discussions about how to end the war, Starshield works one moment and faces restrictions the next, while missiles for Patriot systems are not only becoming",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/ukraine-war-pentagon-delays-patriot-missile-shipments-ukraine-zelenskyy-says",
-      "publishedAt": "2026-11-25T14:19:37.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/ukraine-war-pentagon-delays-patriot-missile-shipments-ukraine-zelenskyy-says"
-        }
-      ]
-    },
-    {
-      "id": "rss-1d21ea6ed73f",
-      "hook": "Hungary Adopts Wealth Tax as Europe Targets Growing Inequality",
-      "title": "Hungary Adopts Wealth Tax as Europe Targets Growing Inequality",
-      "lesson": "Hungary's parliament approved a wealth tax from next year, fulfilling Prime Minister Peter Magyar's election pledge to make the rich shoulder a larger share of public obligations. A 1% levy will be applied on assets exceeding 1 billion forint ($3 million) while the tax rises to 1.5% above 100 billion forint, according",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/world-hungary-adopts-wealth-tax-europe-targets-growing-inequality",
-      "publishedAt": "2026-11-25T14:18:43.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/world-hungary-adopts-wealth-tax-europe-targets-growing-inequality"
-        }
-      ]
-    },
-    {
-      "id": "rss-a61ba8e5288e",
-      "hook": "Nuclear test veterans will get full truth, says Burnham, as he…",
-      "title": "Nuclear test veterans will get full truth, says Burnham, as he confirms independent panel",
-      "lesson": "The prime minister says a Hillsborough-style independent panel will examine the health legacy of Britain's Cold War-era atomic",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6808k8dxvgko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T14:10:38.000Z",
-      "expiresAt": "2026-11-28T21:26:05.930Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bd5/live/97a497b0-e89a-11f1-99b6-a35a62fa4264.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/c6808k8dxvgko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-6b7f96a9b934",
       "hook": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
       "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
@@ -8590,7 +9042,7 @@
       "source": "Legal AF · Shorts",
       "sourceUrl": "https://www.youtube.com/shorts/pWG4kxXfzfQ",
       "publishedAt": "2026-11-25T14:08:09.000Z",
-      "expiresAt": "2026-11-28T21:26:29.874Z",
+      "expiresAt": "2026-12-02T20:13:52.771Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -8742,113 +9194,6 @@
       ]
     },
     {
-      "id": "rss-c3ecf01647aa",
-      "hook": "Kilmar Abrego Garcia leaves U.S. and arrives in Spain",
-      "title": "Kilmar Abrego Garcia leaves U.S. and arrives in Spain",
-      "lesson": "Kilmar Abrego Garcia, the El Salvador native who was mistakenly deported last year and sent to a notorious prison in his home country, left the U.S. for Spain on Tuesday, his team and the Department of Homeland Security confirmed. Abrego Garcia arrived in Madrid early Wednesday morning, alongside his wife, an American",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/immigration-kilmar-abrego-garcia-leaves-us-and-arrives-spain",
-      "publishedAt": "2026-11-25T13:54:17.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/immigration-kilmar-abrego-garcia-leaves-us-and-arrives-spain"
-        }
-      ]
-    },
-    {
-      "id": "rss-12cf1a7cfc54",
-      "hook": "Kilmar Ábrego García arrives in Spain, ending Trump deportation battle",
-      "title": "Kilmar Ábrego García arrives in Spain, ending Trump deportation battle",
-      "lesson": "Kilmar Ábrego García, whose deportation from the US to El Salvador last year sparked a bitter deportation battle with the Trump administration, has arrived in Spain. After the US government admitted it had wrongfully sent Ábrego García to his home country, he was returned to the US to face human trafficking charges,",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/immigration-kilmar-abrego-garcia-arrives-spain-ending-trump-deportation-battle",
-      "publishedAt": "2026-11-25T13:54:17.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "imageUrl": "https://img.allsides.com/sites/default/files/dcbcfdf0-e85a-11f1-9b85-e50d1e9de678.jpg.webp",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/immigration-kilmar-abrego-garcia-arrives-spain-ending-trump-deportation-battle"
-        }
-      ]
-    },
-    {
-      "id": "rss-d10fbe37da9a",
-      "hook": "Kilmar Ábrego García lands in Spain, ending deportation battle with…",
-      "title": "Kilmar Ábrego García lands in Spain, ending deportation battle with Trump administration",
-      "lesson": "Kilmar Ábrego García, the illegal immigrant from El Salvador whose case became a flashpoint for critics of President Donald Trump's immigration enforcement policies, landed in Spain on Wednesday after agreeing to leave the United States. Ábrego García departed Tuesday for Madrid on a commercial flight and was swarmed",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/immigration-kilmar-abrego-garcia-lands-spain-ending-deportation-battle-trump-administration",
-      "publishedAt": "2026-11-25T13:54:17.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/immigration-kilmar-abrego-garcia-lands-spain-ending-deportation-battle-trump-administration"
-        }
-      ]
-    },
-    {
-      "id": "rss-54884754d588",
-      "hook": "Inflation worsens. The Fed has no choice but to raise interest rates.",
-      "title": "Inflation worsens. The Fed has no choice but to raise interest rates.",
-      "lesson": "Inflation worsens. The Fed has no choice but to raise interest rates.",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=5d33d7f1-8246-4f86-be6e-a047bb374f6c&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T13:39:13.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5d33d7f1-8246-4f86-be6e-a047bb374f6c&mod=mw_rss_bulletins"
-        }
-      ]
-    },
-    {
-      "id": "rss-a4280cca9218",
-      "hook": "None of UK government's £2.5bn steel package spent in Wales, figures…",
-      "title": "None of UK government's £2.5bn steel package spent in Wales, figures show",
-      "lesson": "Wales is home to the UK's largest steelworks which is currently transitioning to an electric arc furnace.",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwy0r98r26po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T13:04:25.000Z",
-      "expiresAt": "2026-11-28T21:26:05.930Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e56b/live/0eae5070-e83d-11f1-99a1-253766e7ad8b.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/cqwy0r98r26po?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-ff2fd068a509",
       "hook": "The questions Jensen Huang and Nvidia will still have to answer…",
       "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
@@ -8871,27 +9216,6 @@
       ]
     },
     {
-      "id": "rss-729c124bc8f3",
-      "hook": "AP investigation: The DEA allowed 1.4 million fentanyl pills to go…",
-      "title": "AP investigation: The DEA allowed 1.4 million fentanyl pills to go unseized in major probe",
-      "lesson": "Federal narcotics agents monitored the fentanyl deal from every angle, staking out the parking lot and lobby of a hotel while a surveillance plane circled overhead. As the buyer arrived at 2:24 p.m. in a white pickup, the agents watched as he nonchalantly greeted a mohawked courier and entered the Home2 Suites. Eight",
-      "source": "AllSides",
-      "sourceUrl": "https://www.allsides.com/news/2026-11-25-0800/criminal-justice-ap-investigation-dea-allowed-14-million-fentanyl-pills-go-unseized-major-probe",
-      "publishedAt": "2026-11-25T12:43:08.000Z",
-      "expiresAt": "2026-11-28T21:26:04.060Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "allsides",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.allsides.com/news/2026-11-25-0800/criminal-justice-ap-investigation-dea-allowed-14-million-fentanyl-pills-go-unseized-major-probe"
-        }
-      ]
-    },
-    {
       "id": "rss-38c7b86ceec4",
       "hook": "Why the NEET crisis is a challenge for the Church",
       "title": "Why the NEET crisis is a challenge for the Church",
@@ -8909,48 +9233,6 @@
         {
           "label": "Full story",
           "url": "https://www.christiantoday.com/news/why-the-neet-crisis-is-a-challenge-for-the-church"
-        }
-      ]
-    },
-    {
-      "id": "rss-61de81c8c912",
-      "hook": "Nasdaq futures are down 3% as Nvidia, AMD shares slump",
-      "title": "Nasdaq futures are down 3% as Nvidia, AMD shares slump",
-      "lesson": "Nasdaq futures are down 3% as Nvidia, AMD shares slump",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=4b1fd77c-bc03-4fd5-8495-991e6a205fe6&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T12:19:45.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=4b1fd77c-bc03-4fd5-8495-991e6a205fe6&mod=mw_rss_bulletins"
-        }
-      ]
-    },
-    {
-      "id": "rss-63828a378542",
-      "hook": "Economic calendar: Data highlights are PCE inflation, Fed ‘beige book’",
-      "title": "Economic calendar: Data highlights are PCE inflation, Fed ‘beige book’",
-      "lesson": "Economic calendar: Data highlights are PCE inflation, Fed ‘beige book’",
-      "source": "MarketWatch · Bulletins",
-      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=3d24283f-a15b-49cd-ba0b-aedfbfad62bd&mod=mw_rss_bulletins",
-      "publishedAt": "2026-11-25T12:02:50.000Z",
-      "expiresAt": "2026-11-28T21:26:11.341Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "marketwatch-bulletins",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3d24283f-a15b-49cd-ba0b-aedfbfad62bd&mod=mw_rss_bulletins"
         }
       ]
     },
@@ -9064,72 +9346,6 @@
       ]
     },
     {
-      "id": "rss-324dac8bc2de",
-      "hook": "Lawmakers seek answers on the national security as Nvidia CEO returns",
-      "title": "Lawmakers seek answers on the national security as Nvidia CEO returns",
-      "lesson": "Lawmakers from both parties are escalating calls to tighten controls on advanced AI chips, as national security questions persist in the wake of Jensen Huang's return as Nvidia",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6052467/lawmakers-seek-answers-on-the-national-security-as-nvidia-ceo-returns",
-      "publishedAt": "2026-11-25T11:50:51.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6052467",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6052467/lawmakers-seek-answers-on-the-national-security-as-nvidia-ceo-returns"
-        }
-      ]
-    },
-    {
-      "id": "rss-594b17395c3a",
-      "hook": "Republican wants FBI and CIA answers before questioning Nvidia chief",
-      "title": "Republican wants FBI and CIA answers before questioning Nvidia chief",
-      "lesson": "\"The public is rightly concerned,\" says the Republican lawmaker, who wants to know what the FBI and CIA knew about potential national security threats and whether Jensen Huang was",
-      "source": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation",
-      "publishedAt": "2026-11-25T11:50:05.000Z",
-      "expiresAt": "2026-11-28T21:26:04.736Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "npr-politics",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/4500x3001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F80%2Fe4%2F4f6d59a04c01950dd8cc6ac618a1%2Fgettyimages-1243410569.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation"
-        }
-      ]
-    },
-    {
-      "id": "rss-53d7968fb022",
-      "hook": "U.S. government investigating Iranian ties to as many as 50 hacked…",
-      "title": "U.S. government investigating Iranian ties to as many as 50 hacked commercial vessels",
-      "lesson": "A U.S. official tells NPR the government is investigating cyberattacks against as many as 50 commercial ships, with Iran as the potential",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6053213/the-u-s-government-is-investigating-iranian-ties-to-as-many-as-50-hacked-commercial",
-      "publishedAt": "2026-11-25T11:49:56.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6053213",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6053213/the-u-s-government-is-investigating-iranian-ties-to-as-many-as-50-hacked-commercial"
-        }
-      ]
-    },
-    {
       "id": "rss-f10ef4414ff3",
       "hook": "Army Explosives Detonation In Iowa, Abrego Garcia Leaves The US,…",
       "title": "Army Explosives Detonation In Iowa, Abrego Garcia Leaves The US, Congress And Nvidia",
@@ -9137,7 +9353,7 @@
       "source": "Up First",
       "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/801857a0-f121-4480-9603-6098df5bb7b2/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=801857a0-f121-4480-9603-6098df5bb7b2&feed=HMwRVgVt&t=podcast&e=nx-s1-6053785&p=510318&d=741&size=11862143",
       "publishedAt": "2026-11-25T11:03:03.000Z",
-      "expiresAt": "2026-11-28T21:26:05.221Z",
+      "expiresAt": "2026-12-02T20:13:30.336Z",
       "topicIds": [
         "current-events",
         "politics"
@@ -9151,28 +9367,6 @@
         {
           "label": "Show page",
           "url": "https://www.npr.org/podcasts/510318/up-first"
-        }
-      ]
-    },
-    {
-      "id": "rss-09256673c773",
-      "hook": "Oregon Housing Leader Met With Officials Who Are Seeking Money for a…",
-      "title": "Oregon Housing Leader Met With Officials Who Are Seeking Money for a Project Her Husband’s Employer Is Developing",
-      "lesson": "The post Oregon Housing Leader Met With Officials Who Are Seeking Money for a Project Her Husband’s Employer Is Developing appeared first on ProPublica",
-      "source": "ProPublica",
-      "sourceUrl": "https://www.propublica.org/article/oregon-housing-council-andrea-bell-joshua-crites",
-      "publishedAt": "2026-11-25T11:00:00.000Z",
-      "expiresAt": "2026-11-28T21:26:05.722Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "propublica",
-      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/11/updated-final-michelle-urra_maxHeight_3000_maxWidth_3000.jpg?w=1149",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.propublica.org/article/oregon-housing-council-andrea-bell-joshua-crites"
         }
       ]
     },
@@ -9215,6 +9409,28 @@
         {
           "label": "Full story",
           "url": "https://www.christianitytoday.com/2026/11/being-normal-at-thanksgiving-politics-religion-conversations-family/"
+        }
+      ]
+    },
+    {
+      "id": "rss-09256673c773",
+      "hook": "Oregon Housing Leader Met With Officials Who Are Seeking Money for a…",
+      "title": "Oregon Housing Leader Met With Officials Who Are Seeking Money for a Project Her Husband’s Employer Is Developing",
+      "lesson": "The post Oregon Housing Leader Met With Officials Who Are Seeking Money for a Project Her Husband’s Employer Is Developing appeared first on ProPublica",
+      "source": "ProPublica",
+      "sourceUrl": "https://www.propublica.org/article/oregon-housing-council-andrea-bell-joshua-crites",
+      "publishedAt": "2026-11-25T11:00:00.000Z",
+      "expiresAt": "2026-12-02T20:13:30.801Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "propublica",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/11/updated-final-michelle-urra_maxHeight_3000_maxWidth_3000.jpg?w=1149",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.propublica.org/article/oregon-housing-council-andrea-bell-joshua-crites"
         }
       ]
     },
@@ -9326,28 +9542,6 @@
       ]
     },
     {
-      "id": "rss-92744d6806cf",
-      "hook": "An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain…",
-      "title": "An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset",
-      "lesson": "The post An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset appeared first on ProPublica",
-      "source": "ProPublica",
-      "sourceUrl": "https://www.propublica.org/article/ectopic-pregnancy-data-analysis",
-      "publishedAt": "2026-11-25T10:00:00.000Z",
-      "expiresAt": "2026-11-28T21:26:05.722Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "propublica",
-      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/10/GettyImages-623914636_maxHeight_3000_maxWidth_3000.jpg?w=1149",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.propublica.org/article/ectopic-pregnancy-data-analysis"
-        }
-      ]
-    },
-    {
       "id": "rss-7cc51278a59a",
       "hook": "AI is straining America’s open records systems",
       "title": "AI is straining America’s open records systems",
@@ -9366,6 +9560,28 @@
         {
           "label": "Full story",
           "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+        }
+      ]
+    },
+    {
+      "id": "rss-92744d6806cf",
+      "hook": "An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain…",
+      "title": "An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset",
+      "lesson": "The post An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset appeared first on ProPublica",
+      "source": "ProPublica",
+      "sourceUrl": "https://www.propublica.org/article/ectopic-pregnancy-data-analysis",
+      "publishedAt": "2026-11-25T10:00:00.000Z",
+      "expiresAt": "2026-12-02T20:13:30.801Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "propublica",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/10/GettyImages-623914636_maxHeight_3000_maxWidth_3000.jpg?w=1149",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.propublica.org/article/ectopic-pregnancy-data-analysis"
         }
       ]
     },
@@ -9392,116 +9608,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@TwoMinutePapers"
-        }
-      ]
-    },
-    {
-      "id": "rss-098033f3b06d",
-      "hook": "Morning news brief",
-      "title": "Morning news brief",
-      "lesson": "The Army plans to destroy nearly five tons of lead-based explosives in Iowa, Kilmar Ábrego García has voluntarily left the U.S., Lawmakers raise concerns as Jensen Huang returns as Nvidia's",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6047115/morning-news-brief",
-      "publishedAt": "2026-11-25T09:44:37.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6047115",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6047115/morning-news-brief"
-        }
-      ]
-    },
-    {
-      "id": "rss-eccfdd2cc478",
-      "hook": "Director David Fincher discusses 'The Further Mis-Adventures of…",
-      "title": "Director David Fincher discusses 'The Further Mis-Adventures of Cliff Booth'",
-      "lesson": "NPR's A Martinez speaks with director David Fincher about Brad Pitt's return to his Oscar-winning role in \"Once Upon a Time in Hollywood.\" The sequel is \"The Further Mis-Adventures of Cliff",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-5828897/director-david-fincher-discusses-the-further-mis-adventures-of-cliff-booth",
-      "publishedAt": "2026-11-25T09:44:31.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5828897",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-5828897/director-david-fincher-discusses-the-further-mis-adventures-of-cliff-booth"
-        }
-      ]
-    },
-    {
-      "id": "rss-3ab6734749ab",
-      "hook": "Millions of Americans expected to fly this Thanksgiving",
-      "title": "Millions of Americans expected to fly this Thanksgiving",
-      "lesson": "Millions of Americans are expected to hop on a plane to visit friends or family this Thanksgiving. We hear what it's looking like for air travelers this week — and how much it could cost",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6048722/millions-of-americans-expected-to-fly-this-thanksgiving",
-      "publishedAt": "2026-11-25T09:44:27.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6048722",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6048722/millions-of-americans-expected-to-fly-this-thanksgiving"
-        }
-      ]
-    },
-    {
-      "id": "rss-ac620921ebb6",
-      "hook": "California facing flooding threat this week",
-      "title": "California facing flooding threat this week",
-      "lesson": "NPR's A Martínez asks Patrick Barnard of the Center for Coastal Climate Resilience at UC Santa Cruz about the flooding threat in California this",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6051590/california-facing-flooding-threat-this-week",
-      "publishedAt": "2026-11-25T09:44:19.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6051590",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6051590/california-facing-flooding-threat-this-week"
-        }
-      ]
-    },
-    {
-      "id": "rss-2f2070015307",
-      "hook": "What to know about this year's Thanksgiving matchups",
-      "title": "What to know about this year's Thanksgiving matchups",
-      "lesson": "Michel Martin speaks with John Breech from CBS Sports about this year's Thanksgiving eve and Thanksgiving Day matchups.",
-      "source": "Morning Edition",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6044653/what-to-know-about-this-years-thanksgiving-matchups",
-      "publishedAt": "2026-11-25T09:44:11.000Z",
-      "expiresAt": "2026-11-28T21:26:05.341Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-morning-edition",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6044653",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/25/nx-s1-6044653/what-to-know-about-this-years-thanksgiving-matchups"
         }
       ]
     },
@@ -9805,7 +9911,7 @@
       "source": "C-SPAN · Washington Today",
       "sourceUrl": "https://traffic.megaphone.fm/CSPAN5441743839.mp3",
       "publishedAt": "2026-11-24T23:58:00.000Z",
-      "expiresAt": "2026-11-28T21:26:09.140Z",
+      "expiresAt": "2026-12-02T20:13:34.501Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -9921,7 +10027,7 @@
       "source": "ProPublica",
       "sourceUrl": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
       "publishedAt": "2026-11-24T23:00:00.000Z",
-      "expiresAt": "2026-11-28T21:26:05.722Z",
+      "expiresAt": "2026-12-02T20:13:30.801Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -9932,28 +10038,6 @@
         {
           "label": "Full story",
           "url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan"
-        }
-      ]
-    },
-    {
-      "id": "rss-6f7918e7965a",
-      "hook": "Moving to Florida may become a choice of some Republicans after midterms",
-      "title": "Moving to Florida may become a choice of some Republicans after midterms",
-      "lesson": "In Florida, Republicans kept power of state government after the midterms. It's now the largest state where the GOP is still in",
-      "source": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6050930/moving-to-florida-may-become-a-choice-of-some-republicans-after-midterms",
-      "publishedAt": "2026-11-24T22:54:01.000Z",
-      "expiresAt": "2026-11-28T21:26:04.736Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "npr-politics",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6050930",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.npr.org/2026/11/24/nx-s1-6050930/moving-to-florida-may-become-a-choice-of-some-republicans-after-midterms"
         }
       ]
     },
@@ -12826,27 +12910,6 @@
       ]
     },
     {
-      "id": "rss-557634161f86",
-      "hook": "Employees at Eric Trump-backed robot startup lose health benefits as…",
-      "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-      "lesson": "Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base",
-      "source": "CNBC · Finance",
-      "sourceUrl": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-      "publishedAt": "2026-11-23T23:28:19.000Z",
-      "expiresAt": "2026-11-28T21:26:11.995Z",
-      "topicIds": [
-        "finance",
-        "current-events"
-      ],
-      "feedId": "cnbc-finance",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html"
-        }
-      ]
-    },
-    {
       "id": "rss-4fff757df7a7",
       "hook": "This is too good 😂",
       "title": "This is too good 😂",
@@ -15173,32 +15236,6 @@
         {
           "label": "Full story",
           "url": "https://theshaderoom.com/ari-fletcher-switches-up-her-look-bob-fans-taking-notes-photos-shade-room-teens/"
-        }
-      ]
-    },
-    {
-      "id": "rss-ea8f1b400272",
-      "hook": "The booming cash advance industry trapping America’s small businesses",
-      "title": "The booming cash advance industry trapping America’s small businesses",
-      "lesson": "What would you do if a financial deal you believed was a lifeline blew up your life? When a California entrepreneur landed in the world of merchant cash advances, he found America’s fastest-growing — and least regulated — source of funding for small businesses. Its daily payments and broken promises left him a changed",
-      "source": "Up First",
-      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/babf6e5c-0668-400e-9daf-98fb2d1eacb0/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=babf6e5c-0668-400e-9daf-98fb2d1eacb0&feed=HMwRVgVt&t=podcast&e=nx-s1-6048657&p=510318&d=2199&size=35193483",
-      "publishedAt": "2026-11-22T08:00:00.000Z",
-      "expiresAt": "2026-11-28T21:26:05.221Z",
-      "topicIds": [
-        "current-events",
-        "politics"
-      ],
-      "feedId": "npr-up-first",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F90%2Fea%2Ffce26da04e23bd6359efabfcd1bc%2F51dbd0f6-2b4c-4c97-984d-2ec8262f0e6a.jpeg",
-      "angles": [
-        {
-          "label": "Listen",
-          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/babf6e5c-0668-400e-9daf-98fb2d1eacb0/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=babf6e5c-0668-400e-9daf-98fb2d1eacb0&feed=HMwRVgVt&t=podcast&e=nx-s1-6048657&p=510318&d=2199&size=35193483"
-        },
-        {
-          "label": "Show page",
-          "url": "https://www.npr.org/podcasts/510318/up-first"
         }
       ]
     },
@@ -22026,7 +22063,7 @@
       "source": "The Conversation · Politics",
       "sourceUrl": "https://theconversation.com/how-the-us-power-rivalry-with-russia-and-china-is-turning-outer-space-into-the-next-battlefront-293414",
       "publishedAt": "2026-11-18T13:36:29.000Z",
-      "expiresAt": "2026-11-28T21:26:05.465Z",
+      "expiresAt": "2026-12-02T20:13:30.684Z",
       "topicIds": [
         "politics",
         "current-events"
@@ -23963,7 +24000,7 @@
       "id": "rss-b9397bc677d4",
       "hook": "This algorithm changed how I think about compression | Compression &…",
       "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
-      "lesson": "Arithmetic codes and what they reflect about compression & intelligence Channel career fair: https://3b1b.com/talent New store items! https://3b1b.com/store Early views for supporters: https://3b1b.com/support On Arithmetic Codes: https://jacobfilipp.com/DrDobbs/articles/DDJ/1991/9102/9102a/9102a.htm",
+      "lesson": "Arithmetic codes and what they reflect about compression & intelligence Channel career fair: https://3b1b.com/talent New store items: https://3b1b.com/store Early views for supporters: https://3b1b.com/support On Arithmetic Codes: https://jacobfilipp.com/DrDobbs/articles/DDJ/1991/9102/9102a/9102a.htm",
       "source": "3Blue1Brown",
       "sourceUrl": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
       "publishedAt": "2026-11-17T16:43:16.000Z",
