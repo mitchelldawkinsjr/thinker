@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:15:42.475Z",
+  "updatedAt": "2026-12-01T01:36:08.715Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,42 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-313",
-      "reference": "Psalm 73:26",
-      "text": "My flesh and my heart fails, but God is the strength of my heart and my portion forever.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 8th",
-      "lesson": "Despite the constant weakness born about in our human frailty, the Lord is the strength of they who call Him Father. Though men are doomed to fail when pressing forth in their own strength, God is always faithful to present His children with the vigor needed to reign as princes in the heavenly kingdom. Trust upon Him! Look to His power! Seek His kingdom before your own! Glory in His promise to love and protect you as His bride! Open the full Blue Letter Bible reading for November 8th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=313",
-      "bookId": 19,
-      "chapter": 73,
-      "verseStart": 26,
-      "verseEnd": 26,
-      "pool": "daily"
-    },
-    {
-      "id": "blb-promise-doy-314",
-      "reference": "Galatians 3:14",
-      "text": "that the blessing of Abraham might come on the Gentiles through Christ Jesus; that we might receive the promise of the Spirit through faith.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 9th",
-      "lesson": "Through the cross of Christ and our vicarious life in Him, we who believe are become the children of Abraham. And so, we are made heirs in Him through His righteousness. All His promises are become ours and we are become a great people, a great kingdom, and inheritors of the great heavenly land. More so, we are granted the Spirit of faith! So go forth, you Christians, proclaiming the mercies of the Lord thereby increasing the very kingdom of God! Open the full Blue Letter Bible reading for November 9th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=314",
-      "bookId": 48,
-      "chapter": 3,
-      "verseStart": 14,
-      "verseEnd": 14,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-315",
       "reference": "Romans 8:26",
       "text": "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.",
@@ -2474,40 +2438,40 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-274",
-      "reference": "Psalm 81:10",
-      "text": "I am Yahweh, your God, who brought you up out of the land of Egypt. Open your mouth wide, and I will fill it.",
+      "id": "blb-promise-doy-334",
+      "reference": "John 6:51",
+      "text": "I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · September 30th",
-      "lesson": "What an encouragement to pray! Our human notions would lead us to ask small things because our deservings are so small; but the Lord would have us request great blessings. Prayer should be as simple a matter as the opening of the mouth; it should be a natural, unconstrained utterance. When a man is earnest he opens his mouth wide, and our text urges us to be fervent in our supplications. Yet it also means that we…",
+      "hook": "Daily promise · November 29th",
+      "lesson": "Jesus speaks of Himself as the Living Bread of life. For those of us who are in Christ, we shall never again experience the spiritual hunger that existed before our conversion. Jesus Christ, the Living Manna, provides all that we need to live day by day with God. Open the full Blue Letter Bible reading for November 29th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=274",
-      "bookId": 19,
-      "chapter": 81,
-      "verseStart": 10,
-      "verseEnd": 10,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=334",
+      "bookId": 43,
+      "chapter": 6,
+      "verseStart": 51,
+      "verseEnd": 51,
+      "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-275",
-      "reference": "Psalm 111:5",
-      "text": "He has given food to those who fear him. He always remembers his covenant.",
+      "id": "blb-promise-doy-335",
+      "reference": "Lamentations 3:31–33",
+      "text": "For the Lord will not cast off forever. For though he cause grief, yet he will have compassion according to the multitude of his loving kindnesses. For he does not afflict willingly, nor grieve the children of men.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 1st",
-      "lesson": "Those who fear God need not fear want. Through all these long years the Lord has always found meat for His own children, whether they have been in the wilderness, or by the brook Cherith, or in captivity, or in the midst of famine. Hitherto the Lord has given us day by day our daily bread, and we doubt not that He will continue to feed us till we want no more. As to the higher and greater blessings of the covenant…",
+      "hook": "Daily promise · November 30th",
+      "lesson": "Great is the faithfulness of the Lord. Sometimes it seems that He is at such a great distance, yet still He is near. And though it may seem that we are alone in our trials, yet still He is near. His kingdom is come-enter it by faith! Know that you are at His right hand, O believer, and know that He loves you! Open the full Blue Letter Bible reading for November 30th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=275",
-      "bookId": 19,
-      "chapter": 111,
-      "verseStart": 5,
-      "verseEnd": 5,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=335",
+      "bookId": 25,
+      "chapter": 3,
+      "verseStart": 31,
+      "verseEnd": 33,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-276",
@@ -3536,39 +3500,39 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-274",
-      "reference": "Psalm 66:2",
-      "text": "Sing to the glory of his name! Offer glory and praise!",
+      "id": "blb-checkbook-doy-334",
+      "reference": "Isaiah 28:16",
+      "text": "Therefore thus says the Lord Yahweh, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.",
       "translation": "WEB",
-      "hook": "Morning reading · September 30th",
-      "lesson": "It is not left to our own option whether we shall praise God or not. Praise is God's most righteous due, and every Christian, as the recipient of His grace, is bound to praise God from day to day. It is true we have no authoritative rubric for daily praise; we have no commandment prescribing certain hours of song and thanksgiving: but the law written upon the heart teaches us that it is right to praise God; and th…",
+      "hook": "Faith's Checkbook · November 29th",
+      "lesson": "He shall make haste to keep the Lord's commandments; but he shall not make haste in any impatient or improper sense. He shall not haste to run away, for he shall not be overcome with the fear which causes panic. When others are flying hither and thither as if their wits had failed them, the believer shall be quiet, calm, and deliberate, and so shall be able to act wisely in the hour of trial.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=274&Time=am",
-      "bookId": 19,
-      "chapter": 66,
-      "verseStart": 2,
-      "verseEnd": 2,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=334",
+      "bookId": 23,
+      "chapter": 28,
+      "verseStart": 16,
+      "verseEnd": 16,
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-275",
-      "reference": "Song of Songs 7:13",
-      "text": "The mandrakes produce fragrance. At our doors are all kinds of precious fruits, new and old, which I have stored up for you, my beloved.",
+      "id": "blb-checkbook-doy-335",
+      "reference": "Deuteronomy 31:8",
+      "text": "Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
       "translation": "WEB",
-      "hook": "Morning reading · October 1st",
-      "lesson": "The spouse desires to give to Jesus all that she produces. Our heart has \"all manner of pleasant fruits,\" both \"old and new,\" and they are laid up for our Beloved. At this rich autumnal season of fruit, let us survey our stores. We have new fruits. We desire to feel new life, new joy, new gratitude; we wish to make new resolves and carry them out by new labours; our heart blossoms with new prayers, and our soul is…",
+      "hook": "Faith's Checkbook · November 30th",
+      "lesson": "In the presence of a great work or a great warfare, here is a text which should help us to buckle on our harness. If Jehovah Himself goes before us, it must be safe to follow. Who can obstruct our progress if the Lord Himself is in the van? Come, brother soldiers, let us make a prompt advance! Why do we hesitate to pass on to victory? Nor is the Lord before us only; He is with us. Above, beneath, around, within is…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=275&Time=am",
-      "bookId": 22,
-      "chapter": 7,
-      "verseStart": 13,
-      "verseEnd": 13,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=335",
+      "bookId": 5,
+      "chapter": 31,
+      "verseStart": 8,
+      "verseEnd": 8,
       "pool": "evergreen"
     },
     {
@@ -4510,7 +4474,7 @@
     {
       "id": "blb-morning-doy-328",
       "reference": "1 John 1:6",
-      "text": "If we say that we have fellowship with him and walk in the darkness, we lie, and don’t tell the truth.",
+      "text": "Fellowship with Him.",
       "translation": "WEB",
       "hook": "Morning reading · November 23rd",
       "lesson": "When we were united by faith to Christ, we were brought into such complete fellowship with Him, that we were made one with Him, and His interests and ours became mutual and identical. We have fellowship with Christ in His love. What He loves we love. He loves the saints-so do we. He loves sinners-so do we. He loves the poor perishing race of man, and pants to see earth's deserts transformed into the garden of the…",
@@ -4613,6 +4577,24 @@
       "chapter": 1,
       "verseStart": 3,
       "verseEnd": 3,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-335",
+      "reference": "2 Chronicles 25:9",
+      "text": "Amaziah said to the man of God, “But what shall we do for the hundred talents which I have given to the army of Israel?” The man of God answered, “Yahweh is able to give you much more than this.”",
+      "translation": "WEB",
+      "hook": "Morning reading · November 30th",
+      "lesson": "A very important question this seemed to be to the king of Judah, and possibly it is of even more weight with the tried and tempted O Christian. To lose money is at no times pleasant, and when principle involves it, the flesh is not always ready to make the sacrifice. \"Why lose that which may be so usefully employed? May not the truth itself be bought too dear? What shall we do without it? Remember the children, a…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=335&Time=am",
+      "bookId": 14,
+      "chapter": 25,
+      "verseStart": 9,
+      "verseEnd": 9,
       "pool": "evergreen"
     }
   ]
