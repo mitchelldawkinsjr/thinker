@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:36:08.715Z",
+  "updatedAt": "2026-12-02T10:32:49.140Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-315",
-      "reference": "Romans 8:26",
-      "text": "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 10th",
-      "lesson": "The gift of God's Spirit is truly miraculous and sure sign of His evident mercy. Though uncomprehending His work or power, ever will He aid us in our multiplied weakness. He is working in us daily causing us to be conformed to the image of Christ Himself. Praise the Lord for this Helper all you people of God! Open the full Blue Letter Bible reading for November 10th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=315",
-      "bookId": 45,
-      "chapter": 8,
-      "verseStart": 26,
-      "verseEnd": 26,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-316",
       "reference": "Psalm 57:10",
       "text": "For your great loving kindness reaches to the heavens, and your truth to the skies.",
@@ -2474,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-276",
-      "reference": "Genesis 50:24",
-      "text": "Joseph said to his brothers, “I am dying, but God will surely visit you, and bring you up out of this land to the land which he swore to Abraham, to Isaac, and to Jacob.”",
+      "id": "blb-promise-doy-336",
+      "reference": "Proverbs 3:24",
+      "text": "When you lie down, you will not be afraid. Yes, you will lie down, and your sleep will be sweet.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 2nd",
-      "lesson": "Joseph had been an incarnate providence to his brethren. All our Josephs die, and a thousand comforts die with them. Egypt was never the same to Israel after Joseph was dead, nor can the world again be to some of us what it was when our beloved ones were alive. But see how the pain of that sad death was alleviated! They had a promise that the living God would visit them. A visit from Jehovah! What a favor! What a…",
+      "hook": "Daily promise · December 1st",
+      "lesson": "When Christ is our life, we have nothing to fear. Our rest can be sweet because we have a God who neither slumbers nor sleeps. And He is always watching over those whom He loves. May you be at peace while trusting in the arms of your Saviour. Open the full Blue Letter Bible reading for December 1st.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=276",
-      "bookId": 1,
-      "chapter": 50,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=336",
+      "bookId": 20,
+      "chapter": 3,
       "verseStart": 24,
       "verseEnd": 24,
-      "pool": "evergreen"
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-277",
@@ -3536,24 +3518,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-276",
-      "reference": "Colossians 1:5",
-      "text": "because of the hope which is laid up for you in the heavens, of which you heard before in the word of the truth of the Good News,",
-      "translation": "WEB",
-      "hook": "Morning reading · October 2nd",
-      "lesson": "Our hope in Christ for the future is the mainspring and the mainstay of our joy here. It will animate our hearts to think often of heaven, for all that we can desire is promised there. Here we are weary and toilworn, but yonder is the land of rest where the sweat of labour shall no more bedew the worker's brow, and fatigue shall be for ever banished. To those who are weary and spent, the word \"rest\" is full of hea…",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=276&Time=am",
-      "bookId": 51,
-      "chapter": 1,
-      "verseStart": 5,
-      "verseEnd": 5,
-      "pool": "evergreen"
-    },
-    {
       "id": "blb-morning-doy-277",
       "reference": "Hebrews 1:14",
       "text": "Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?",
@@ -4474,7 +4438,7 @@
     {
       "id": "blb-morning-doy-328",
       "reference": "1 John 1:6",
-      "text": "Fellowship with Him.",
+      "text": "If we say that we have fellowship with him and walk in the darkness, we lie, and don’t tell the truth.",
       "translation": "WEB",
       "hook": "Morning reading · November 23rd",
       "lesson": "When we were united by faith to Christ, we were brought into such complete fellowship with Him, that we were made one with Him, and His interests and ours became mutual and identical. We have fellowship with Christ in His love. What He loves we love. He loves the saints-so do we. He loves sinners-so do we. He loves the poor perishing race of man, and pants to see earth's deserts transformed into the garden of the…",
@@ -4595,6 +4559,24 @@
       "chapter": 25,
       "verseStart": 9,
       "verseEnd": 9,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-336",
+      "reference": "Psalm 74:17",
+      "text": "You have set all the boundaries of the earth. You have made summer and winter.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 1st",
+      "lesson": "My soul begin this wintry month with thy God. The cold snows and the piercing winds all remind thee that He keeps His covenant with day and night, and tend to assure thee that He will also keep that glorious covenant which He has made with thee in the person of Christ Jesus. He who is true to His Word in the revolutions of the seasons of this poor sin-polluted world, will not prove unfaithful in His dealings with…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=336&Time=am",
+      "bookId": 19,
+      "chapter": 74,
+      "verseStart": 17,
+      "verseEnd": 17,
       "pool": "evergreen"
     }
   ]
