@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:32:49.140Z",
+  "updatedAt": "2026-12-03T14:51:57.319Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-316",
-      "reference": "Psalm 57:10",
-      "text": "For your great loving kindness reaches to the heavens, and your truth to the skies.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 11th",
-      "lesson": "Merciful is our Lord and unbounded is His kindness toward His people. Take joy in your God O you people of the Lord! He is mercy! He is love! He is kindness! Rejoice in Him and in the life He has bought you! Open the full Blue Letter Bible reading for November 11th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=316",
-      "bookId": 19,
-      "chapter": 57,
-      "verseStart": 10,
-      "verseEnd": 10,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-317",
       "reference": "Hebrews 13:5",
       "text": "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”",
@@ -2474,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-277",
-      "reference": "Psalm 17:15",
-      "text": "As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.",
+      "id": "blb-promise-doy-337",
+      "reference": "John 15:10",
+      "text": "If you keep my commandments, you will remain in my love; even as I have kept my Father’s commandments, and remain in his love.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 3rd",
-      "lesson": "The portion of other men fills their bodies, and enriches their children, but the portion of the believer is of another sort. Men of the world have their treasure in this world, but men of the world to come look higher and further. Our possession is twofold. We have God's presence here and His likeness hereafter. Here we behold the face of the Lord in righteousness, for we are justified in Christ Jesus. Oh, the jo…",
+      "hook": "Daily promise · December 2nd",
+      "lesson": "Obedience is very important in the kingdom of God. Christ begins this conditional statement by stating that those who are obedient to His commands will abide in His love. Then Christ refers to the ultimate example by comparing this principle with the relationship that He has with His Father. Obedience results with a promise of a supreme reward: the abiding in Christ's infinite and eternal love. Open the full Blue Letter Bible reading for December 2nd.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=277",
-      "bookId": 19,
-      "chapter": 17,
-      "verseStart": 15,
-      "verseEnd": 15,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=337",
+      "bookId": 43,
+      "chapter": 15,
+      "verseStart": 10,
+      "verseEnd": 10,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-278",
@@ -3518,21 +3500,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-277",
-      "reference": "Hebrews 1:14",
-      "text": "Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?",
+      "id": "blb-checkbook-doy-337",
+      "reference": "Psalm 16:8",
+      "text": "I have set Yahweh always before me. Because he is at my right hand, I shall not be moved.",
       "translation": "WEB",
-      "hook": "Morning reading · October 3rd",
-      "lesson": "Angels are the unseen attendants of the saints of God; they bear us up in their hands, lest we dash our foot against a stone. Loyalty to their Lord leads them to take a deep interest in the children of His love; they rejoice over the return of the prodigal to his father's house below, and they welcome the advent of the believer to the King's palace above. In olden times the sons of God were favoured with their vis…",
+      "hook": "Faith's Checkbook · December 2nd",
+      "lesson": "This is the way to live. With God always before us, we shall have the noblest companionship, the holiest example, the sweetest consolation, and the mightiest influence. This must be a resolute act of the mind. \"I have set,\" and it must be maintained as a set and settled thing. Always to have an eye to the Lord's eye, and an ear for the Lord's voice - this is the right state for the godly man. His God is near him,…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=277&Time=am",
-      "bookId": 58,
-      "chapter": 1,
-      "verseStart": 14,
-      "verseEnd": 14,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=337",
+      "bookId": 19,
+      "chapter": 16,
+      "verseStart": 8,
+      "verseEnd": 8,
       "pool": "evergreen"
     },
     {
@@ -4577,6 +4559,24 @@
       "chapter": 74,
       "verseStart": 17,
       "verseEnd": 17,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-337",
+      "reference": "Song of Songs 4:7",
+      "text": "You are all beautiful, my love. There is no spot in you.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 2nd",
+      "lesson": "The Lord's admiration of His Church is very wonderful, and His description of her beauty is very glowing. She is not merely fair, but \"all fair.\" He views her in Himself, washed in His sin-atoning blood and clothed in His meritorious righteousness, and He considers her to be full of comeliness and beauty. No wonder that such is the case, since it is but His own perfect excellency that He admires; for the holiness,…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=337&Time=am",
+      "bookId": 22,
+      "chapter": 4,
+      "verseStart": 7,
+      "verseEnd": 7,
       "pool": "evergreen"
     }
   ]
