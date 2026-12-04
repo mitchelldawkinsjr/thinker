@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:51:57.319Z",
+  "updatedAt": "2026-12-04T20:35:45.965Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-317",
-      "reference": "Hebrews 13:5",
-      "text": "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”",
-      "translation": "WEB",
-      "hook": "Daily promise · November 12th",
-      "lesson": "Content yourself in the riches of God's mercy. Unceasing are His gifts and constant is His loving presence. This world is but a passing frameit is not your home, for you, as a believer, are a child to the great kingdom victorious! Heavenly are the rewards you seek! Eternal are the treasures you gain! Therefore, trust in the kingly majesty of the Lord and ever shall you be pleased! Open the full Blue Letter Bible reading for November 12th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=317",
-      "bookId": 58,
-      "chapter": 13,
-      "verseStart": 5,
-      "verseEnd": 5,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-318",
       "reference": "John 15:8",
       "text": "“In this is my Father glorified, that you bear much fruit; and so you will be my disciples.",
@@ -2474,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-278",
-      "reference": "John 12:32",
-      "text": "And I, if I am lifted up from the earth, will draw all people to myself.”",
+      "id": "blb-promise-doy-338",
+      "reference": "Leviticus 10:3",
+      "text": "Then Moses said to Aaron, “This is what Yahweh spoke of, saying, ‘I will show myself holy to those who come near me, and before all the people I will be glorified.’” Aaron held his peace.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 4th",
-      "lesson": "Come, ye workers, be encouraged. You fear that you cannot draw a congregation. Try the preaching of a crucified, risen, and ascended Saviour; for this is the greatest \"draw\" that was ever yet manifested among men. What drew you to Christ but Christ? What draws you to Him now but His own blessed self? If you have been drawn to religion by anything else, you will soon be drawn away from it; but Jesus has held you, a…",
+      "hook": "Daily promise · December 3rd",
+      "lesson": "Our Lord is of infinite holiness. He stands in light unapproachable. He will be glorified in all who stand before Him, whether by their edification or by their destruction. Praise the mercy of our great God and Father that while we were yet sinners and bound for destruction, Christ died for the redemption of we who are His sheep! Glory and honor be His! Praise Him with your whole hearts, O people of God, forever shall you glorify Him in your heavenly abode! Open the full Blue Letter Bible reading for December 3rd.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=278",
-      "bookId": 43,
-      "chapter": 12,
-      "verseStart": 32,
-      "verseEnd": 32,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=338",
+      "bookId": 3,
+      "chapter": 10,
+      "verseStart": 3,
+      "verseEnd": 3,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-279",
@@ -3518,21 +3500,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-278",
-      "reference": "Zechariah 14:7",
-      "text": "It will be a unique day which is known to Yahweh; not day, and not night; but it will come to pass, that at evening time there will be light.",
+      "id": "blb-checkbook-doy-338",
+      "reference": "Ezekiel 34:25",
+      "text": "I will make with them a covenant of peace, and will cause evil animals to cease out of the land; and they shall dwell securely in the wilderness, and sleep in the woods.",
       "translation": "WEB",
-      "hook": "Morning reading · October 4th",
-      "lesson": "Oftentimes we look forward with forebodings to the time of old age, forgetful that at eventide it shall be light. To many saints, old age is the choicest season in their lives. A balmier air fans the mariner's cheek as he nears the shore of immortality, fewer waves ruffle his sea, quiet reigns, deep, still and solemn. From the altar of age the flashes of the fire of youth are gone, but the more real flame of earne…",
+      "hook": "Faith's Checkbook · December 3rd",
+      "lesson": "It is the height of grace that Jehovah should be in covenant with man, a feeble, sinful and dying creature. Yet the Lord has solemnly entered into a faithful compact with us, and from that covenant He will never turn aside. In virtue of this covenant we are safe. As lions and wolves are driven off by shepherds, so shall all noxious influences be chased away. The Lord will give us rest from disturbers and destroyer…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=278&Time=am",
-      "bookId": 38,
-      "chapter": 14,
-      "verseStart": 7,
-      "verseEnd": 7,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=338",
+      "bookId": 26,
+      "chapter": 34,
+      "verseStart": 25,
+      "verseEnd": 25,
       "pool": "evergreen"
     },
     {
@@ -4573,6 +4555,24 @@
         "current-events"
       ],
       "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=337&Time=am",
+      "bookId": 22,
+      "chapter": 4,
+      "verseStart": 7,
+      "verseEnd": 7,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-338",
+      "reference": "Song of Songs 4:7",
+      "text": "You are all beautiful, my love. There is no spot in you.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 3rd",
+      "lesson": "Having pronounced His Church positively full of beauty, our Lord confirms His praise by a precious negative, \"There is no spot in thee.\" As if the thought occurred to the Bridegroom that the carping world would insinuate that He had only mentioned her comely parts, and had purposely omitted those features which were deformed or defiled, He sums up all by declaring her universally and entirely fair, and utterly dev…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=338&Time=am",
       "bookId": 22,
       "chapter": 4,
       "verseStart": 7,

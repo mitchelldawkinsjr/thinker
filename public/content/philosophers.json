@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:51:58.801Z",
+  "updatedAt": "2026-12-04T20:35:47.549Z",
   "source": "https://philosophersapi.com/api/philosophers",
   "batchSize": 36,
   "catalogSize": 114,
@@ -17,7 +17,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Smith",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-albert-camus-68e5964c",
@@ -32,7 +32,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Camus",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-anaximander-f8320389",
@@ -47,7 +47,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anaximander",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-angela-davis-e54f0371",
@@ -62,7 +62,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Angela_Davis",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-anna-julia-cooper-d070cf3d",
@@ -70,14 +70,14 @@
       "title": "Anna Julia Cooper",
       "body": "Anna Julia Cooper worked across Black Feminism.",
       "hook": "Sociology · (1858-1964)",
-      "lesson": "The greatness of a nation should not be judged by its material wealth but by the degree to which it adheres eternal truths.",
+      "lesson": "The greatness of a nation should not be judged by its material wealth but by the degree to which it adheres to eternal truths.",
       "takeaway": "Snapshot Sociology, then read the wiki.",
       "example": "“One muffled strain in the Silent South, a jarring chord and a vague and uncomprehended cadenza has been and still is the Negro. And of that muffled chord, the one mute and voiceless note has been the sadly expectant Black Woman...”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anna_J._Cooper",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-anne-conway-01cbc5d4",
@@ -85,14 +85,14 @@
       "title": "Anne Conway",
       "body": "Anne Conway worked across Theology, Ontology.",
       "hook": "Monadism · (1631-1679)",
-      "lesson": "There are three “species:” God, the source of all being, Christ, the “middle nature,” and “creature.”",
+      "lesson": "There are three “species”: God, the source of all being, Christ, the “middle nature,” and “creature.”",
       "takeaway": "Snapshot Monadism, then read the wiki.",
       "example": "“I say, life and figure are distinct attributes of one substance, and as one and the same body may be transmuted into all kinds of figures; and as the perfecter figure comprehends that which is more imperfect; so one and the same body may be transmuted from one degree of life to another more perfect, which always comprehends in it the inferior.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Conway_(philosopher)",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-aristotle-29cab993",
@@ -107,7 +107,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Aristotle",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-arthur-schopenhauer-51165051",
@@ -122,7 +122,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-auguste-comte-389472ab",
@@ -137,7 +137,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Auguste_Comte",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-augustine-of-hippo-6b723679",
@@ -152,7 +152,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-ayn-rand-3ed20891",
@@ -160,14 +160,14 @@
       "title": "Ayn Rand",
       "body": "Many on the modern right have taken inspiration from Ayn Rand, particularly her advocation for rational self-interest and radical individualism.",
       "hook": "Objectivism · (1905-1982)",
-      "lesson": "Humans are heroic and one's own happiness is the moral purpose of life.",
+      "lesson": "Humans are heroic and one’s own happiness is the moral purpose of life.",
       "takeaway": "Snapshot Objectivism, then read the wiki.",
       "example": "“Remember also that the smallest minority on earth is the individual. Those who deny individual rights, cannot claim to be defenders of minorities.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ayn_Rand",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-baruch-spinoza-93d94133",
@@ -182,7 +182,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Baruch_Spinoza",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-bell-hooks-0862b666",
@@ -197,7 +197,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/bell_hooks",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-bertrand-russell-fa2e9b06",
@@ -212,7 +212,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Bertrand_Russell",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-betty-friedan-70d74337",
@@ -227,7 +227,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Betty_Friedan",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-carl-jung-ff162966",
@@ -242,7 +242,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Carl_Jung",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-cicero-5068db3c",
@@ -257,7 +257,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cicero",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-damaris-cudworth-masham-8d733901",
@@ -272,7 +272,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Damaris_Cudworth_Masham",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-dante-alighieri-9ab7b738",
@@ -287,7 +287,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dante_Alighieri",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-david-hume-0506f72d",
@@ -302,7 +302,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/David_Hume",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-denis-diderot-75d800d1",
@@ -317,7 +317,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Denis_Diderot",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-diogenes-28fc9356",
@@ -332,7 +332,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Diogenes",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-edmund-burke-2361b39d",
@@ -347,7 +347,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edmund_Burke",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-edmund-husserl-b03d878d",
@@ -355,14 +355,14 @@
       "title": "Edmund Husserl",
       "body": "Edmund Husserl worked across Epistemology, Ontology.",
       "hook": "Phenomenology · (1859-1938)",
-      "lesson": "Our consciousness for sure exists, we should begin there and build a larger picture of reality.",
+      "lesson": "Our consciousness for sure exists; we should begin there and build a larger picture of reality.",
       "takeaway": "Snapshot Phenomenology, then read the wiki.",
-      "example": "“First, anyone who seriously intends to become a philosopher must \"once in his life\" withdraw into himself and attempt, within himself, to overthrow and build anew all the sciences that, up to then, he has been accepting.”",
+      "example": "“A new fundamental science, pure phenomenology, has developed within philosophy: This is a science of a thoroughly new type and endless scope. It is inferior in methodological rigor to none of the modern sciences. All philosophical disciplines are rooted in pure phenomenology, through whose development, and through it alone, they obtain their proper force.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Edmund_Husserl",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-thomas-aquinas-843f1e7e",
@@ -370,14 +370,14 @@
       "title": "Thomas Aquinas",
       "body": "Thomas Aquinas worked across Metaphysics, Logic, Theology, Mind, Epistemology, Ethics, Politics.",
       "hook": "Thomism · (1225-1274)",
-      "lesson": "Faith is independent from reason; believe provides answers to questions that are undecidable by reason alone.",
+      "lesson": "Faith is independent from reason; belief provides answers to questions that are undecidable by reason alone.",
       "takeaway": "Snapshot Thomism, then read the wiki.",
       "example": "“Reason in man is rather like God in the world.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-thomas-hobbes-eada6ffc",
@@ -392,7 +392,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-thomas-kuhn-e503ac1c",
@@ -402,12 +402,12 @@
       "hook": "Analytic · (1922-1996)",
       "lesson": "To understand how science unfolds we must look at its history, not just logic.",
       "takeaway": "Snapshot Analytic, then read the wiki.",
-      "example": "“\"Normal science\" means research firmly based upon one or more past scientific achievements, achievements that some particular scientific community acknowledges for a time as supplying the foundation for its further practice”",
+      "example": "“In science, as in the playing card experiment, novelty emerges only with difficulty, manifested by resistance, against a background provided by expectation.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Kuhn",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-thomas-nagel-87cc8b86",
@@ -415,14 +415,14 @@
       "title": "Thomas Nagel",
       "body": "Thomas Nagel worked across Politics, Ethics, Philosophy of Mind, Epistemology.",
       "hook": "Analytic philosophy · (1937)",
-      "lesson": "We cannot completely assume a ”view from nowhere,” that is completely abandon our subjectivity.",
+      "lesson": "We cannot completely assume a “view from nowhere” — that is, completely abandon our subjectivity.",
       "takeaway": "Snapshot Analytic philosophy, then read the wiki.",
       "example": "“Eventually, I believe, current attempts to understand the mind by analogy with man-made computers that can perform superbly some of the same external tasks as conscious beings will be recognized as a gigantic waste of time.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Nagel",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-voltaire-0a1bf11a",
@@ -437,7 +437,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Voltaire",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-w-e-b-du-bois-3569a488",
@@ -445,14 +445,14 @@
       "title": "W. E. B. Du Bois",
       "body": "W. E. B. Du Bois worked across Politics, Sociology, History.",
       "hook": "(1868-1963)",
-      "lesson": "We aspire to a broader fuller life.",
+      "lesson": "We aspire to a broader, fuller life.",
       "takeaway": "Snapshot the thinker, then read the wiki.",
       "example": "“To be a poor man is hard, but to be a poor race in a land of dollars is the very bottom of hardships.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-walter-benjamin-21ea4f15",
@@ -467,7 +467,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Walter_Benjamin",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-wilhelm-von-humboldt-00f678ea",
@@ -482,7 +482,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wilhelm_von_Humboldt",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-william-james-779aaba4",
@@ -490,14 +490,14 @@
       "title": "William James",
       "body": "William James worked across Pragmatism, Psychology, Philosophy of Religion, Epistemology, Meaning.",
       "hook": "Pragmatism · (1842-1910)",
-      "lesson": "Something can be said to be true if it does all of its required jobs (conforms to known facts, yields insights/predictions, etc.) is true.",
+      "lesson": "Something can be said to be true if it does all of its required jobs (conforms to known facts, yields insights/predictions, etc.).",
       "takeaway": "Snapshot Pragmatism, then read the wiki.",
       "example": "“All our scientific and philosophic ideals are altars to unknown gods.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_James",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-william-of-ockham-3172e773",
@@ -505,14 +505,14 @@
       "title": "William of Ockham",
       "body": "William of Ockham worked across Metaphysics, Epistemology, Theology, Logic, Ontology, Politics.",
       "hook": "Scholasticism · (1285-1347)",
-      "lesson": "Logic differs from the natural order of things as necessity exists in the former but not the later.",
+      "lesson": "Logic differs from the natural order of things as necessity exists in the former but not the latter.",
       "takeaway": "Snapshot Scholasticism, then read the wiki.",
       "example": "“It is pointless to do with more what can be done with fewer.”",
       "source": "Philosophers API",
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/William_of_Ockham",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-xenophanes-1a1d6463",
@@ -527,7 +527,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Xenophanes",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     },
     {
       "id": "phil-zeno-f6b6f3c0",
@@ -542,7 +542,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Zeno_of_Elea",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-03T14:51:58.801Z"
+      "ingestedAt": "2026-12-04T20:35:47.549Z"
     }
   ]
 }
