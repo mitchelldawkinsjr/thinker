@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:11:47.721Z",
+  "updatedAt": "2026-12-06T20:12:03.084Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-319",
-      "reference": "Acts 10:43",
-      "text": "All the prophets testify about him, that through his name everyone who believes in him will receive remission of sins.”",
-      "translation": "WEB",
-      "hook": "Daily promise · November 14th",
-      "lesson": "Rejoice in your justified state, you who believe! Even the prophets of old marvel at the proclamation of the forgiveness that would be bought you! Yours is the gift eternal! Yours is the very life of the Slain Lamb! Your future is assured and none may thwart your eternal and heavenly life. Again I say rejoice, believer! Rejoice and go forth in His Spirit in all righteousness! Open the full Blue Letter Bible reading for November 14th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=319",
-      "bookId": 44,
-      "chapter": 10,
-      "verseStart": 43,
-      "verseEnd": 43,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-320",
       "reference": "Psalm 119:160",
       "text": "All of your words are truth. Every one of your righteous ordinances endures forever. SIN AND SHIN",
@@ -2474,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-280",
-      "reference": "John 16:13",
-      "text": "However when he, the Spirit of truth, has come, he will guide you into all truth, for he will not speak from himself; but whatever he hears, he will speak. He will declare to you things that are coming.",
+      "id": "blb-promise-doy-340",
+      "reference": "Luke 8:21",
+      "text": "But he answered them, “My mother and my brothers are these who hear the word of God, and do it.”",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 6th",
-      "lesson": "Truth is like a vast cavern into which we desire to enter, but we are not able to traverse it alone. At the entrance it is clear and bright; but if we would go further and explore its innermost recesses, we must have a guide, or we shall lose ourselves. The Holy Spirit, who knows all truth perfectly, is the appointed guide of all true believers, and He conducts them as they are able to bear it, from one inner cham…",
+      "hook": "Daily promise · December 5th",
+      "lesson": "Christ had earthly family members, yet here He defines those who are His true family: it is we who hear the word of God and put it into practice. Paul affirms this idea in Romans 8:17 by saying we are joint-heirs with Christ. So believe and go forth living righteously, knowing that you are of the family of God. Open the full Blue Letter Bible reading for December 5th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=280",
-      "bookId": 43,
-      "chapter": 16,
-      "verseStart": 13,
-      "verseEnd": 13,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=340",
+      "bookId": 42,
+      "chapter": 8,
+      "verseStart": 21,
+      "verseEnd": 21,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-281",
@@ -3518,21 +3500,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-280",
-      "reference": "John 4:14",
-      "text": "but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life.”",
+      "id": "blb-checkbook-doy-340",
+      "reference": "Isaiah 33:16",
+      "text": "he will dwell on high. His place of defense will be the fortress of rocks. His bread will be supplied. His waters will be sure.",
       "translation": "WEB",
-      "hook": "Morning reading · October 6th",
-      "lesson": "He who is a believer in Jesus finds enough in his Lord to satisfy him now, and to content him for evermore. The believer is not the man whose days are weary for want of comfort, and whose nights are long from absence of heart-cheering thought, for he finds in religion such a spring of joy, such a fountain of consolation, that he is content and happy. Put him in a dungeon and he will find good company; place him in…",
+      "hook": "Faith's Checkbook · December 5th",
+      "lesson": "The man to whom God has given grace to be of blameless life dwells in perfect security. He dwells on high, above the world, out of gunshot of the enemy, and near to Heaven. He has high aims and motives, and he finds high comforts and company. He rejoices in the mountains of eternal love, wherein he has his abode.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=280&Time=am",
-      "bookId": 43,
-      "chapter": 4,
-      "verseStart": 14,
-      "verseEnd": 14,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=340",
+      "bookId": 23,
+      "chapter": 33,
+      "verseStart": 16,
+      "verseEnd": 16,
       "pool": "evergreen"
     },
     {
@@ -4577,6 +4559,24 @@
       "chapter": 18,
       "verseStart": 10,
       "verseEnd": 10,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-340",
+      "reference": "Matthew 7:7",
+      "text": "“Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 5th",
+      "lesson": "We know of a place in England still existing, where a dole of bread is served to every passerby who chooses to ask for it. Whoever the traveller may be, he has but to knock at the door of St. Cross Hospital, and there is the dole of bread for him. Jesus Christ so loveth sinners that He has built a St. Cross Hospital, so that whenever a sinner is hungry, he has but to knock and have his wants supplied. Nay, He has…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=340&Time=am",
+      "bookId": 40,
+      "chapter": 7,
+      "verseStart": 7,
+      "verseEnd": 7,
       "pool": "evergreen"
     }
   ]
