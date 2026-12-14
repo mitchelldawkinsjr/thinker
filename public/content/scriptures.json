@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:36:19.070Z",
+  "updatedAt": "2026-12-14T03:35:45.605Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -185,24 +185,6 @@
       "chapter": 3,
       "verseStart": 1,
       "verseEnd": 1,
-      "pool": "evergreen"
-    },
-    {
-      "id": "micah-6-8",
-      "reference": "Micah 6:8",
-      "text": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
-      "translation": "WEB",
-      "hook": "Three verbs beat a thousand slogans.",
-      "lesson": "Justice, mercy, humility — a compact ethics checklist for power.",
-      "topicIds": [
-        "politics",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/33/6/",
-      "bookId": 33,
-      "chapter": 6,
-      "verseStart": 8,
-      "verseEnd": 8,
       "pool": "evergreen"
     },
     {
@@ -2096,42 +2078,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-326",
-      "reference": "Job 11:6",
-      "text": "that he would show you the secrets of wisdom! For true wisdom has two sides. Know therefore that God exacts of you less than your iniquity deserves.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 21st",
-      "lesson": "How fortunate are we who have embraced the cross by faith! The mercy of the Lord is ever on our side. Through flood and fire, the mercy of the Maker of Heaven will make our road safeneither righteous wrath nor villainous treachery shall stay our path, for the Lord has made it sure against such opposition. Rejoice that your way to heaven is guarded, O believer! Open the full Blue Letter Bible reading for November 21st.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=326",
-      "bookId": 18,
-      "chapter": 11,
-      "verseStart": 6,
-      "verseEnd": 6,
-      "pool": "daily"
-    },
-    {
-      "id": "blb-promise-doy-327",
-      "reference": "Psalm 9:10",
-      "text": "Those who know your name will put their trust in you, for you, Yahweh, have not forsaken those who seek you.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 22nd",
-      "lesson": "Because of His amazing faithfulness to His children, we continue to trust in Him. As we place our faith in Christ, we come to know of His abounding goodness and mercy. Truly, His lovingkindness is visable in the life of the believer. For we serve such a wonderful and faithful God! Open the full Blue Letter Bible reading for November 22nd.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=327",
-      "bookId": 19,
-      "chapter": 9,
-      "verseStart": 10,
-      "verseEnd": 10,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-328",
       "reference": "Philippians 4:13",
       "text": "I can do all things through Christ, who strengthens me.",
@@ -2474,40 +2420,40 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-287",
-      "reference": "2 Chronicles 7:14",
-      "text": "if my people, who are called by my name, will humble themselves, pray, seek my face, and turn from their wicked ways; then I will hear from heaven, will forgive their sin, and will heal their land.",
+      "id": "blb-promise-doy-347",
+      "reference": "Revelation 3:5",
+      "text": "He who overcomes will be arrayed in white garments, and I will in no way blot his name out of the book of life, and I will confess his name before my Father, and before his angels.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 13th",
-      "lesson": "Called by the name of the Lord, we are nevertheless erring men and women. What a mercy it is that our God is ready to forgive! Whenever we sin let us hasten to the mercy-seat of our God, seeking pardon. We are to humble ourselves. Should we not be humbled by the fact that after receiving so much love we yet transgress? O Lord, we bow before thee in the dust, and own our grievous ingratitude. Oh, the infamy of sin!…",
+      "hook": "Daily promise · December 12th",
+      "lesson": "Rejoice, O believer, that your life is bound up in Christ! Rejoice that in His holiness, you are likewise holy! Rejoice that in His eternal glorification, you are likewise glorified! Stand true in your faith, and you shall evermore be clothed in the incorruptible and evermore shall you be given the gift of life eternal. Open the full Blue Letter Bible reading for December 12th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=287",
-      "bookId": 14,
-      "chapter": 7,
-      "verseStart": 14,
-      "verseEnd": 14,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=347",
+      "bookId": 66,
+      "chapter": 3,
+      "verseStart": 5,
+      "verseEnd": 5,
+      "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-288",
-      "reference": "Matthew 10:32",
-      "text": "Everyone therefore who confesses me before men, him I will also confess before my Father who is in heaven.",
+      "id": "blb-promise-doy-348",
+      "reference": "Psalm 1:3",
+      "text": "He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 14th",
-      "lesson": "Gracious promise! It is a great Joy to me to confess my Lord. Whatever my faults may be, I am not ashamed of Jesus, nor do I fear to declare the doctrines of His cross. O Lord, I have not hid thy righteousness within my heart. Sweet is the prospect which the text sets before me! Friends forsake and enemies exult, but the Lord does not disown His servant. Doubtless my Lord will own me even here, and give me new tok…",
+      "hook": "Daily promise · December 13th",
+      "lesson": "My Prayer: Lord, may I be firmly planted in Your word and truth! May I always find delight in Your face as I meditate on Your great lovingkindness! Yet I am so undeserving, You have allowed me to serve You. Truly, I stand in awe at your faithfulness and Your goodness! Open the full Blue Letter Bible reading for December 13th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=288",
-      "bookId": 40,
-      "chapter": 10,
-      "verseStart": 32,
-      "verseEnd": 32,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=348",
+      "bookId": 19,
+      "chapter": 1,
+      "verseStart": 3,
+      "verseEnd": 3,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-289",
@@ -3518,39 +3464,39 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-287",
-      "reference": "2 Corinthians 7:10",
-      "text": "For godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death.",
+      "id": "blb-checkbook-doy-347",
+      "reference": "Isaiah 30:15",
+      "text": "For thus said the Lord Yahweh, the Holy One of Israel, “You will be saved in returning and rest. Your strength will be in quietness and in confidence.” You refused,",
       "translation": "WEB",
-      "hook": "Morning reading · October 13th",
-      "lesson": "Genuine, spiritual mourning for sin is the work of the Spirit of God. Repentance is too choice a flower to grow in nature's garden. Pearls grow naturally in oysters, but penitence never shows itself in sinners except divine grace works it in them. If thou hast one particle of real hatred for sin, God must have given it thee, for human nature's thorns never produced a single fig. \"That which is born of the flesh is…",
+      "hook": "Faith's Checkbook · December 12th",
+      "lesson": "It is always weakness to be fretting and worrying, questioning and mistrusting. What can we do if we wear ourselves to skin and bone? Can we gain anything by fearing and fuming? Do we not unfit ourselves for action, and unhinge our minds for wise decision? We are sinking by our struggles when we might float by faith. Oh, for grace to be quiet! Why run from house to house to repeat the weary story which makes us mo…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=287&Time=am",
-      "bookId": 47,
-      "chapter": 7,
-      "verseStart": 10,
-      "verseEnd": 10,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=347",
+      "bookId": 23,
+      "chapter": 30,
+      "verseStart": 15,
+      "verseEnd": 15,
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-288",
-      "reference": "Philippians 3:8",
-      "text": "Yes most certainly, and I count all things to be a loss for the excellency of the knowledge of Christ Jesus, my Lord, for whom I suffered the loss of all things, and count them nothing but refuse, that I may gain Christ",
+      "id": "blb-checkbook-doy-348",
+      "reference": "Zechariah 14:7",
+      "text": "It will be a unique day which is known to Yahweh; not day, and not night; but it will come to pass, that at evening time there will be light.",
       "translation": "WEB",
-      "hook": "Morning reading · October 14th",
-      "lesson": "Spiritual knowledge of Christ will be a personal knowledge. I cannot know Jesus through another person's acquaintance with Him. No, I must know Him myself; I must know Him on my own account. It will be an intelligent knowledge-I must know Him, not as the visionary dreams of Him, but as the Word reveals Him. I must know His natures, divine and human. I must know His offices-His attributes-His works-His shame-His gl…",
+      "hook": "Faith's Checkbook · December 13th",
+      "lesson": "It is a surprise that it should be so; for all things threaten that at evening time it shall be dark. God is wont to work in a way so much above our fears and beyond our hopes, that we are greatly amazed, and are led to praise His sovereign grace. No, it shall not be with us as our hearts are prophesying: the dark will not deepen into midnight, but it will on a sudden brighten into day. Never let us despair. In th…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=288&Time=am",
-      "bookId": 50,
-      "chapter": 3,
-      "verseStart": 8,
-      "verseEnd": 8,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=348",
+      "bookId": 38,
+      "chapter": 14,
+      "verseStart": 7,
+      "verseEnd": 7,
       "pool": "evergreen"
     },
     {
@@ -4577,6 +4523,42 @@
       "chapter": 5,
       "verseStart": 24,
       "verseEnd": 24,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-347",
+      "reference": "Habakkuk 3:6",
+      "text": "He stood, and shook the earth. He looked, and made the nations tremble. The ancient mountains were crumbled. The age-old hills collapsed. His ways are eternal.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 12th",
+      "lesson": "What He hath done at one time, He will do yet again. Man's ways are variable, but God's ways are everlasting. There are many reasons for this most comforting truth: among them are the following-the Lord's ways are the result of wise deliberation; He ordereth all things according to the counsel of His own will. Human action is frequently the hasty result of passion, or fear, and is followed by regret and alteration…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=347&Time=am",
+      "bookId": 35,
+      "chapter": 3,
+      "verseStart": 6,
+      "verseEnd": 6,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-348",
+      "reference": "Ezra 7:22",
+      "text": "up to one hundred talents of silver, and to one hundred cors of wheat, and to one hundred baths of wine, and to one hundred baths of oil, and salt without prescribing how much.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 13th",
+      "lesson": "Salt was used in every offering made by fire unto the Lord, and from its preserving and purifying properties it was the grateful emblem of divine grace in the soul. It is worthy of our attentive regard that, when Artaxerxes gave salt to Ezra the priest, he set no limit to the quantity, and we may be quite certain that when the King of kings distributes grace among His royal priesthood, the supply is not cut short…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=348&Time=am",
+      "bookId": 15,
+      "chapter": 7,
+      "verseStart": 22,
+      "verseEnd": 22,
       "pool": "evergreen"
     }
   ]
