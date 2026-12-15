@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:35:45.605Z",
+  "updatedAt": "2026-12-15T09:53:36.635Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -185,6 +185,24 @@
       "chapter": 3,
       "verseStart": 1,
       "verseEnd": 1,
+      "pool": "evergreen"
+    },
+    {
+      "id": "micah-6-8",
+      "reference": "Micah 6:8",
+      "text": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
+      "translation": "WEB",
+      "hook": "Three verbs beat a thousand slogans.",
+      "lesson": "Justice, mercy, humility — a compact ethics checklist for power.",
+      "topicIds": [
+        "politics",
+        "mental-models"
+      ],
+      "sourceUrl": "https://bolls.life/WEB/33/6/",
+      "bookId": 33,
+      "chapter": 6,
+      "verseStart": 8,
+      "verseEnd": 8,
       "pool": "evergreen"
     },
     {
@@ -2078,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-328",
-      "reference": "Philippians 4:13",
-      "text": "I can do all things through Christ, who strengthens me.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 23rd",
-      "lesson": "When Paul wrote that he could do all things through Christ, we have to understand it in light of his circumstances. Paul declares that he could find contentment (and even joy) in every situation. Though we may not be in the most desirable place, we should find contentment and joy, knowing that Christ will give us the strength to get through anything. Open the full Blue Letter Bible reading for November 23rd.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=328",
-      "bookId": 50,
-      "chapter": 4,
-      "verseStart": 13,
-      "verseEnd": 13,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-329",
       "reference": "John 4:14",
       "text": "but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life.”",
@@ -2456,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-289",
-      "reference": "John 6:57",
-      "text": "As the living Father sent me, and I live because of the Father; so he who feeds on me, he will also live because of me.",
+      "id": "blb-promise-doy-349",
+      "reference": "Psalm 18:28",
+      "text": "For you will light my lamp, Yahweh. My God will light up my darkness.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 15th",
-      "lesson": "We live by virtue of our union with the Son of God. As God-man Mediator, the Lord Jesus lives by the self-existent Father who has sent Him, and in the same manner we live by the Saviour who has quickened us. He who is the source of our life is also the sustenance of it. Living is sustained by feeding. We must support the spiritual life by spiritual food, and that spiritual food is the Lord Jesus. Not His life, or…",
+      "hook": "Daily promise · December 14th",
+      "lesson": "The earth is a haven for darkness and the things that lurk and creep. Foul is the world and thick is its shadow. The dim murk of this fallen land threatens all that is living and fair. We would be swallowed and bound in slavery to that dark roiling but that we are become children of light. The Father of Light guides our paths and so our ways become clear. His Son is the Light of the world and the darkness flees from before His glory! Abide in Him, dear believer, and rejoice that you can now see! Open the full Blue Letter Bible reading for December 14th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=289",
-      "bookId": 43,
-      "chapter": 6,
-      "verseStart": 57,
-      "verseEnd": 57,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=349",
+      "bookId": 19,
+      "chapter": 18,
+      "verseStart": 28,
+      "verseEnd": 28,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-290",
@@ -3500,21 +3500,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-289",
-      "reference": "Malachi 3:2",
-      "text": "“But who can endure the day of his coming? And who will stand when he appears? For he is like a refiner’s fire, and like launderer’s soap;",
+      "id": "blb-checkbook-doy-349",
+      "reference": "Revelation 21:5",
+      "text": "He who sits on the throne said, “Behold, I am making all things new.” He said, “Write, for these words of God are faithful and true.”",
       "translation": "WEB",
-      "hook": "Morning reading · October 15th",
-      "lesson": "His first coming was without external pomp or show of power, and yet in truth there were few who could abide its testing might. Herod and all Jerusalem with him were stirred at the news of the wondrous birth. Those who supposed themselves to be waiting for Him, showed the fallacy of their professions by rejecting Him when He came. His life on earth was a winnowing fan, which tried the great heap of religious profe…",
+      "hook": "Faith's Checkbook · December 14th",
+      "lesson": "Glory be to His name! All things need making new, for they are sadly battered and worn by sin. It is time that the old vesture was rolled up and laid aside, and that creation put on her Sunday suit. But no one else can make all things new except the Lord who made them at the first; for it needs as much power to make out of evil as to make out of nothing. Our Lord Jesus has undertaken the task, and He is fully comp…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=289&Time=am",
-      "bookId": 39,
-      "chapter": 3,
-      "verseStart": 2,
-      "verseEnd": 2,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=349",
+      "bookId": 66,
+      "chapter": 21,
+      "verseStart": 5,
+      "verseEnd": 5,
       "pool": "evergreen"
     },
     {
@@ -4559,6 +4559,24 @@
       "chapter": 7,
       "verseStart": 22,
       "verseEnd": 22,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-349",
+      "reference": "Psalm 84:7",
+      "text": "They go from strength to strength. Everyone of them appears before God in Zion.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 14th",
+      "lesson": "They go from strength to strength. There are various renderings of these words, but all of them contain the idea of progress. Our own good translation of the authorized version is enough for us this morning. \"They go from strength to strength.\" That is, they grow stronger and stronger. Usually, if we are walking, we go from strength to weakness; we start fresh and in good order for our journey, but by-and-by the r…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=349&Time=am",
+      "bookId": 19,
+      "chapter": 84,
+      "verseStart": 7,
+      "verseEnd": 7,
       "pool": "evergreen"
     }
   ]
