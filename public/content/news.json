@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:51:57.501Z",
+  "updatedAt": "2026-12-16T05:45:44.838Z",
   "items": [
     {
       "id": "rss-dd70800eb20e",
@@ -8,7 +8,7 @@
       "lesson": "Booker T.  Washington — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=-Qcw3xU0D6s",
-      "publishedAt": "2026-12-15T09:51:54.241Z",
+      "publishedAt": "2026-12-16T05:45:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -33,7 +33,7 @@
       "lesson": "Shirley Chisholm - The First Black Congresswoman — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=gyEy_RRIEhE",
-      "publishedAt": "2026-12-15T09:50:54.241Z",
+      "publishedAt": "2026-12-16T05:44:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -58,7 +58,7 @@
       "lesson": "Malcolm X - How Did He Inspire a Movement? — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=7LPjysBIhBk",
-      "publishedAt": "2026-12-15T09:49:54.241Z",
+      "publishedAt": "2026-12-16T05:43:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -83,7 +83,7 @@
       "lesson": "The L.A. Riots — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=eesevuappqk",
-      "publishedAt": "2026-12-15T09:48:54.241Z",
+      "publishedAt": "2026-12-16T05:42:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -108,7 +108,7 @@
       "lesson": "The History of Negro League Baseball — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=GF3VZW72LO8",
-      "publishedAt": "2026-12-15T09:47:54.241Z",
+      "publishedAt": "2026-12-16T05:41:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -133,7 +133,7 @@
       "lesson": "The Roll Back — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=MVbo11hewjM",
-      "publishedAt": "2026-12-15T09:46:54.241Z",
+      "publishedAt": "2026-12-16T05:40:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -158,7 +158,7 @@
       "lesson": "Free Black Americans Before Civil War — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=oKirXxkxvvs",
-      "publishedAt": "2026-12-15T09:45:54.241Z",
+      "publishedAt": "2026-12-16T05:39:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -183,7 +183,7 @@
       "lesson": "The Movement and Campus Violence — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
       "sourceUrl": "https://www.youtube.com/watch?v=vcnTYvb6bA0",
-      "publishedAt": "2026-12-15T09:44:54.241Z",
+      "publishedAt": "2026-12-16T05:38:44.036Z",
       "expiresAt": "2026-12-23T05:37:13.279Z",
       "topicIds": [
         "history"
@@ -198,6 +198,2974 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-a9b11320bf8e",
+      "hook": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "lesson": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "expiresAt": "2026-12-30T05:45:41.075Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "building-products"
+      ],
+      "feedId": "latent-space",
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/210a4121-8771-46b5-8928-e793b6445ef7/the-art-of-unshredding.png?t=1797397715",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d40a0a705636",
+      "hook": "Modi in Brussels: What’s on the agenda as EU, India set to sign…",
+      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "lesson": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "publishedAt": "2026-12-16T05:09:41.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f3cea0b421f3",
+      "hook": "12am ET, December 16 | The latest headlines from NPR",
+      "title": "12am ET, December 16 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8d00b98c-e32a-4f50-82c0-6b51f8cfdd1c/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=8d00b98c-e32a-4f50-82c0-6b51f8cfdd1c&feed=O9WlY7a5&t=podcast&e=nx-s1-20261216-0000-long&p=500005&d=280&size=4586728",
+      "publishedAt": "2026-12-16T05:09:27.000Z",
+      "expiresAt": "2026-12-30T05:45:37.436Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8d00b98c-e32a-4f50-82c0-6b51f8cfdd1c/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=8d00b98c-e32a-4f50-82c0-6b51f8cfdd1c&feed=O9WlY7a5&t=podcast&e=nx-s1-20261216-0000-long&p=500005&d=280&size=4586728"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-8eab5caa2fc1",
+      "hook": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+      "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+      "lesson": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+      "publishedAt": "2026-12-16T04:54:05.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-9ba0da61714f",
+      "hook": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+      "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+      "lesson": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean. Colombian authorities say the shipment, reportedly bound for Costa Rica, is worth more than $157 million and is the country’s largest Pacific Ocean seizure this year. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/eaf13f4d-c5ec-4976-8bc4-b522005076ec/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-16T04:53:05.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/eaf13f4d-c5ec-4976-8bc4-b522005076ec/image.jpg?t=1797396780&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/eaf13f4d-c5ec-4976-8bc4-b522005076ec/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3cd1e7039833",
+      "hook": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+      "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+      "lesson": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+      "publishedAt": "2026-12-16T04:49:01.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-8cd64d3515c8",
+      "hook": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+      "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+      "lesson": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+      "publishedAt": "2026-12-16T04:44:00.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-ede3229fc2a2",
+      "hook": "Tech firms say they busted recruitment campaign for Russia’s war in…",
+      "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+      "lesson": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+      "publishedAt": "2026-12-16T04:21:37.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-39bdc28cbc79",
+      "hook": "11pm ET, December 15 | The latest headlines from NPR",
+      "title": "11pm ET, December 15 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/760ea50d-affd-43a1-91d7-87860720b1aa/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=760ea50d-affd-43a1-91d7-87860720b1aa&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-2300-long&p=500005&d=280&size=4586728",
+      "publishedAt": "2026-12-16T04:09:32.000Z",
+      "expiresAt": "2026-12-30T05:45:37.436Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/760ea50d-affd-43a1-91d7-87860720b1aa/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=760ea50d-affd-43a1-91d7-87860720b1aa&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-2300-long&p=500005&d=280&size=4586728"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-24a369fad4e8",
+      "hook": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+      "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+      "lesson": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+      "publishedAt": "2026-12-16T03:48:34.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-9aaf70b400f2",
+      "hook": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
+      "title": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
+      "lesson": "Live updates on the 2027 IPL player auction, PSL player announcements, withdrawals, salaries and teams.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
+      "publishedAt": "2026-12-16T03:45:00.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1f347251eab1",
+      "hook": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "lesson": "Muse app will be available only on iOS in India at launch",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cc0780173953",
+      "hook": "Algeria’s Olympic champion Imane Khelif wins first professional…",
+      "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+      "lesson": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+      "publishedAt": "2026-12-16T03:24:06.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-111e83d102da",
+      "hook": "10pm ET, December 15 | The latest headlines from NPR",
+      "title": "10pm ET, December 15 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0a703001-13fe-4f87-baf1-72e79974ab69/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=0a703001-13fe-4f87-baf1-72e79974ab69&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-2200-long&p=500005&d=280&size=4586728",
+      "publishedAt": "2026-12-16T03:09:35.000Z",
+      "expiresAt": "2026-12-30T05:45:37.436Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0a703001-13fe-4f87-baf1-72e79974ab69/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=0a703001-13fe-4f87-baf1-72e79974ab69&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-2200-long&p=500005&d=280&size=4586728"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-e90d5b76777e",
+      "hook": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+      "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+      "lesson": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
+      "publishedAt": "2026-12-16T03:06:25.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-21711d240dc5",
+      "hook": "US Border Patrol agent charged with murder of Alex Pretti",
+      "title": "US Border Patrol agent charged with murder of Alex Pretti",
+      "lesson": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+      "publishedAt": "2026-12-16T02:56:01.000Z",
+      "expiresAt": "2026-12-19T05:45:37.254Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-53d626625271",
+      "hook": "US Border Patrol agent charged with murder of Alex Pretti",
+      "title": "US Border Patrol agent charged with murder of Alex Pretti",
+      "lesson": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead during an immigration crackdown in Minneapolis in January. Prosecutors allege Ochoa fired eight of the 10 gunshots that struck Pretti. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/4875ab70-e98f-4abc-901e-b522002fc770/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-16T02:54:07.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/4875ab70-e98f-4abc-901e-b522002fc770/image.jpg?t=1797389650&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/4875ab70-e98f-4abc-901e-b522002fc770/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fcd8b335496c",
+      "hook": "Barcelona team bus attacked by Zaragoza fans",
+      "title": "Barcelona team bus attacked by Zaragoza fans",
+      "lesson": "Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans as it arrived at the stadium ahead of the two sides’ Copa del Rey clash in Spain. At least two windows were shattered in the incident, which Real Zaragoza has condemned. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X :",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3c38bd66-e3a6-42ed-ba4e-b522002aa82f/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-16T02:35:25.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3c38bd66-e3a6-42ed-ba4e-b522002aa82f/image.jpg?t=1797388520&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3c38bd66-e3a6-42ed-ba4e-b522002aa82f/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f8942283f09c",
+      "hook": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "lesson": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured. Ukrainian President Volodymyr Zelenskyy accused Moscow of undermining peace efforts, as Ukraine and Russia proceeded with a major US-backed prisoner exchange. Subscribe to our channel: http://bit.ly/AJSubscribe",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3a4c633c-258b-46a8-be7f-b52200233444/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-16T02:08:21.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3a4c633c-258b-46a8-be7f-b52200233444/image.jpg?t=1797386893&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3a4c633c-258b-46a8-be7f-b52200233444/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-053a5c9b73f3",
+      "hook": "Supreme Court denies Washington teen's request to ban trans athletes…",
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+      "lesson": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+      "publishedAt": "2026-12-16T02:03:40.000Z",
+      "expiresAt": "2026-12-19T05:45:37.418Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6b%2Fa0%2F3343770c48138d851c965adcce0c%2Fgettyimages-2299615542.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state"
+        }
+      ]
+    },
+    {
+      "id": "rss-32156ede08bd",
+      "hook": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+      "lesson": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia. The president also addressed US restrictions on AI tech to China. Al Jazeera’s Kimberly Halkett has the details from Miami. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X :",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7065c9db-ee43-4b21-8cca-b5220016e802/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-16T01:23:34.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7065c9db-ee43-4b21-8cca-b5220016e802/image.jpg?t=1797384206&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7065c9db-ee43-4b21-8cca-b5220016e802/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-30c86e973065",
+      "hook": "Pres. Trump wraps G20 summit with sessions on AI, energy, Central…",
+      "title": "Pres. Trump wraps G20 summit with sessions on AI, energy, Central Asia trade route | House votes down NDAA rule & cancels FISA reauthorization vote | Minneapolis prosecutors charge Border Patrol agent with murder in Alex Pretti shooting",
+      "lesson": "President Donald Trump hosts sessions at the G20 world leaders summit being held at his golf course in Doral, Florida on AI, energy & a Central Asian trade route; U.S. House voted down a rule to bring up annual defense authorization bill, as talks continue between Democrats & the White House on adding language about",
+      "source": "C-SPAN · Washington Today",
+      "sourceUrl": "https://traffic.megaphone.fm/CSPAN3958073216.mp3",
+      "publishedAt": "2026-12-16T00:56:00.000Z",
+      "expiresAt": "2026-12-19T05:45:38.805Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "cspan-washington-today",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.megaphone.fm/CSPAN3958073216.mp3"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.c-span.org/"
+        }
+      ]
+    },
+    {
+      "id": "rss-78f669fb34e3",
+      "hook": "Died: Bill Gothard, Controversial Minister Whose Movement Shaped…",
+      "title": "Died: Bill Gothard, Controversial Minister Whose Movement Shaped Millions",
+      "lesson": "Bill Gothard, the controversial minister who advocated for homeschooling, large families, male family leadership, women dressing modestly, and other conservative lifestyle choices through his Institute in Basic Life Principles (IBLP), died on December 15 after a long illness. He was 92. Gothard suffered a heart attack",
+      "source": "Christianity Today",
+      "sourceUrl": "https://www.christianitytoday.com/2026/12/died-bill-gothard-homeschooling-duggar-family-iblp/",
+      "publishedAt": "2026-12-16T00:34:03.000Z",
+      "expiresAt": "2026-12-30T05:45:38.527Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christianity-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christianitytoday.com/2026/12/died-bill-gothard-homeschooling-duggar-family-iblp/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ea5f68d8d07d",
+      "hook": "Apartment evictions spark violent clashes in Berlin",
+      "title": "Apartment evictions spark violent clashes in Berlin",
+      "lesson": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction operation at Rigaer 94, a longstanding hub for left-wing activists. Police reported 56 arrests and eight injured officers. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/184ebb13-b722-4ee7-bcba-b52200005f1e/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-16T00:01:32.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/184ebb13-b722-4ee7-bcba-b52200005f1e/image.jpg?t=1797379283&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/184ebb13-b722-4ee7-bcba-b52200005f1e/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b8bce1570411",
+      "hook": "Nasdaq-100 forms a ‘death cross’ — the latest worrying sign for tech…",
+      "title": "Nasdaq-100 forms a ‘death cross’ — the latest worrying sign for tech stocks",
+      "lesson": "Nasdaq-100 forms a ‘death cross’ — the latest worrying sign for tech stocks",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=fba14b4c-66db-4a08-bc94-cecdfb4b1e2c&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T23:54:13.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=fba14b4c-66db-4a08-bc94-cecdfb4b1e2c&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-8af9c100c2fd",
+      "hook": "Using Fly Sprites as a sandboxed code execution environment for…",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "lesson": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "expiresAt": "2026-12-30T05:45:40.953Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3e75f53aaf72",
+      "hook": "Allstate finally admits massive tech outage was caused by AI-driven…",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "lesson": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "rss-65d671fa403f",
+      "hook": "Protesters target British company with links to Israeli arms firm",
+      "title": "Protesters target British company with links to Israeli arms firm",
+      "lesson": "Activists from the group People Against Genocide smashed windows and sprayed red paint on TT Electronics’ office in Fairford, England, protesting the company’s links with Israeli defence contractor Elbit Systems. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/6ebc7ae7-b97a-4b76-99e7-b521018528d5/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-15T23:37:00.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/6ebc7ae7-b97a-4b76-99e7-b521018528d5/image.jpg?t=1797377815&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/6ebc7ae7-b97a-4b76-99e7-b521018528d5/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-78048fc4f46b",
+      "hook": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B…",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "lesson": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d45a9d71e4a7",
+      "hook": "James Talarico, in Christmas message, says ICE would lock up baby Jesus",
+      "title": "James Talarico, in Christmas message, says ICE would lock up baby Jesus",
+      "lesson": "Sen.-elect James Talarico says federal immigration authorities would lock up baby Jesus in a Texas detention center if his family arrived in the United States today. The Democrat made the remarks in a Christmas message at the nondenominational Fort Bend Church in Sugar Land,",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/religion-and-faith-james-talarico-christmas-message-says-ice-would-lock-baby-jesus",
+      "publishedAt": "2026-12-15T23:24:13.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/religion-and-faith-james-talarico-christmas-message-says-ice-would-lock-baby-jesus"
+        }
+      ]
+    },
+    {
+      "id": "rss-164447803698",
+      "hook": "Talarico Is The Wolf In Sheep's Clothing Jesus Warned About",
+      "title": "Talarico Is The Wolf In Sheep's Clothing Jesus Warned About",
+      "lesson": "If you were to look up \"wolf\" and \"sheep\" in the dictionary, you'd be greeted with pictures of the animals that correspond to those names. But if you were to search for a \"wolf in sheep's clothing,\" you'd find a photo of Sen.-elect James Talarico, D-Texas. The incoming senator made headlines this weekend after posting",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/religion-and-faith-talarico-wolf-sheeps-clothing-jesus-warned-about",
+      "publishedAt": "2026-12-15T23:24:13.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/2026-12/james-talarico.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/religion-and-faith-talarico-wolf-sheeps-clothing-jesus-warned-about"
+        }
+      ]
+    },
+    {
+      "id": "rss-09550ba45845",
+      "hook": "Why James Talarico's remarks about ICE and baby Jesus struck a nerve",
+      "title": "Why James Talarico's remarks about ICE and baby Jesus struck a nerve",
+      "lesson": "\"If the Holy Family came to America today: Joseph would be picked up by ICE on his way to work,\" Sen.-elect James Talarico told the congregation at a predominantly Black church in Sugar Land, Texas, on Sunday. \"Mary would be detained when she left the maternity ward. And baby Jesus would be locked in a cell at the",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/religion-and-faith-why-james-talaricos-remarks-about-ice-and-baby-jesus-struck-nerve",
+      "publishedAt": "2026-12-15T23:24:13.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/religion-and-faith-why-james-talaricos-remarks-about-ice-and-baby-jesus-struck-nerve"
+        }
+      ]
+    },
+    {
+      "id": "rss-3744da831ebd",
+      "hook": "Still Not Over It! OG Boobie Black Shocks Coach Stormy Wellington…",
+      "title": "Still Not Over It! OG Boobie Black Shocks Coach Stormy Wellington With Sweet Marriage Proposal (VIDEOS)",
+      "lesson": "Coach Stormy Wellington is still celebrating her surprise engagement to her partner, OG Boobie Black. The rapper got on one knee, poppin’ THEE question to a woman he says has no flaws! And he went big for the occasion, even tapping his close friend and musician Jacquees to bless the moment with his vocals. Through",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/coach-stormy-wellington-og-boobie-black-engaged-proposal-videos/",
+      "publishedAt": "2026-12-15T23:20:04.000Z",
+      "expiresAt": "2026-12-30T05:45:39.180Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Coach-Stormy-Wellington-OG-Boobie-Black-Engaged-Proposal-Videos-e1797375096169.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/coach-stormy-wellington-og-boobie-black-engaged-proposal-videos/"
+        }
+      ]
+    },
+    {
+      "id": "rss-22d554dbc3a4",
+      "hook": "Ye Lets 10-Foot Tall Bianca Censori Robot Name His Next Album",
+      "title": "Ye Lets 10-Foot Tall Bianca Censori Robot Name His Next Album",
+      "lesson": "The robot gets creative. Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/ye-bianca-censori-robot-name-next-album/",
+      "publishedAt": "2026-12-15T23:09:54.000Z",
+      "expiresAt": "2026-12-30T05:45:39.139Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/12/attachment-ye-robotic-bianca-censori.jpeg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/ye-bianca-censori-robot-name-next-album/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ff9bb37f25ca",
+      "hook": "CBS News adds editor's note after omitting Jacky Liang murder…",
+      "title": "CBS News adds editor's note after omitting Jacky Liang murder suspect's family member flipping off crowd",
+      "lesson": "CBS posted footage of a protester yelling and being taken out of the courthouse as Liang murder suspect's family entered",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/media-bias-cbs-news-adds-editors-note-after-omitting-jacky-liang-murder-suspects-family-member-flipping-crowd",
+      "publishedAt": "2026-12-15T23:08:40.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/media-bias-cbs-news-adds-editors-note-after-omitting-jacky-liang-murder-suspects-family-member-flipping-crowd"
+        }
+      ]
+    },
+    {
+      "id": "rss-9615bcba132e",
+      "hook": "17-year-old accused of killing Jacky Liang in NYC subway attack…",
+      "title": "17-year-old accused of killing Jacky Liang in NYC subway attack pleads not guilty",
+      "lesson": "A 17-year-old pleaded not guilty Monday to fatally attacking Brooklyn chef Jacky Liang on a New York City subway platform.",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/media-bias-17-year-old-accused-killing-jacky-liang-nyc-subway-attack-pleads-not-guilty",
+      "publishedAt": "2026-12-15T23:08:39.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/media-bias-17-year-old-accused-killing-jacky-liang-nyc-subway-attack-pleads-not-guilty"
+        }
+      ]
+    },
+    {
+      "id": "rss-7205ea099f8d",
+      "hook": "'Family Member' of Teen Charged in Jacky Liang Killing Flips Off Crowd",
+      "title": "'Family Member' of Teen Charged in Jacky Liang Killing Flips Off Crowd",
+      "lesson": "A woman connected to a suspect charged in the killing of a Chinese immigrant in the New York City subway raised her middle fingers at a crowd of people outside a courtroom on",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/media-bias-family-member-teen-charged-jacky-liang-killing-flips-crowd",
+      "publishedAt": "2026-12-15T23:08:37.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/2026-12/screenshot-2026-12-15-161014.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/media-bias-family-member-teen-charged-jacky-liang-killing-flips-crowd"
+        }
+      ]
+    },
+    {
+      "id": "rss-df74bd2c1a62",
+      "hook": "datasette-agent-sandbox-sprites 0.1a0",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "lesson": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly ,",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "publishedAt": "2026-12-15T22:58:14.000Z",
+      "expiresAt": "2026-12-30T05:45:40.953Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a783570b2fa8",
+      "hook": "datasette-agent-sandbox 0.1a0",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "lesson": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing ,",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "expiresAt": "2026-12-30T05:45:40.953Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fc2b53c5c384",
+      "hook": "BBC lawyers to question Trump under oath next month in defamation case",
+      "title": "BBC lawyers to question Trump under oath next month in defamation case",
+      "lesson": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+      "publishedAt": "2026-12-15T22:37:17.000Z",
+      "expiresAt": "2026-12-19T05:45:37.418Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4867x3000+0+0/resize/4867x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2F4f%2F3709d86a4ee095d7a8eea1338a90%2Fgettyimages-1230452000.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit"
+        }
+      ]
+    },
+    {
+      "id": "rss-c20b9cddc764",
+      "hook": "How will China and the US divide territory in the AI universe?",
+      "title": "How will China and the US divide territory in the AI universe?",
+      "lesson": "Leaders are discussing the future of AI on the final day of this year's G20 summit in Florida - hosted at Donald Trump's golf resort. The president himself says the industry shouldn't be over regulated - although even he's admitted it's developing incredibly fast - and that other countries need to talk about it. Trump",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/b36ef192-565e-41a3-956c-b52101724b14/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-15T22:28:45.000Z",
+      "expiresAt": "2026-12-19T05:45:37.384Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/b36ef192-565e-41a3-956c-b52101724b14/image.jpg?t=1797373694&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/b36ef192-565e-41a3-956c-b52101724b14/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-10d3d1942d13",
+      "hook": "datasette-secrets 0.3a1",
+      "title": "datasette-secrets 0.3a1",
+      "lesson": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags:",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "publishedAt": "2026-12-15T22:27:05.000Z",
+      "expiresAt": "2026-12-30T05:45:40.953Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "imageUrl": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ad1a879670b6",
+      "hook": "Nvidia’s stock has officially shed half its value in less than 50…",
+      "title": "Nvidia’s stock has officially shed half its value in less than 50 trading days",
+      "lesson": "Nvidia’s stock has officially shed half its value in less than 50 trading days",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T22:22:09.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-2d9006abcb09",
+      "hook": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "lesson": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T22:17:57.000Z",
+      "expiresAt": "2026-12-19T05:45:38.149Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-83d894bc5cdb",
+      "hook": "Tired of bailouts and tariff losses, farmers want a Farm Bill that…",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+      "lesson": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+      "publishedAt": "2026-12-15T22:06:56.000Z",
+      "expiresAt": "2026-12-19T05:45:37.418Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F8d%2F94867f794b6c8c17f3ddda227a03%2Ffarm-pic.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability"
+        }
+      ]
+    },
+    {
+      "id": "rss-c43674b08308",
+      "hook": "Did Dionne Warwick Officially Announce Her Retirement?",
+      "title": "Did Dionne Warwick Officially Announce Her Retirement?",
+      "lesson": "“I want you to know how much I’ve loved you and I hope that I’ve given back all the joy and tenderness and care that you’ve given me,” the legendary singer",
+      "source": "Vibe",
+      "sourceUrl": "https://www.vibe.com/music/music-news/dionne-warwick-retirement-announcement-1235207129/",
+      "publishedAt": "2026-12-15T22:01:31.000Z",
+      "expiresAt": "2026-12-30T05:45:39.159Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "vibe",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.vibe.com/music/music-news/dionne-warwick-retirement-announcement-1235207129/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cc356e306bab",
+      "hook": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "lesson": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a",
+      "source": "Latent Space",
+      "sourceUrl": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "expiresAt": "2026-12-30T05:45:41.075Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "building-products"
+      ],
+      "feedId": "latent-space",
+      "imageUrl": "https://i.ytimg.com/vi/RCHv_id4yJU/maxresdefault.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3"
+        }
+      ]
+    },
+    {
+      "id": "rss-7ceefa0414bb",
+      "hook": "Nvidia is latest to challenge Jev with its first open weight…",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "lesson": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "publishedAt": "2026-12-15T21:34:10.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        }
+      ]
+    },
+    {
+      "id": "rss-0904c503f40d",
+      "hook": "That’s Family! Karrueche Tran Reacts To Deiondra Sanders Calling Her…",
+      "title": "That’s Family! Karrueche Tran Reacts To Deiondra Sanders Calling Her “Step Mommy” (VIDEO)",
+      "lesson": "Karrueche Tran is embracing all sides of being Deion Sanders’ lady — from presenting as a “coach’s wife” to being “Lil Grandma.” Now, she’s adding another nickname to her books, thanks to Deion’s daughter, Deiondra Sanders. And fans are loving the energy between the ladies in the football coach’s life. RELATED: Ten",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/karrueche-tran-deiondra-sanders-fan-reactions-step-mama-stepmother-video/",
+      "publishedAt": "2026-12-15T21:33:37.000Z",
+      "expiresAt": "2026-12-30T05:45:39.180Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Karrueche-Tran-Deiondra-Sanders-Fan-Reactions-Step-Mama-Stepmother-Video.png?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/karrueche-tran-deiondra-sanders-fan-reactions-step-mama-stepmother-video/"
+        }
+      ]
+    },
+    {
+      "id": "rss-0772d124db4a",
+      "hook": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the…",
+      "title": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+      "lesson": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T21:28:38.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-af64d65dd4e5",
+      "hook": "Tinashe Says She ‘Looks at Someone Differently’ If They Use AI in…",
+      "title": "Tinashe Says She ‘Looks at Someone Differently’ If They Use AI in the Studio: ‘The Whole Point Is to Be Creative’",
+      "lesson": "The Popstar artist might crash out on you.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/",
+      "publishedAt": "2026-12-15T21:24:23.000Z",
+      "expiresAt": "2026-12-30T05:45:39.079Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://www.billboard.com/wp-content/uploads/2026/03/2226181064-e1773173155552.jpg?w=237&h=147&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3b3eddb6a16a",
+      "hook": "YNW Melly Sees Death Penalty Dropped Before Double-Murder Retrial",
+      "title": "YNW Melly Sees Death Penalty Dropped Before Double-Murder Retrial",
+      "lesson": "He still faces life in prison if found guilty. Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/",
+      "publishedAt": "2026-12-15T21:24:14.000Z",
+      "expiresAt": "2026-12-30T05:45:39.139Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/05/attachment-melly-bond-deferred-header.jpg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/"
+        }
+      ]
+    },
+    {
+      "id": "rss-04ce75d0c702",
+      "hook": "Say, WHAT?! Viral Video Shows Oklahoma Police Stopping Teen For…",
+      "title": "Say, WHAT?! Viral Video Shows Oklahoma Police Stopping Teen For Allegedly Jaywalking On Residential Street Without Sidewalk",
+      "lesson": "An Oklahoma police officer stopped a Black teen for allegedly jaywalking in a now-viral video. Furthermore, the Oklahoma cop is seen detaining the 19-year-old on a residential street with no sidewalk.RELATED: Ohio Mom Arrested After Allegedly Fatally Shooting 12-Year-Old & 14-Year-Old Girls Who Were Fighting Her",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/viral-video-oklahoma-stopping-teen-allegedly-jaywalking-residential-street-sidewalk/",
+      "publishedAt": "2026-12-15T21:19:40.000Z",
+      "expiresAt": "2026-12-30T05:45:39.180Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Oklahoma-police-stop-19-year-old-teen-jaywalking-Tulsa-residential-street-no-sidewalks-video.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/viral-video-oklahoma-stopping-teen-allegedly-jaywalking-residential-street-sidewalk/"
+        }
+      ]
+    },
+    {
+      "id": "rss-20205f78da1d",
+      "hook": "The future of the National Guard in Washington, D.C.",
+      "title": "The future of the National Guard in Washington, D.C.",
+      "lesson": "President Trump deployed the D.C. National Guard to the capital's streets in his first summer back in office, and a number of Republican-led states sent troops to support the mission. But, many of those states will be run by Democrats in January, and we look at what impacts that, and a Democratic-led Congress, may",
+      "source": "NPR Politics Podcast",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/22bde84b-1a74-48c8-9c3f-0ef7f491e446/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=22bde84b-1a74-48c8-9c3f-0ef7f491e446&feed=iDPaKWvZ&t=podcast&e=nx-s1-6079710&p=510310&d=1110&size=17776266",
+      "publishedAt": "2026-12-15T21:12:10.000Z",
+      "expiresAt": "2026-12-19T05:45:37.725Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics-podcast",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2Fc8%2F79615e8740568f2df4f6079bfd54%2F895b56a0-4e89-4ec4-a1c0-55ed60e7a621.jpg",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/22bde84b-1a74-48c8-9c3f-0ef7f491e446/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=22bde84b-1a74-48c8-9c3f-0ef7f491e446&feed=iDPaKWvZ&t=podcast&e=nx-s1-6079710&p=510310&d=1110&size=17776266"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/510310/npr-politics-podcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-da52eef0ab4d",
+      "hook": "Protein binder design with Deep Agents and open-weight models",
+      "title": "Protein binder design with Deep Agents and open-weight models",
+      "lesson": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small",
+      "source": "LangChain Blog",
+      "sourceUrl": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+      "publishedAt": "2026-12-15T21:09:23.000Z",
+      "expiresAt": "2026-12-30T05:45:41.193Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context",
+        "llms-prompting"
+      ],
+      "feedId": "langchain-blog",
+      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b21ac7fd5b26e766a68f7fd_scientific-discovery-blog-cover-3840x2160%20(1).png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models"
+        }
+      ]
+    },
+    {
+      "id": "rss-c8355249dc3c",
+      "hook": "Big Update: Agent Charged with Murder of Alex Pretti, G20 Summit…",
+      "title": "Big Update: Agent Charged with Murder of Alex Pretti, G20 Summit Derailed, World ‘Living on Borrowed Time,’ Allies United Against USA",
+      "lesson": "Good evening.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/big-update-agent-charged-with-murder",
+      "publishedAt": "2026-12-15T21:08:17.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!80x7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d270e08-727e-4af2-9128-1695764f575f_1406x1160.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/big-update-agent-charged-with-murder"
+        }
+      ]
+    },
+    {
+      "id": "rss-517061e23c07",
+      "hook": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks…",
+      "title": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
+      "lesson": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T21:02:56.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-08f848dc5c8b",
+      "hook": "A new kind of cyberattack is targeting coding agents",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "lesson": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "publishedAt": "2026-12-15T20:49:47.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        }
+      ]
+    },
+    {
+      "id": "rss-c8b09e6bec02",
+      "hook": "New York Fed President Williams points to more rate hikes, cites…",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "lesson": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to",
+      "source": "CNBC · Finance",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "publishedAt": "2026-12-15T20:34:26.000Z",
+      "expiresAt": "2026-12-19T05:45:39.744Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "cnbc-finance",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-31207903cb1a",
+      "hook": "Will a cuter robot get physical AI into homes faster?",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "lesson": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "publishedAt": "2026-12-15T20:28:45.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+        }
+      ]
+    },
+    {
+      "id": "rss-29ae5075126a",
+      "hook": "Dow down sharply in final hour, gives up 2026 gains as stocks keep…",
+      "title": "Dow down sharply in final hour, gives up 2026 gains as stocks keep losing steam",
+      "lesson": "Dow down sharply in final hour, gives up 2026 gains as stocks keep losing steam",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=e6984aeb-f4bc-4bfa-a73b-ea672831e901&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T20:11:43.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6984aeb-f4bc-4bfa-a73b-ea672831e901&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-4884a92fe1c7",
+      "hook": "Build persistent agents with LangSmith Managed Agents",
+      "title": "Build persistent agents with LangSmith Managed Agents",
+      "lesson": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or",
+      "source": "LangChain Blog",
+      "sourceUrl": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "publishedAt": "2026-12-15T20:02:08.000Z",
+      "expiresAt": "2026-12-25T05:37:06.069Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context",
+        "llms-prompting"
+      ],
+      "feedId": "langchain-blog",
+      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b18cf93671e5aee80c113db_6b18cf7a2a0d1649c4969353_introducing-langsmith-managed-agents-cover.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.langchain.com/blog/langsmith-managed-agents"
+        }
+      ]
+    },
+    {
+      "id": "rss-cb0c3eee1804",
+      "hook": "Hol’ On Time! Stevie J & Mimi Faust Come Together To Celebrate Eva…",
+      "title": "Hol’ On Time! Stevie J & Mimi Faust Come Together To Celebrate Eva Giselle’s 17th Birthday (PHOTO)",
+      "lesson": "Stevie J and Mimi Faust recently came together to welcome and celebrate their baby girl’s last year before adulthood hits. Eva Giselle turned 17 on Dec. 13, which is, coincidentally, the same date her baby sister, Bonnie Bella, welcomed a sibling via her mother, Joseline Hernandez.RELATED: Copy & Paste Cuties! G",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/stevie-j-mimi-faust-celebrate-eva-giselle-17th-birthday-photo-video/",
+      "publishedAt": "2026-12-15T19:55:03.000Z",
+      "expiresAt": "2026-12-30T05:45:39.180Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Stevie-J-Mimi-Faust-Come-Together-To-Celebrate-Eva-Giselles-17th-Birthday-PHOTO-e1797364366318.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/stevie-j-mimi-faust-celebrate-eva-giselle-17th-birthday-photo-video/"
+        }
+      ]
+    },
+    {
+      "id": "rss-5fd0403b7a5e",
+      "hook": "AI agents are running into a busywork problem",
+      "title": "AI agents are running into a busywork problem",
+      "lesson": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "publishedAt": "2026-12-15T19:48:51.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+        }
+      ]
+    },
+    {
+      "id": "rss-230e3a9d616d",
+      "hook": "How ‘Magic: The Gathering’ went from niche card game to $600 million…",
+      "title": "How ‘Magic: The Gathering’ went from niche card game to $600 million franchise",
+      "lesson": "How ‘Magic: The Gathering’ went from niche card game to $600 million franchise",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=b282df88-d5de-4023-8421-ade5d3d023cd&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T19:48:18.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=b282df88-d5de-4023-8421-ade5d3d023cd&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-28ad538a76ba",
+      "hook": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+      "lesson": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you’ve never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+      "publishedAt": "2026-12-15T19:30:15.000Z",
+      "expiresAt": "2026-12-30T05:45:42.436Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i3.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-bbc9b23118b1",
+      "hook": "Prediction markets see a lower likelihood of the S&P 500 ending the…",
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "lesson": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this",
+      "source": "CNBC · Finance",
+      "sourceUrl": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "publishedAt": "2026-12-15T19:25:23.000Z",
+      "expiresAt": "2026-12-19T05:45:39.744Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "cnbc-finance",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-e6b91c3bd2fc",
+      "hook": "Mimi Faust And Stevie J Reunite To Celebrate Daughter Eva’s 17th…",
+      "title": "Mimi Faust And Stevie J Reunite To Celebrate Daughter Eva’s 17th Birthday",
+      "lesson": "The former Love and Hip Hop: Atlanta couple celebrated Eva's 17th birthday at dinner with family and friends.",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/lifestyle/mimi-faust-and-stevie-j-reunite-to-celebrate-daughter-evas-17th-birthday/",
+      "publishedAt": "2026-12-15T19:16:13.000Z",
+      "expiresAt": "2026-12-30T05:45:39.058Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/15/crop_16x9.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/lifestyle/mimi-faust-and-stevie-j-reunite-to-celebrate-daughter-evas-17th-birthday/"
+        }
+      ]
+    },
+    {
+      "id": "rss-2f3bf8257bee",
+      "hook": "Bernie Sanders and Josh Hawley stand in the way of advanced AI — but…",
+      "title": "Bernie Sanders and Josh Hawley stand in the way of advanced AI — but for very different reasons",
+      "lesson": "AI legislation is shaping up to be a hot topic for Democratic lawmakers as they take control of the House and Senate in January. However, what started as a one-sided crackdown to ban artificial superintelligence has turned into a bipartisan effort to curb advanced AI, though for very different reasons. Here's what",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/technology-bernie-sanders-and-josh-hawley-stand-way-advanced-ai-very-different-reasons",
+      "publishedAt": "2026-12-15T19:04:57.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/bernie-sanders-gives-a-speech.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/technology-bernie-sanders-and-josh-hawley-stand-way-advanced-ai-very-different-reasons"
+        }
+      ]
+    },
+    {
+      "id": "rss-8669a70926df",
+      "hook": "New docs offer glimpse into what happened inside Omar's house during…",
+      "title": "New docs offer glimpse into what happened inside Omar's house during surprise pre-dawn raid",
+      "lesson": "New search warrant documents unsealed by a federal judge order give a glimpse into what happened inside the Washington, D.C., home of Rep. Ilhan Omar, D-Minn, during the Oct. 12 raid that sent shockwaves through the political world.Judge James Boasberg, chief judge of the United States District Court for the District",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/criminal-justice-new-docs-offer-glimpse-what-happened-inside-omars-house-during-surprise-pre-dawn-raid",
+      "publishedAt": "2026-12-15T19:03:31.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/ilhan-omar-serious.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/criminal-justice-new-docs-offer-glimpse-what-happened-inside-omars-house-during-surprise-pre-dawn-raid"
+        }
+      ]
+    },
+    {
+      "id": "rss-6dabbce55f44",
+      "hook": "Exclusive | Amazon weighs lawsuit against NYC as city council nears…",
+      "title": "Exclusive | Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources",
+      "lesson": "# Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources Amazon and other companies are weighing a lawsuit to fight a controversial labor bill pushed by Mayor Zohran Mamdani — with some business owners raising alarms that the legislation could devastate small businesses as it",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/economy-and-jobs-exclusive-amazon-weighs-lawsuit-against-nyc-city-council-nears-vote-delivery-protection-act-sources",
+      "publishedAt": "2026-12-15T19:02:06.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/newspress-collage-nduk31whr-1797355682798.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/economy-and-jobs-exclusive-amazon-weighs-lawsuit-against-nyc-city-council-nears-vote-delivery-protection-act-sources"
+        }
+      ]
+    },
+    {
+      "id": "rss-f1014a171fcc",
+      "hook": "Franklin Graham Unloads on James Talarico for Using Baby Jesus to…",
+      "title": "Franklin Graham Unloads on James Talarico for Using Baby Jesus to Push Immigration Agenda",
+      "lesson": "Texas Sen.-elect James Talarico stepped in it on Sunday when he wrote a post on X in which he said Republicans would have persecuted Joseph, Mary, and baby Jesus if they had come to the United",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/immigration-franklin-graham-unloads-james-talarico-using-baby-jesus-push-immigration-agenda",
+      "publishedAt": "2026-12-15T18:59:07.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/fcde0f89-2cef-42aa-b02a-52e4f76a0f4d-1200x630.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/immigration-franklin-graham-unloads-james-talarico-using-baby-jesus-push-immigration-agenda"
+        }
+      ]
+    },
+    {
+      "id": "rss-3701f0a85b7a",
+      "hook": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping…",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "lesson": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "source": "Ars Technica · AI",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "publishedAt": "2026-12-15T18:49:20.000Z",
+      "expiresAt": "2026-12-30T05:45:41.502Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events"
+      ],
+      "feedId": "ars-technica-ai",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-500x500.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+        }
+      ]
+    },
+    {
+      "id": "rss-476ee737cbfd",
+      "hook": "Scottish government opposes BBC licence fee council tax add-on",
+      "title": "Scottish government opposes BBC licence fee council tax add-on",
+      "lesson": "Deputy First Minister Jenny Gilruth and Culture Secretary Màiri McAllan said the plans would \"cut across\" Scottish Parliament",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T18:48:41.000Z",
+      "expiresAt": "2026-12-19T05:45:38.149Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e632/live/5c94ba30-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-534c9ed74c82",
+      "hook": "Dow loses its grip on 2026 gains, with Nasdaq not far behind — live…",
+      "title": "Dow loses its grip on 2026 gains, with Nasdaq not far behind — live coverage",
+      "lesson": "Dow loses its grip on 2026 gains, with Nasdaq not far behind — live coverage",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=6945b821-d4c2-4a2f-8415-a805b2d3a487&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T18:32:40.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=6945b821-d4c2-4a2f-8415-a805b2d3a487&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-2cf0d56e2883",
+      "hook": "‘Blue wave’ would have been even bigger without gerrymandered maps…",
+      "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
+      "lesson": "With massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the US House? The answer is",
+      "source": "The Conversation · Politics",
+      "sourceUrl": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235",
+      "publishedAt": "2026-12-15T18:25:23.000Z",
+      "expiresAt": "2026-12-19T05:45:38.034Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "the-conversation-politics",
+      "imageUrl": "https://images.theconversation.com/files/778763/original/file-20261215-76-rzoj5a.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4702%2C3134&q=45&auto=format&w=1050&h=700&fit=crop",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235"
+        }
+      ]
+    },
+    {
+      "id": "rss-16985fde2bd9",
+      "hook": "Supreme Court won't stop Texas from requiring display of Ten…",
+      "title": "Supreme Court won't stop Texas from requiring display of Ten Commandments in public schools",
+      "lesson": "The Supreme Court declined Monday to review a challenge to state laws that require the Ten Commandments to be posted in public schools, letting stand a decision from a conservative appeals court that permitted those",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/supreme-court-supreme-court-wont-stop-texas-requiring-display-ten-commandments-public-schools",
+      "publishedAt": "2026-12-15T18:08:39.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/supreme-court-supreme-court-wont-stop-texas-requiring-display-ten-commandments-public-schools"
+        }
+      ]
+    },
+    {
+      "id": "rss-6302d41e79c5",
+      "hook": "Supreme Court declines to take up Ten Commandments case, allowing…",
+      "title": "Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand",
+      "lesson": "The Supreme Court on Monday declined to take up a challenge to laws on Ten Commandment displays in public school classrooms, letting the rules stand in multiple",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-15-0800/supreme-court-supreme-court-declines-take-ten-commandments-case-allowing-classroom-mandates-stand",
+      "publishedAt": "2026-12-15T18:06:49.000Z",
+      "expiresAt": "2026-12-19T05:45:37.220Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-15-0800/supreme-court-supreme-court-declines-take-ten-commandments-case-allowing-classroom-mandates-stand"
+        }
+      ]
+    },
+    {
+      "id": "rss-4919146e15d7",
+      "hook": "Lyria 4: Evolving music generation into co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "lesson": "Lyria 4: Evolving music generation into co-production",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "expiresAt": "2026-12-30T05:45:40.092Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "deepmind-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ffe3ee6bcb62",
+      "hook": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular…",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "lesson": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "expiresAt": "2026-12-30T05:45:40.002Z",
+      "topicIds": [
+        "llms-prompting",
+        "rag-context",
+        "ai-agents"
+      ],
+      "feedId": "huggingface-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+        }
+      ]
+    },
+    {
+      "id": "rss-d97db072d03a",
+      "hook": "Make ChatGPT sound like you",
+      "title": "Make ChatGPT sound like you",
+      "lesson": "Personalize ChatGPT so it can draft emails, messages, and documents in your writing style. Choose which apps to connect, then try it on an email you need to answer. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
+      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "expiresAt": "2026-12-30T05:45:42.436Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i3.ytimg.com/vi/F0Dq9X8X9TY/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-992dfc3a5842",
+      "hook": "From notes to polished work with ChatGPT",
+      "title": "From notes to polished work with ChatGPT",
+      "lesson": "Use ChatGPT to turn meeting notes into a project plan, create slides with your team’s templates, and build an interactive site to share the results. Bring it all together in one Space where your team can collaborate. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "expiresAt": "2026-12-30T05:45:42.436Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i4.ytimg.com/vi/K2RBo4Sety4/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=K2RBo4Sety4"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-8521327b09b0",
+      "hook": "Let ChatGPT take on the work you do often",
+      "title": "Let ChatGPT take on the work you do often",
+      "lesson": "Automate the work you do often, from updating your to-do list to preparing a weekly team update. See how to schedule a slide deck refresh and ask for a draft to review before it’s shared. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "expiresAt": "2026-12-30T05:45:42.436Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i2.ytimg.com/vi/UyZe41IiQzU/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=UyZe41IiQzU"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-2a7c3b76741a",
+      "hook": "Connect ChatGPT to your work",
+      "title": "Connect ChatGPT to your work",
+      "lesson": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs. This video is part of a six-part series designed to help you get started with ChatGPT at",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "expiresAt": "2026-12-30T05:45:42.436Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i1.ytimg.com/vi/liKb8Gef6F0/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=liKb8Gef6F0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-eb06b7ef9536",
+      "hook": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "lesson": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "source": "Ars Technica · AI",
+      "sourceUrl": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "publishedAt": "2026-12-15T18:00:31.000Z",
+      "expiresAt": "2026-12-30T05:45:41.502Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events"
+      ],
+      "feedId": "ars-technica-ai",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-500x500.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3aa06c839e03",
+      "hook": "The judgement bubble",
+      "title": "The judgement bubble",
+      "lesson": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.941Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "openai-news",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://openai.com/index/the-judgement-bubble"
+        }
+      ]
+    },
+    {
+      "id": "rss-1ee962f7584a",
+      "hook": "Dynamic Weird Machine Programming",
+      "title": "Dynamic Weird Machine Programming",
+      "lesson": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.941Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "openai-news",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ]
+    },
+    {
+      "id": "rss-c2cab29ed3a6",
+      "hook": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX…",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "lesson": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621",
+      "source": "NVIDIA Technical Blog",
+      "sourceUrl": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:40.187Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context"
+      ],
+      "feedId": "nvidia-dev-blog",
+      "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+        }
+      ]
+    },
+    {
+      "id": "rss-37177645bba5",
+      "hook": "A more helpful creative agent in Google Flow",
+      "title": "A more helpful creative agent in Google Flow",
+      "lesson": "a video showing the flow launch film",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:41.671Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "google-ai-blog",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d7508e128765",
+      "hook": "Trump talks up nuclear fusion a day after Trump Media merger vote",
+      "title": "Trump talks up nuclear fusion a day after Trump Media merger vote",
+      "lesson": "Trump talks up nuclear fusion a day after Trump Media merger vote",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=dbc61dc4-ef72-4be5-a559-405c3cda261f&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T17:57:40.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=dbc61dc4-ef72-4be5-a559-405c3cda261f&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-3905935e0330",
+      "hook": "Drake Announces Christmastime Livestream Giving Away $500K: ‘Mission…",
+      "title": "Drake Announces Christmastime Livestream Giving Away $500K: ‘Mission Crypto Heist’",
+      "lesson": "It is the season of giving, after all.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/drake-christmas-stake-livestream-cash-giveaway-1236406845/",
+      "publishedAt": "2026-12-15T17:55:03.000Z",
+      "expiresAt": "2026-12-30T05:45:39.079Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://www.billboard.com/wp-content/uploads/2023/09/drake-dreamville-2023-billboard-1548.jpg?w=237&h=147&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/drake-christmas-stake-livestream-cash-giveaway-1236406845/"
+        }
+      ]
+    },
+    {
+      "id": "rss-418872be491b",
+      "hook": "How Gemini 4 is helping scientists accelerate their research",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "lesson": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "expiresAt": "2026-12-30T05:45:40.092Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "deepmind-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+        }
+      ]
+    },
+    {
+      "id": "rss-364d11569da2",
+      "hook": "How Gemini 4 is helping scientists accelerate their research",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "lesson": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "expiresAt": "2026-12-30T05:45:41.671Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "google-ai-blog",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ]
+    },
+    {
+      "id": "rss-17b7398f8fa7",
+      "hook": "MF DOOM's 'All Caps' Featured in Avengers: Doomsday Teaser",
+      "title": "MF DOOM's 'All Caps' Featured in Avengers: Doomsday Teaser",
+      "lesson": "The late MC's persona was inspired by the Marvel supervillain Doctor Doom. Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/mf-doom-all-caps-avengers-doomsday-trailer/",
+      "publishedAt": "2026-12-15T17:29:15.000Z",
+      "expiresAt": "2026-12-30T05:45:39.139Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/12/attachment-mf-doom-avengers-doomsday.jpg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/mf-doom-all-caps-avengers-doomsday-trailer/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fe8ebbf6ea83",
+      "hook": "Takeaways from the Trump-hosted G20 summit",
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "lesson": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "publishedAt": "2026-12-15T17:01:00.000Z",
+      "expiresAt": "2026-12-19T05:45:37.418Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        }
+      ]
+    },
+    {
+      "id": "rss-3695e50ea98f",
+      "hook": "Burnham insists UK stance on Russia over Ukraine unchanged after…",
+      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+      "lesson": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T17:00:53.000Z",
+      "expiresAt": "2026-12-19T05:45:38.149Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75ec/live/f8d85d20-f874-11f1-b1cd-f33974b307a7.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-8e644f16b553",
+      "hook": "Here’s the net worth that puts you in the top 10% for your age group",
+      "title": "Here’s the net worth that puts you in the top 10% for your age group",
+      "lesson": "Here’s the net worth that puts you in the top 10% for your age group",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=4f0e3c3b-3e06-4272-84cd-95d0f1a31754&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T16:52:19.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=4f0e3c3b-3e06-4272-84cd-95d0f1a31754&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-264a2b32caab",
+      "hook": "Yung Joc’s OZEMPIC Transformation: Lost 30 lbs … Is He TOO SKINNY?",
+      "title": "Yung Joc’s OZEMPIC Transformation: Lost 30 lbs … Is He TOO SKINNY?",
+      "lesson": "EXCLUSIVE: Put Down The Motorcycle & Step Away From The Scale?! Yung Joc Drops A Jaw-Dropping 30 POUNDS Amid Swirling OZEMPIC Rumors … Leaving Fans Asking: Did The Love & Hip Hop: Atlanta Star Get TOO SKINNY?! Hold onto your waistlines, Atlanta—because Yung Joc just popped out looking like a completely different man,",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/yung-jocs-ozempic-transformation-lost-30-lbs-is-he-too-skinny/",
+      "publishedAt": "2026-12-15T16:25:05.000Z",
+      "expiresAt": "2026-12-30T05:45:39.267Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "imageUrl": "https://mediatakeout.com/wp-content/uploads/2026/12/YungJoc-683x1024.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/yung-jocs-ozempic-transformation-lost-30-lbs-is-he-too-skinny/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d6fa581d1ce7",
+      "hook": "EXCLUSIVE: Summer Walker Has RIB REMOVAL Surgery! (PICS)",
+      "title": "EXCLUSIVE: Summer Walker Has RIB REMOVAL Surgery! (PICS)",
+      "lesson": "EXCLUSIVE: Tiny Waist Takeover! Lil Baby Brings Out Summer Walker As A Surprise Guest At His “Fresh Prince Of Atlanta” Birthday Bash … And Her Ultra-Snatched Midsection Sparks Rumors She Finally Went Through With Controversial RIB REMOVAL Surgery! Hold onto your front-row tickets, Atlanta—because Lil Baby shut down",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/exclusive-summer-walker-has-rib-removal-surgery-pics/",
+      "publishedAt": "2026-12-15T16:17:40.000Z",
+      "expiresAt": "2026-12-30T05:45:39.267Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/exclusive-summer-walker-has-rib-removal-surgery-pics/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ef358b937ea3",
+      "hook": "This Tallow Balm Actually Soothed My Sensitive Skin",
+      "title": "This Tallow Balm Actually Soothed My Sensitive Skin",
+      "lesson": "The divisive tallow balm trend was something this ESSENCE editor had to put to the test for herself—and she’s glad she did.",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/beauty/empties-edit-ecani-tallow-balm/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.058Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/14/Untitled-Design-2.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/beauty/empties-edit-ecani-tallow-balm/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ebfa66b7cf74",
+      "hook": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI…",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "lesson": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage",
+      "source": "NVIDIA Technical Blog",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:40.187Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context"
+      ],
+      "feedId": "nvidia-dev-blog",
+      "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+        }
+      ]
+    },
+    {
+      "id": "rss-0028983ce4ac",
+      "hook": "Ask HN: How do I stop getting dumber",
+      "title": "Ask HN: How do I stop getting dumber",
+      "lesson": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "publishedAt": "2026-12-15T15:58:40.000Z",
+      "expiresAt": "2026-12-30T05:45:40.953Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a847b7661d09",
+      "hook": "Travis Scott’s Utopia Album Helped Bring The Odyssey to Life",
+      "title": "Travis Scott’s Utopia Album Helped Bring The Odyssey to Life",
+      "lesson": "Travis ultimately landed a role in the film as well. Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/christopher-nolan-travis-scott-utopia-album-the-odyssey/",
+      "publishedAt": "2026-12-15T15:48:39.000Z",
+      "expiresAt": "2026-12-30T05:45:39.139Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/12/attachment-c-nolan-travis-scott.jpg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/christopher-nolan-travis-scott-utopia-album-the-odyssey/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fe2033995dff",
+      "hook": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned…",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "lesson": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "expiresAt": "2026-12-30T05:45:40.002Z",
+      "topicIds": [
+        "llms-prompting",
+        "rag-context",
+        "ai-agents"
+      ],
+      "feedId": "huggingface-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ]
+    },
+    {
+      "id": "rss-b0dc50adc6ce",
+      "hook": "YNW Melly “Greatly Relieved” as Prosecutors Drop Death Penalty Bid…",
+      "title": "YNW Melly “Greatly Relieved” as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
+      "lesson": "“While this is a significant development, our position remains unchanged: [Melly] is innocent,” the rapper’s lawyers say",
+      "source": "Vibe",
+      "sourceUrl": "https://www.vibe.com/news/national/ynw-melly-death-penalty-double-murder-retrial-1235207117/",
+      "publishedAt": "2026-12-15T15:30:49.000Z",
+      "expiresAt": "2026-12-30T05:45:39.159Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "vibe",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.vibe.com/news/national/ynw-melly-death-penalty-double-murder-retrial-1235207117/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f0f3ba60af7b",
+      "hook": "Kanye West Is Paying $35M To DESTROY Another L.A. Mansion … LOOK!!",
+      "title": "Kanye West Is Paying $35M To DESTROY Another L.A. Mansion … LOOK!!",
+      "lesson": "The post Kanye West Is Paying $35M To DESTROY Another L.A. Mansion … LOOK!! appeared first on Media Take Out .",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/kanye-west-is-paying-35m-to-destroy-another-l-a-mansion-look/",
+      "publishedAt": "2026-12-15T15:25:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.267Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/kanye-west-is-paying-35m-to-destroy-another-l-a-mansion-look/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f73240c2191b",
+      "hook": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "lesson": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "expiresAt": "2026-12-30T05:45:40.002Z",
+      "topicIds": [
+        "llms-prompting",
+        "rag-context",
+        "ai-agents"
+      ],
+      "feedId": "huggingface-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+        }
+      ]
+    },
+    {
+      "id": "rss-b9b40ea8116e",
+      "hook": "Nvidia reportedly pauses AI chip shipments to China",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "lesson": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "publishedAt": "2026-12-15T15:11:14.000Z",
+      "expiresAt": "2026-12-30T05:45:39.806Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f18cb4a596f1",
+      "hook": "NEWS: Russia Celebrates Summit Victory, Trump Blasts Some World…",
+      "title": "NEWS: Russia Celebrates Summit Victory, Trump Blasts Some World Leaders, Major Epstein Roadmap, Trump Says Arch Will Prevent Death",
+      "lesson": "Good morning.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/news-russia-celebrates-summit-victory",
+      "publishedAt": "2026-12-15T15:01:51.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!eaNj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe4a9c11-6147-421a-8966-298ba103aa7a_1171x1280.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/news-russia-celebrates-summit-victory"
+        }
+      ]
+    },
+    {
+      "id": "rss-e168188052a3",
+      "hook": "Diverse Representation Announces Its 2027 ‘Ten To Watch’ Honorees",
+      "title": "Diverse Representation Announces Its 2027 ‘Ten To Watch’ Honorees",
+      "lesson": "From negotiating major talent deals to developing the careers of Hollywood’s biggest stars, these professionals are making their mark behind the",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/entertainment/diverse-representation-2027-ten-to-watch-honorees/",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.058Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/15/DiverseRep.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/entertainment/diverse-representation-2027-ten-to-watch-honorees/"
+        }
+      ]
+    },
+    {
+      "id": "rss-81bf948c2399",
+      "hook": "How scientists really use AI, according to new data",
+      "title": "How scientists really use AI, according to new data",
+      "lesson": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:41.671Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "google-ai-blog",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-409b2097c01b",
+      "hook": "HBCU Marching Bands Have Always Been The Main Attraction. Now,…",
+      "title": "HBCU Marching Bands Have Always Been The Main Attraction. Now, They’re Getting The Investment To Match",
+      "lesson": "With more than $3.1 million in scholarships awarded and an expanding national footprint, National Battle of the Bands founder Derek Webber is making sure the institutions behind the culture benefit from its",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/hbcu/national-battle-of-the-bands-hbcu-marching-bands-derek-webber/",
+      "publishedAt": "2026-12-15T14:57:30.000Z",
+      "expiresAt": "2026-12-30T05:45:39.058Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/15/IMG_4325-Cropped.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/hbcu/national-battle-of-the-bands-hbcu-marching-bands-derek-webber/"
+        }
+      ]
+    },
+    {
+      "id": "rss-88b687b1228c",
+      "hook": "Keke Palmer Named As Host Of The 33rd Annual Actor Awards",
+      "title": "Keke Palmer Named As Host Of The 33rd Annual Actor Awards",
+      "lesson": "The award-winning actress will preside over Hollywood’s celebration of film and television performances, streaming live on Netflix on February",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/entertainment/keke-palmer-33rd-annual-actor-awards-host/",
+      "publishedAt": "2026-12-15T14:52:51.000Z",
+      "expiresAt": "2026-12-30T05:45:39.058Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/15/ActorAwards.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/entertainment/keke-palmer-33rd-annual-actor-awards-host/"
+        }
+      ]
+    },
+    {
+      "id": "rss-599a4ede14e4",
+      "hook": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in…",
+      "title": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
+      "lesson": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-15T14:31:08.000Z",
+      "expiresAt": "2026-12-19T05:45:39.536Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-b58be6567962",
+      "hook": "Computers and feet",
+      "title": "Computers and feet",
+      "lesson": "What else could a computer be",
+      "source": "Ben's Bites",
+      "sourceUrl": "https://www.bensbites.com/p/computers-and-feet",
+      "publishedAt": "2026-12-15T14:19:43.000Z",
+      "expiresAt": "2026-12-30T05:45:41.426Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "bens-bites",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!Kjbt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c25eddf-f333-4257-8c64-7b66b73c3acd_1650x948.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bensbites.com/p/computers-and-feet"
+        }
+      ]
+    },
+    {
+      "id": "rss-95baa857a8f0",
+      "hook": "Susan L. Taylor Accepts The Root 100’s Inaugural Publisher’s Award…",
+      "title": "Susan L. Taylor Accepts The Root 100’s Inaugural Publisher’s Award And Asks The Community To Join Her ‘Sacred Assignment’ For Black Youth",
+      "lesson": "The icon honored dear friend Marcia Ann Gillespie and urged everyone to rally around Black children in crisis.",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/awards-events/susan-l-taylor-the-root-100/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.058Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/15/cba59dca-5ac3-4c94-84f9-6facb45a7af0.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/awards-events/susan-l-taylor-the-root-100/"
+        }
+      ]
+    },
+    {
+      "id": "rss-8fc5465a9546",
+      "hook": "Tamia Celebrates Her Return to Music With Plans to Release Christmas…",
+      "title": "Tamia Celebrates Her Return to Music With Plans to Release Christmas and Live Albums",
+      "lesson": "The award-winning vocalist talks about her new rendition of “Let It Snow,” the spirit of independence, a potential 'Verzuz' appearance, and the power of live",
+      "source": "Vibe",
+      "sourceUrl": "https://www.vibe.com/features/editorial/tamia-reveals-release-new-christmas-live-albums-in-2027-1235204933/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.159Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "vibe",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.vibe.com/features/editorial/tamia-reveals-release-new-christmas-live-albums-in-2027-1235204933/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3d0be498cfe8",
+      "hook": "3 things we learned from 60 million AI interactions",
+      "title": "3 things we learned from 60 million AI interactions",
+      "lesson": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:41.671Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "google-ai-blog",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-5c3b155af094",
+      "hook": "The Republican Party is becoming more of a men’s club",
+      "title": "The Republican Party is becoming more of a men’s club",
+      "lesson": "The increasingly male face of Republican political leaders raises questions about the party’s ability to understand, speak to and address the concerns of women",
+      "source": "The Conversation · Politics",
+      "sourceUrl": "https://theconversation.com/the-republican-party-is-becoming-more-of-a-mens-club-297978",
+      "publishedAt": "2026-12-15T13:40:50.000Z",
+      "expiresAt": "2026-12-19T05:45:38.034Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "the-conversation-politics",
+      "imageUrl": "https://images.theconversation.com/files/778480/original/file-20261214-62-afdmr3.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C6000%2C4000&q=45&auto=format&w=1050&h=700&fit=crop",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theconversation.com/the-republican-party-is-becoming-more-of-a-mens-club-297978"
+        }
+      ]
+    },
+    {
+      "id": "rss-0961b6d2b050",
+      "hook": "Dangerous AI incident could be weeks away, warns PM",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "lesson": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T13:21:46.000Z",
+      "expiresAt": "2026-12-18T09:51:44.749Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1e41e7b4b8d3",
+      "hook": "OpenAI's Skydive is WILD...",
+      "title": "OpenAI's Skydive is WILD...",
+      "lesson": "Try Grok Bot to build your own team of proactive business automation Bots: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth This video is sponsored by SpaceX Super Intelligence. @Grok #grokbot #spacexsipartner RELATED VIDEOS: OpenAI's GPT-6.3 Astra (OpenAI's first",
+      "source": "Wes Roth",
+      "sourceUrl": "https://www.youtube.com/watch?v=9Vebs9oBbqs",
+      "publishedAt": "2026-12-15T12:58:01.000Z",
+      "expiresAt": "2026-12-30T05:45:43.501Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events"
+      ],
+      "feedId": "yt-wes-roth",
+      "imageUrl": "https://i2.ytimg.com/vi/9Vebs9oBbqs/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=9Vebs9oBbqs"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@WesRoth"
+        }
+      ]
+    },
+    {
+      "id": "rss-eae58485e379",
+      "hook": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "lesson": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf Sources: https://x.com/Dimillian/status/2131676819099361417",
+      "source": "Two Minute Papers",
+      "sourceUrl": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "publishedAt": "2026-12-15T12:39:27.000Z",
+      "expiresAt": "2026-12-30T05:45:41.687Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-two-minute-papers",
+      "imageUrl": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=OvlxQGTuwow"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@TwoMinutePapers"
+        }
+      ]
+    },
+    {
+      "id": "rss-e1bc7e6f4ba0",
+      "hook": "G20 begins with notable absences. And, teen to be charged as adult…",
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "lesson": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "publishedAt": "2026-12-15T12:31:01.000Z",
+      "expiresAt": "2026-12-19T05:45:37.418Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159259",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
+        }
+      ]
+    },
+    {
+      "id": "rss-5b2c2334cd70",
+      "hook": "Can you trust Hugging Face downloads as a metric of success?",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "lesson": "+ a constant acceleration in local model adoption across 2026.",
+      "source": "Interconnects",
+      "sourceUrl": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "publishedAt": "2026-12-15T12:02:51.000Z",
+      "expiresAt": "2026-12-30T05:45:41.351Z",
+      "topicIds": [
+        "llms-prompting",
+        "ai-agents"
+      ],
+      "feedId": "interconnects",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!JuP8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+        }
+      ]
+    },
+    {
+      "id": "rss-fed31856930c",
+      "hook": "7 Prayers to Renew Your Christmas Spirit",
+      "title": "7 Prayers to Renew Your Christmas Spirit",
+      "lesson": "Will you soften your heart and pray for God to continue to use you in the most amazing story ever? A story of everlasting love, overwhelming joy, unending hope, and remarkable",
+      "source": "Crosswalk",
+      "sourceUrl": "https://www.crosswalk.com/slideshows/7-prayers-to-renew-your-christmas-spirit.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:38.570Z",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "feedId": "crosswalk",
+      "imageUrl": "https://i.swncdn.com/media/970w/via/images/2024/10/30/38693/38693-cms-image-size-60_source_file.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.crosswalk.com/slideshows/7-prayers-to-renew-your-christmas-spirit.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-cb619d6bf41e",
+      "hook": "Do You Fear Your Sin Pushed God Away - Crosswalk PLUS Video Devotional",
+      "title": "Do You Fear Your Sin Pushed God Away - Crosswalk PLUS Video Devotional",
+      "lesson": "Do You Fear Your Sin Pushed God Away - Crosswalk PLUS Video Devotional",
+      "source": "Crosswalk",
+      "sourceUrl": "https://www.crosswalk.com/devotionals/cw-plus-video-devo/do-you-fear-your-sin-pushed-god-away-crosswalk-plus-video-devotional.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:38.570Z",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "feedId": "crosswalk",
+      "imageUrl": "https://i.swncdn.com/media/400w/via/18725-istockgetty-images-pluspheelings-media.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.crosswalk.com/devotionals/cw-plus-video-devo/do-you-fear-your-sin-pushed-god-away-crosswalk-plus-video-devotional.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-87043d80e121",
+      "hook": "5 Sacred Meals in the Bible and What They Teach Us Today",
+      "title": "5 Sacred Meals in the Bible and What They Teach Us Today",
+      "lesson": "5 Sacred Meals in the Bible and What They Teach Us Today",
+      "source": "Crosswalk",
+      "sourceUrl": "https://www.crosswalk.com/faith/spiritual-life/sacred-meals-in-the-bible-and-what-they-teach-us-today.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:38.570Z",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "feedId": "crosswalk",
+      "imageUrl": "https://i.swncdn.com/media/970w/via/24824-istockgetty-images-plusgorchittza2012.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.crosswalk.com/faith/spiritual-life/sacred-meals-in-the-bible-and-what-they-teach-us-today.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-17a41c721209",
+      "hook": "When Doubt Strikes, Eat, Sleep, and Pray",
+      "title": "When Doubt Strikes, Eat, Sleep, and Pray",
+      "lesson": "Often, when I’m desperate for answers, I’m really looking for control. I don’t really want “the truth”; I want to soothe my anxiety. It’s like when I’m lying awake at 3 a.m. Googling “red splotches on my finger am I dying????” I want it to either say, “No, you’re fine. Go back to bed” or, Read more... The post When",
+      "source": "Christianity Today",
+      "sourceUrl": "https://www.christianitytoday.com/2026/12/when-doubt-strikes-eat-sleep-and-pray/",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:38.527Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christianity-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christianitytoday.com/2026/12/when-doubt-strikes-eat-sleep-and-pray/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b67677da804e",
+      "hook": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten…",
+      "title": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments",
+      "lesson": "Divisions over Russia’s war in Ukraine played out on the first day of the G20 summit in Miami, where President Trump is set to meet with Chinese President Xi Jinping today. A federal judge dismissed another criminal case against former FBI Director James Comey, marking the latest setback in the Trump Justice",
+      "source": "Up First",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/83bfd95b-b427-4171-aca2-1ecda38b6599/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=83bfd95b-b427-4171-aca2-1ecda38b6599&feed=HMwRVgVt&t=podcast&e=nx-s1-6079599&p=510318&d=838&size=13420295",
+      "publishedAt": "2026-12-15T10:58:13.000Z",
+      "expiresAt": "2026-12-19T05:45:37.896Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-up-first",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/83bfd95b-b427-4171-aca2-1ecda38b6599/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=83bfd95b-b427-4171-aca2-1ecda38b6599&feed=HMwRVgVt&t=podcast&e=nx-s1-6079599&p=510318&d=838&size=13420295"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/510318/up-first"
+        }
+      ]
+    },
+    {
+      "id": "rss-8f2a96ce63be",
+      "hook": "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots…",
+      "title": "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions",
+      "lesson": "The post Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions appeared first on ProPublica",
+      "source": "ProPublica",
+      "sourceUrl": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions",
+      "publishedAt": "2026-12-15T10:30:00.000Z",
+      "expiresAt": "2026-12-19T05:45:38.095Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "propublica",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/VK-mercola-1-PD3_maxHeight_3000_maxWidth_3000.jpg?w=1149",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions"
+        }
+      ]
+    },
+    {
+      "id": "rss-183f81446d58",
+      "hook": "Putin tells the G20 in a video address that Russia is open to peace…",
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "lesson": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "publishedAt": "2026-12-15T10:16:20.000Z",
+      "expiresAt": "2026-12-19T05:45:37.418Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+        }
+      ]
+    },
+    {
+      "id": "rss-bd0edb6a484d",
+      "hook": "'Pretty brutal' social care system needs radical reform, says…",
+      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+      "lesson": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T10:02:22.000Z",
+      "expiresAt": "2026-12-18T09:51:44.749Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-572198635489",
+      "hook": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per…",
+      "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+      "lesson": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica",
+      "source": "ProPublica",
+      "sourceUrl": "https://www.propublica.org/article/alaska-schools-internet-gci",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "expiresAt": "2026-12-19T05:45:38.095Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "propublica",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/M-Lester_AK-Telecom_261118Tuluksak037.jpg?w=1149",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.propublica.org/article/alaska-schools-internet-gci"
+        }
+      ]
+    },
+    {
+      "id": "rss-c7edb7426ad8",
+      "hook": "Gemini Decision 2: A frontier decision model",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "lesson": "Gemini Decision 2: A frontier decision model",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "expiresAt": "2026-12-30T05:45:40.092Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "deepmind-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
         }
       ]
     },
@@ -262,28 +3230,6 @@
         {
           "label": "Full story",
           "url": "https://www.allsides.com/news/2026-12-15-0800/politics-judge-tosses-another-trump-administration-effort-charge-james-comey"
-        }
-      ]
-    },
-    {
-      "id": "rss-bd0edb6a484d",
-      "hook": "'Pretty brutal' social care system needs radical reform, says…",
-      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-      "lesson": "The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T09:37:25.000Z",
-      "expiresAt": "2026-12-18T09:51:44.749Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -425,15 +3371,15 @@
       "hook": "Analyst discusses importance of court's ruling on ex-FBI director's case",
       "title": "Analyst discusses importance of court's ruling on ex-FBI director's case",
       "lesson": "NPR's Leila Fadel speaks with Benjamin Wittes, editor-in-chief of Lawfare, about the latest criminal case against former FBI Director James Comey to be",
-      "source": "NPR Politics",
+      "source": "Morning Edition",
       "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case",
       "publishedAt": "2026-12-15T09:18:26.000Z",
       "expiresAt": "2026-12-18T09:51:43.432Z",
       "topicIds": [
-        "politics",
-        "current-events"
+        "current-events",
+        "politics"
       ],
-      "feedId": "npr-politics",
+      "feedId": "npr-morning-edition",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078878",
       "angles": [
         {
@@ -464,19 +3410,41 @@
       ]
     },
     {
+      "id": "rss-70415065889f",
+      "hook": "Uncrustables are in high demand. Should parents worry about a shortage?",
+      "title": "Uncrustables are in high demand. Should parents worry about a shortage?",
+      "lesson": "America is in a bit of a jam over Uncrustables. Journalist Emily Peck tells Morning Edition what's driving demand for the ready-made sandwiches and what snack lovers should",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
+      "publishedAt": "2026-12-15T09:15:26.000Z",
+      "expiresAt": "2026-12-19T05:45:38.003Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8308x5529+0+0/resize/8308x5529!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd3%2F51%2F6187353348e8be10358cdf9751ef%2Fgettyimages-2307925342.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly"
+        }
+      ]
+    },
+    {
       "id": "rss-45d623ca2310",
       "hook": "Judge dismisses case against ex-FBI director James Comey",
       "title": "Judge dismisses case against ex-FBI director James Comey",
       "lesson": "A federal judge has dismissed a criminal case against former FBI Director James Comey, one of the president's most outspoken critics. It's the Trump Administration's third attempt to prosecute",
-      "source": "NPR Politics",
+      "source": "Morning Edition",
       "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey",
       "publishedAt": "2026-12-15T09:15:14.000Z",
       "expiresAt": "2026-12-18T09:51:43.432Z",
       "topicIds": [
-        "politics",
-        "current-events"
+        "current-events",
+        "politics"
       ],
-      "feedId": "npr-politics",
+      "feedId": "npr-morning-edition",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078889",
       "angles": [
         {
@@ -486,19 +3454,63 @@
       ]
     },
     {
+      "id": "rss-69e948ced082",
+      "hook": "Microsoft President discusses his warning of AI risks",
+      "title": "Microsoft President discusses his warning of AI risks",
+      "lesson": "NPR's Steve Inskeep asks Microsoft President Brad Smith about his stark warning of the risks of AI.",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
+      "publishedAt": "2026-12-15T09:15:01.000Z",
+      "expiresAt": "2026-12-19T05:45:38.003Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078611",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks"
+        }
+      ]
+    },
+    {
+      "id": "rss-44cc80cacd49",
+      "hook": "Christa Pike is back in prison. What happens next?",
+      "title": "Christa Pike is back in prison. What happens next?",
+      "lesson": "The woman who survived an execution by lethal injections is still on death row as lawmakers in Tennessee debate other execution",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next",
+      "publishedAt": "2026-12-15T09:14:40.000Z",
+      "expiresAt": "2026-12-19T05:45:38.003Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065233",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next"
+        }
+      ]
+    },
+    {
       "id": "rss-eabc2ea53268",
       "hook": "Ten Commandments in classrooms: Why SCOTUS declined to take up…",
       "title": "Ten Commandments in classrooms: Why SCOTUS declined to take up challenges?",
       "lesson": "NPR's Leila Fadel speaks with Amy Howe, co-founder of SCOTUSBlog, about the Supreme Court declining to hear arguments in two cases over the display of the Ten Commandments in",
-      "source": "NPR Politics",
+      "source": "Morning Edition",
       "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges",
       "publishedAt": "2026-12-15T09:14:00.000Z",
       "expiresAt": "2026-12-18T09:51:43.432Z",
       "topicIds": [
-        "politics",
-        "current-events"
+        "current-events",
+        "politics"
       ],
-      "feedId": "npr-politics",
+      "feedId": "npr-morning-edition",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078269",
       "angles": [
         {
@@ -512,20 +3524,42 @@
       "hook": "Supreme Court leaves in place laws requiring Ten Commandments in…",
       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
       "lesson": "The Ten Commandments must remain in all public school classrooms in Texas and Louisiana after the Supreme Court declined to take up a case claiming the posters violated religious",
-      "source": "NPR Politics",
+      "source": "Morning Edition",
       "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
       "publishedAt": "2026-12-15T09:13:38.000Z",
       "expiresAt": "2026-12-18T09:51:43.432Z",
       "topicIds": [
-        "politics",
-        "current-events"
+        "current-events",
+        "politics"
       ],
-      "feedId": "npr-politics",
+      "feedId": "npr-morning-edition",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078500",
       "angles": [
         {
           "label": "Full story",
           "url": "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools"
+        }
+      ]
+    },
+    {
+      "id": "rss-1e95a4bc56a0",
+      "hook": "Why women left pastor Doug Wilson's denomination?",
+      "title": "Why women left pastor Doug Wilson's denomination?",
+      "lesson": "Leila Fadel speaks with ProPublica reporter Lizzie Presser, who wrote about women who left the Christian nationalist denomination of Doug Wilson, a spiritual mentor to the Defense",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
+      "publishedAt": "2026-12-15T09:13:02.000Z",
+      "expiresAt": "2026-12-19T05:45:38.003Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078271",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination"
         }
       ]
     },
@@ -645,28 +3679,6 @@
       ]
     },
     {
-      "id": "rss-0961b6d2b050",
-      "hook": "Dangerous AI incident could be weeks away, warns PM",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "lesson": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "source": "BBC Politics",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T08:33:30.000Z",
-      "expiresAt": "2026-12-18T09:51:44.749Z",
-      "topicIds": [
-        "politics",
-        "current-events"
-      ],
-      "feedId": "bbc-politics",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-ea43a87d4766",
       "hook": "AI taught robots to think. Now they need to learn to move.",
       "title": "AI taught robots to think. Now they need to learn to move.",
@@ -776,6 +3788,27 @@
         {
           "label": "Show page",
           "url": "https://www.npr.org/podcasts/510312/codeswitch"
+        }
+      ]
+    },
+    {
+      "id": "rss-031425d49eb9",
+      "hook": "How Meesho lets AI clear low-risk pull requests",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "lesson": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.941Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "openai-news",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
         }
       ]
     },
@@ -1088,6 +4121,27 @@
       ]
     },
     {
+      "id": "rss-69bda0c71a28",
+      "hook": "AI use is accelerating. So is the gap between companies.",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "lesson": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.941Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "openai-news",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ]
+    },
+    {
       "id": "rss-9c7918556542",
       "hook": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
       "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
@@ -1346,6 +4400,52 @@
       ]
     },
     {
+      "id": "rss-3f8f9cf3d4bf",
+      "hook": "Polly is generally available everywhere you work in LangSmith",
+      "title": "Polly is generally available everywhere you work in LangSmith",
+      "lesson": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights",
+      "source": "LangChain Blog",
+      "sourceUrl": "https://www.langchain.com/blog/polly-langsmith-ga",
+      "publishedAt": "2026-12-15T01:56:53.000Z",
+      "expiresAt": "2026-12-29T09:51:49.215Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context",
+        "llms-prompting"
+      ],
+      "feedId": "langchain-blog",
+      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/69cb92c4b9745cbd1116035a_6--2-.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.langchain.com/blog/polly-langsmith-ga"
+        }
+      ]
+    },
+    {
+      "id": "rss-61f86270e118",
+      "hook": "Introducing Polly: Your AI Agent Engineer",
+      "title": "Introducing Polly: Your AI Agent Engineer",
+      "lesson": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents",
+      "source": "LangChain Blog",
+      "sourceUrl": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+      "publishedAt": "2026-12-15T01:56:53.000Z",
+      "expiresAt": "2026-12-29T09:51:49.215Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context",
+        "llms-prompting"
+      ],
+      "feedId": "langchain-blog",
+      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/69cbaa230728009988d3ef59_Polly.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
+        }
+      ]
+    },
+    {
       "id": "rss-75d7148b065a",
       "hook": "Usher & Chris Brown Champion Each Other as Kings of R&B at Final…",
       "title": "Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’",
@@ -1590,6 +4690,72 @@
       ]
     },
     {
+      "id": "rss-1b9bf18ff4ee",
+      "hook": "AI Weekly Issue #548: Can OpenAI's Astra 6.3 do everything? People…",
+      "title": "AI Weekly Issue #548: Can OpenAI's Astra 6.3 do everything? People are trying",
+      "lesson": "OpenAI's GPT-6.3 Astra has been out for four days, and people are throwing everything at it. A historian let it run a microfilm scanner on its own, and OpenAI's new Skydive lets ChatGPT drive a Mac by voice at up to 300 clicks a minute. OpenAI's own safety report shows it repeating risky agent mistakes 2.5 times as",
+      "source": "AI Weekly",
+      "sourceUrl": "https://aiweekly.co/issues/can-openais-astra-63-do-everything-people-are-trying",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:39.777Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "current-events"
+      ],
+      "feedId": "ai-weekly",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aiweekly.co/issues/can-openais-astra-63-do-everything-people-are-trying"
+        }
+      ]
+    },
+    {
+      "id": "rss-6a3bad78391d",
+      "hook": "Introducing Diffusers.js: local image, video and music generation in…",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "lesson": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:40.002Z",
+      "topicIds": [
+        "llms-prompting",
+        "rag-context",
+        "ai-agents"
+      ],
+      "feedId": "huggingface-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://huggingface.co/blog/diffusersjs"
+        }
+      ]
+    },
+    {
+      "id": "rss-d35ab7c2561b",
+      "hook": "Phonon gets smaller: open-sourcing three Text-to-Speech models from…",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "lesson": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/phonon-small",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "expiresAt": "2026-12-30T05:45:40.002Z",
+      "topicIds": [
+        "llms-prompting",
+        "rag-context",
+        "ai-agents"
+      ],
+      "feedId": "huggingface-blog",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://huggingface.co/blog/phonon-small"
+        }
+      ]
+    },
+    {
       "id": "rss-9a939ca11a78",
       "hook": "Congrats! Joseline Hernandez Welcomes Second Child & First With…",
       "title": "Congrats! Joseline Hernandez Welcomes Second Child & First With Husband Balistic Beats (UPDATE)",
@@ -1805,52 +4971,6 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@LangChain"
-        }
-      ]
-    },
-    {
-      "id": "rss-3f8f9cf3d4bf",
-      "hook": "Polly is generally available everywhere you work in LangSmith",
-      "title": "Polly is generally available everywhere you work in LangSmith",
-      "lesson": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights",
-      "source": "LangChain Blog",
-      "sourceUrl": "https://www.langchain.com/blog/polly-langsmith-ga",
-      "publishedAt": "2026-12-14T23:07:01.000Z",
-      "expiresAt": "2026-12-29T09:51:49.215Z",
-      "topicIds": [
-        "ai-agents",
-        "rag-context",
-        "llms-prompting"
-      ],
-      "feedId": "langchain-blog",
-      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/69cb92c4b9745cbd1116035a_6--2-.png",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.langchain.com/blog/polly-langsmith-ga"
-        }
-      ]
-    },
-    {
-      "id": "rss-61f86270e118",
-      "hook": "Introducing Polly: Your AI Agent Engineer",
-      "title": "Introducing Polly: Your AI Agent Engineer",
-      "lesson": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents",
-      "source": "LangChain Blog",
-      "sourceUrl": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
-      "publishedAt": "2026-12-14T23:07:01.000Z",
-      "expiresAt": "2026-12-29T09:51:49.215Z",
-      "topicIds": [
-        "ai-agents",
-        "rag-context",
-        "llms-prompting"
-      ],
-      "feedId": "langchain-blog",
-      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/69cbaa230728009988d3ef59_Polly.png",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
         }
       ]
     },
@@ -2114,6 +5234,28 @@
         {
           "label": "Channel",
           "url": "https://www.youtube.com/@CSPAN"
+        }
+      ]
+    },
+    {
+      "id": "rss-74cdcade6b12",
+      "hook": "NEWS: World Leaders Rebuke Putin as Trump Stands Alone, Major AI…",
+      "title": "NEWS: World Leaders Rebuke Putin as Trump Stands Alone, Major AI Cyber Attack, Housing Recession Deepens, Comey Charges Dismissed",
+      "lesson": "Good evening, everyone.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/news-world-leaders-rebuke-putin-as",
+      "publishedAt": "2026-12-14T22:30:23.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!PWK8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97d9bcb2-da17-4172-8816-4d98782101f7_1138x1120.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/news-world-leaders-rebuke-putin-as"
         }
       ]
     },
@@ -3130,6 +6272,28 @@
       ]
     },
     {
+      "id": "rss-d4d17b9ce7eb",
+      "hook": "We might be easier to clone than we think",
+      "title": "We might be easier to clone than we think",
+      "lesson": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I",
+      "source": "MIT Technology Review · AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "expiresAt": "2026-12-30T05:45:39.824Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "current-events"
+      ],
+      "feedId": "mit-tr-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+        }
+      ]
+    },
+    {
       "id": "rss-673be83948e1",
       "hook": "Meet Skydive",
       "title": "Meet Skydive",
@@ -3504,6 +6668,28 @@
         {
           "label": "Full story",
           "url": "https://mediatakeout.com/meghan-markle-unveils-25000-necklace-gorgeous/"
+        }
+      ]
+    },
+    {
+      "id": "rss-143b8196425d",
+      "hook": "NEWS: Trump Demands ‘Respect’ for Putin, The Truth About US Boat…",
+      "title": "NEWS: Trump Demands ‘Respect’ for Putin, The Truth About US Boat Strikes, Nvidia Scandal Reaches Fever Pitch, AI Companies Don’t Know How Models Work",
+      "lesson": "Good morning, everyone.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/news-trump-demands-respect-for-putin",
+      "publishedAt": "2026-12-14T14:43:23.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!gVUv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c4e17d1-b181-43a0-b2d8-22f03fd976aa_820x1314.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/news-trump-demands-respect-for-putin"
         }
       ]
     },
@@ -4908,6 +8094,28 @@
       ]
     },
     {
+      "id": "rss-8fdb321a7046",
+      "hook": "NEWS: America Stands Alone at Trump's G20, Epstein's Web of Powerful…",
+      "title": "NEWS: America Stands Alone at Trump's G20, Epstein's Web of Powerful Men Exposed, Imminent Cuba Invasion, CBP Kills Educator",
+      "lesson": "Good evening, everyone.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/news-america-stands-alone-at-trumps",
+      "publishedAt": "2026-12-13T22:45:32.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!RKD1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6be7da30-f916-44d1-852d-3ace5eab47f0_794x636.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/news-america-stands-alone-at-trumps"
+        }
+      ]
+    },
+    {
       "id": "rss-565cbd0235ac",
       "hook": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -5520,6 +8728,28 @@
       ]
     },
     {
+      "id": "rss-4620d21656a4",
+      "hook": "Important Sunday Update!! Tons of Good News!! Spread the Word!!",
+      "title": "Important Sunday Update!! Tons of Good News!! Spread the Word!!",
+      "lesson": "Good morning, and welcome to our Sunday good news edition.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/important-sunday-update-tons-of-good",
+      "publishedAt": "2026-12-13T15:01:44.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!p1VI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafb288a9-4d34-4a9f-9bb8-61af2067dca4_1024x683.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/important-sunday-update-tons-of-good"
+        }
+      ]
+    },
+    {
       "id": "rss-41931e051b49",
       "hook": "Ryan Clark: Joe Burrow vs Patrick Mahomes is the real Brady vs Manning",
       "title": "Ryan Clark: Joe Burrow vs Patrick Mahomes is the real Brady vs Manning",
@@ -5905,6 +9135,28 @@
         {
           "label": "Full story",
           "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+        }
+      ]
+    },
+    {
+      "id": "rss-04413cb20d88",
+      "hook": "Major Saturday Evening News Update",
+      "title": "Major Saturday Evening News Update",
+      "lesson": "Good evening, everyone.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/major-saturday-evening-news-update",
+      "publishedAt": "2026-12-12T22:52:49.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!dASF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4eb0217c-bd99-48fc-85ff-3ac6d907a012_969x750.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/major-saturday-evening-news-update"
         }
       ]
     },
@@ -6296,6 +9548,28 @@
         {
           "label": "Full story",
           "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-808f817fcc16",
+      "hook": "NEWS: AI Cyberattacks Spark State of Emergency, Congress Gives Trump…",
+      "title": "NEWS: AI Cyberattacks Spark State of Emergency, Congress Gives Trump Control of AI Copyright Rules, Passport Data Stolen, and More",
+      "lesson": "Good morning, everyone.",
+      "source": "The Parnas Perspective",
+      "sourceUrl": "https://aaronparnas.substack.com/p/news-ai-cyberattacks-spark-state",
+      "publishedAt": "2026-12-12T15:18:05.000Z",
+      "expiresAt": "2026-12-19T05:45:38.716Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "aaron-parnas",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!V5g4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01c473e4-4fd4-417d-9c80-acacdaeca9d5_830x432.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://aaronparnas.substack.com/p/news-ai-cyberattacks-spark-state"
         }
       ]
     },
@@ -8073,7 +11347,7 @@
       "hook": "Inside Anthropic: Our new podcast",
       "title": "Inside Anthropic: Our new podcast",
       "lesson": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way.",
-      "source": "Anthropic · Shorts",
+      "source": "Anthropic · YouTube",
       "sourceUrl": "https://www.youtube.com/shorts/qLA1x2ytak8",
       "publishedAt": "2026-12-11T14:41:51.000Z",
       "expiresAt": "2026-12-28T03:34:03.928Z",
@@ -8081,11 +11355,11 @@
         "ai-agents",
         "llms-prompting"
       ],
-      "feedId": "yt-anthropic-shorts",
+      "feedId": "yt-anthropic",
       "imageUrl": "https://i2.ytimg.com/vi/qLA1x2ytak8/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/qLA1x2ytak8"
         },
         {
@@ -8099,7 +11373,7 @@
       "hook": "16 ants on a circle",
       "title": "16 ants on a circle",
       "lesson": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
-      "source": "3Blue1Brown · Shorts",
+      "source": "3Blue1Brown",
       "sourceUrl": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "publishedAt": "2026-12-11T14:39:45.000Z",
       "expiresAt": "2026-12-28T03:34:02.776Z",
@@ -8107,11 +11381,11 @@
         "llms-prompting",
         "mental-models"
       ],
-      "feedId": "yt-3blue1brown-shorts",
+      "feedId": "yt-3blue1brown",
       "imageUrl": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/FRxrnyYaNuc"
         },
         {
@@ -9437,7 +12711,7 @@
       "hook": "Unfathomable intricacy arising from simple expressions",
       "title": "Unfathomable intricacy arising from simple expressions",
       "lesson": "A few musings prompted by staring at my coffee mug while working on a new video.",
-      "source": "3Blue1Brown · Shorts",
+      "source": "3Blue1Brown",
       "sourceUrl": "https://www.youtube.com/shorts/PjoqI7yKpec",
       "publishedAt": "2026-12-10T19:22:53.000Z",
       "expiresAt": "2026-12-25T05:37:07.786Z",
@@ -9445,11 +12719,11 @@
         "llms-prompting",
         "mental-models"
       ],
-      "feedId": "yt-3blue1brown-shorts",
+      "feedId": "yt-3blue1brown",
       "imageUrl": "https://i1.ytimg.com/vi/PjoqI7yKpec/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/PjoqI7yKpec"
         },
         {
@@ -11505,29 +14779,6 @@
       ]
     },
     {
-      "id": "rss-4884a92fe1c7",
-      "hook": "Build persistent agents with LangSmith Managed Agents",
-      "title": "Build persistent agents with LangSmith Managed Agents",
-      "lesson": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or",
-      "source": "LangChain Blog",
-      "sourceUrl": "https://www.langchain.com/blog/langsmith-managed-agents",
-      "publishedAt": "2026-12-09T19:28:39.000Z",
-      "expiresAt": "2026-12-25T05:37:06.069Z",
-      "topicIds": [
-        "ai-agents",
-        "rag-context",
-        "llms-prompting"
-      ],
-      "feedId": "langchain-blog",
-      "imageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b18cf93671e5aee80c113db_6b18cf7a2a0d1649c4969353_introducing-langsmith-managed-agents-cover.png",
-      "angles": [
-        {
-          "label": "Full story",
-          "url": "https://www.langchain.com/blog/langsmith-managed-agents"
-        }
-      ]
-    },
-    {
       "id": "rss-574ae8101aa1",
       "hook": "This Debate Took A Crazy Turn Fast...",
       "title": "This Debate Took A Crazy Turn Fast...",
@@ -12564,7 +15815,7 @@
       "hook": "The music of 3blue1brown",
       "title": "The music of 3blue1brown",
       "lesson": "Celebrating a 10 year collaboration",
-      "source": "3Blue1Brown · Shorts",
+      "source": "3Blue1Brown",
       "sourceUrl": "https://www.youtube.com/shorts/tJM1wvycAXg",
       "publishedAt": "2026-12-08T22:26:15.000Z",
       "expiresAt": "2026-12-25T05:37:07.786Z",
@@ -12572,11 +15823,11 @@
         "llms-prompting",
         "mental-models"
       ],
-      "feedId": "yt-3blue1brown-shorts",
+      "feedId": "yt-3blue1brown",
       "imageUrl": "https://i1.ytimg.com/vi/tJM1wvycAXg/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/tJM1wvycAXg"
         },
         {
@@ -14512,6 +17763,29 @@
         {
           "label": "Full story",
           "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7fe5fad4d5c2",
+      "hook": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a…",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "lesson": "Who decides about the moon?",
+      "source": "Import AI",
+      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "expiresAt": "2026-12-30T05:45:40.788Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "current-events"
+      ],
+      "feedId": "import-ai",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
         }
       ]
     },
@@ -24532,7 +27806,7 @@
       "hook": "The three fruits puzzle",
       "title": "The three fruits puzzle",
       "lesson": "Artwork by Claire Vermillion, animations by Aaron Gostein Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
-      "source": "3Blue1Brown · Shorts",
+      "source": "3Blue1Brown",
       "sourceUrl": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "expiresAt": "2026-12-29T09:51:50.276Z",
@@ -24540,11 +27814,11 @@
         "llms-prompting",
         "mental-models"
       ],
-      "feedId": "yt-3blue1brown-shorts",
+      "feedId": "yt-3blue1brown",
       "imageUrl": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/jDa0PE8k-5o"
         },
         {

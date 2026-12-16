@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:53:37.606Z",
+  "updatedAt": "2026-12-16T05:47:27.279Z",
   "source": "https://5minutebooksummary.com + https://www.20minutebooks.com/rss/",
   "items": [
     {
@@ -561,6 +561,20 @@
       "readMinutes": 5
     },
     {
+      "id": "20min-17ba97f54f30",
+      "topicId": "mental-models",
+      "title": "Fiber Fueled",
+      "hook": "A ~18-minute listen on “Fiber Fueled”",
+      "body": "The Plant-Based Gut Health Program for Losing Weight, Restoring Your Health, and Optimizing Your Microbiome",
+      "lesson": "The Plant-Based Gut Health Program for Losing Weight, Restoring Your Health, and Optimizing Your Microbiome. Hit play, note one idea you’d try this week, then come back.",
+      "takeaway": "Listen · Will Bulsiewicz",
+      "source": "20 Minute Books · Will Bulsiewicz",
+      "sourceType": "book",
+      "sourceUrl": "https://www.20minutebooks.com/fiber-fueled",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.20minutebooks.com/mp3/Fiber%20Fueled.mp3",
+      "readMinutes": 18
+    },
+    {
       "id": "20min-e91b8872e655",
       "topicId": "mental-models",
       "title": "Find Your Unicorn Space",
@@ -1087,20 +1101,6 @@
       "sourceType": "book",
       "sourceUrl": "https://5minutebooksummary.com/progress-summary/",
       "readMinutes": 5
-    },
-    {
-      "id": "20min-2feb1fc17f2e",
-      "topicId": "mental-models",
-      "title": "Proust and the Squid",
-      "hook": "A ~30-minute listen on “Proust and the Squid”",
-      "body": "The Story and Science of the Reading Brain",
-      "lesson": "The Story and Science of the Reading Brain. Hit play, note one idea you’d try this week, then come back.",
-      "takeaway": "Listen · Maryanne Wolf",
-      "source": "20 Minute Books · Maryanne Wolf",
-      "sourceType": "book",
-      "sourceUrl": "https://www.20minutebooks.com/proust-and-the-squid",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.20minutebooks.com/mp3/Proust%20and%20the%20Squid.mp3",
-      "readMinutes": 30
     },
     {
       "id": "booksum-3722893fce37",
