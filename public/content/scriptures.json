@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:57:12.026Z",
+  "updatedAt": "2026-12-17T17:54:11.997Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -23,42 +23,6 @@
       "chapter": 3,
       "verseStart": 5,
       "verseEnd": 6,
-      "pool": "evergreen"
-    },
-    {
-      "id": "prov-27-17",
-      "reference": "Proverbs 27:17",
-      "text": "Iron sharpens iron; so a man sharpens his friend’s countenance.",
-      "translation": "WEB",
-      "hook": "Feedback loops beat solo genius.",
-      "lesson": "Sharp work usually comes from friction with people who care.",
-      "topicIds": [
-        "mental-models",
-        "building-products"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/20/27/",
-      "bookId": 20,
-      "chapter": 27,
-      "verseStart": 17,
-      "verseEnd": 17,
-      "pool": "evergreen"
-    },
-    {
-      "id": "prov-15-22",
-      "reference": "Proverbs 15:22",
-      "text": "Where there is no counsel, plans fail; but in a multitude of counselors they are established.",
-      "translation": "WEB",
-      "hook": "Plans die in echo chambers.",
-      "lesson": "Before you ship a big bet, widen the circle.",
-      "topicIds": [
-        "building-products",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/20/15/",
-      "bookId": 20,
-      "chapter": 15,
-      "verseStart": 22,
-      "verseEnd": 22,
       "pool": "evergreen"
     },
     {
@@ -95,60 +59,6 @@
       "chapter": 11,
       "verseStart": 14,
       "verseEnd": 14,
-      "pool": "evergreen"
-    },
-    {
-      "id": "prov-16-9",
-      "reference": "Proverbs 16:9",
-      "text": "A man’s heart plans his course, but Yahweh directs his steps.",
-      "translation": "WEB",
-      "hook": "Plan hard. Hold outcomes lightly.",
-      "lesson": "Agency and contingency coexist — adapt when reality redirects the path.",
-      "topicIds": [
-        "mental-models",
-        "building-products"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/20/16/",
-      "bookId": 20,
-      "chapter": 16,
-      "verseStart": 9,
-      "verseEnd": 9,
-      "pool": "evergreen"
-    },
-    {
-      "id": "prov-4-7",
-      "reference": "Proverbs 4:7",
-      "text": "Wisdom is supreme. Get wisdom. Yes, though it costs all your possessions, get understanding.",
-      "translation": "WEB",
-      "hook": "Pay for understanding — it’s leverage.",
-      "lesson": "Budget time and money for real learning, not just content.",
-      "topicIds": [
-        "finance",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/20/4/",
-      "bookId": 20,
-      "chapter": 4,
-      "verseStart": 7,
-      "verseEnd": 7,
-      "pool": "evergreen"
-    },
-    {
-      "id": "prov-22-3",
-      "reference": "Proverbs 22:3",
-      "text": "A prudent man sees danger, and hides himself; but the simple pass on, and suffer for it.",
-      "translation": "WEB",
-      "hook": "Prudence is early risk detection.",
-      "lesson": "Seeing danger and stepping aside isn’t fear — it’s compounding survival.",
-      "topicIds": [
-        "finance",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/20/22/",
-      "bookId": 20,
-      "chapter": 22,
-      "verseStart": 3,
-      "verseEnd": 3,
       "pool": "evergreen"
     },
     {
@@ -242,24 +152,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "psalm-90-12",
-      "reference": "Psalm 90:12",
-      "text": "So teach us to count our days, that we may gain a heart of wisdom.",
-      "translation": "WEB",
-      "hook": "Scarcity of time is the real budget.",
-      "lesson": "Wisdom starts when you admit the calendar is finite.",
-      "topicIds": [
-        "mental-models",
-        "finance"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/19/90/",
-      "bookId": 19,
-      "chapter": 90,
-      "verseStart": 12,
-      "verseEnd": 12,
-      "pool": "evergreen"
-    },
-    {
       "id": "isa-1-17",
       "reference": "Isaiah 1:17",
       "text": "Learn to do well. Seek justice. Relieve the oppressed. Judge the fatherless. Plead for the widow.”",
@@ -311,42 +203,6 @@
       "chapter": 7,
       "verseStart": 3,
       "verseEnd": 5,
-      "pool": "evergreen"
-    },
-    {
-      "id": "john-8-32",
-      "reference": "John 8:32",
-      "text": "You will know the truth, and the truth will make you free.”",
-      "translation": "WEB",
-      "hook": "Truth is a liberation technology.",
-      "lesson": "Prefer costly truth over cheap narrative — in news, markets, and self-talk.",
-      "topicIds": [
-        "current-events",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/43/8/",
-      "bookId": 43,
-      "chapter": 8,
-      "verseStart": 32,
-      "verseEnd": 32,
-      "pool": "evergreen"
-    },
-    {
-      "id": "rom-12-2",
-      "reference": "Romans 12:2",
-      "text": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
-      "translation": "WEB",
-      "hook": "Default culture is not destiny.",
-      "lesson": "Renewing the mind is deliberate rewiring against feed algorithms and stale defaults.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/45/12/",
-      "bookId": 45,
-      "chapter": 12,
-      "verseStart": 2,
-      "verseEnd": 2,
       "pool": "evergreen"
     },
     {
@@ -1844,42 +1700,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "mark-1-15",
-      "reference": "Mark 1:15",
-      "text": "and saying, “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”",
-      "translation": "WEB",
-      "hook": "Time fulfilled — repent and believe.",
-      "lesson": "The window is open. Delay is a decision dressed as waiting.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/41/1/",
-      "bookId": 41,
-      "chapter": 1,
-      "verseStart": 15,
-      "verseEnd": 15,
-      "pool": "evergreen"
-    },
-    {
-      "id": "mark-2-17",
-      "reference": "Mark 2:17",
-      "text": "When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick. I came not to call the righteous, but sinners to repentance.”",
-      "translation": "WEB",
-      "hook": "Doctors are for the sick.",
-      "lesson": "He came for sinners, not the self-satisfied. Admit the need or miss the cure.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/41/2/",
-      "bookId": 41,
-      "chapter": 2,
-      "verseStart": 17,
-      "verseEnd": 17,
-      "pool": "evergreen"
-    },
-    {
       "id": "mark-10-14",
       "reference": "Mark 10:14",
       "text": "But when Jesus saw it, he was moved with indignation, and said to them, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.",
@@ -1949,24 +1769,6 @@
       "chapter": 6,
       "verseStart": 30,
       "verseEnd": 30,
-      "pool": "evergreen"
-    },
-    {
-      "id": "luke-12-49",
-      "reference": "Luke 12:49",
-      "text": "“I came to throw fire on the earth. I wish it were already kindled.",
-      "translation": "WEB",
-      "hook": "Fire on the earth — already wishing it lit.",
-      "lesson": "His mission isn’t mild maintenance. Expect disruption that purifies.",
-      "topicIds": [
-        "politics",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/42/12/",
-      "bookId": 42,
-      "chapter": 12,
-      "verseStart": 49,
-      "verseEnd": 49,
       "pool": "evergreen"
     },
     {
@@ -2058,60 +1860,6 @@
       "verseStart": 27,
       "verseEnd": 27,
       "pool": "evergreen"
-    },
-    {
-      "id": "matt-26-39",
-      "reference": "Matthew 26:39",
-      "text": "He went forward a little, fell on his face, and prayed, saying, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.”",
-      "translation": "WEB",
-      "hook": "Not as I will, but as You will.",
-      "lesson": "The hardest prayer surrenders the preferred outcome without pretending you don’t have one.",
-      "topicIds": [
-        "mental-models",
-        "history"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/40/26/",
-      "bookId": 40,
-      "chapter": 26,
-      "verseStart": 39,
-      "verseEnd": 39,
-      "pool": "evergreen"
-    },
-    {
-      "id": "luke-23-34",
-      "reference": "Luke 23:34",
-      "text": "Jesus said, “Father, forgive them, for they don’t know what they are doing.” Dividing his garments among them, they cast lots.",
-      "translation": "WEB",
-      "hook": "Father, forgive them.",
-      "lesson": "Forgiveness from the cross redefines power — mercy while being wronged.",
-      "topicIds": [
-        "politics",
-        "mental-models"
-      ],
-      "sourceUrl": "https://bolls.life/WEB/42/23/",
-      "bookId": 42,
-      "chapter": 23,
-      "verseStart": 34,
-      "verseEnd": 34,
-      "pool": "evergreen"
-    },
-    {
-      "id": "blb-promise-doy-330",
-      "reference": "Proverbs 3:25–26",
-      "text": "Don’t be afraid of sudden fear, neither of the desolation of the wicked, when it comes: for Yahweh will be your confidence, and will keep your foot from being taken.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 25th",
-      "lesson": "With Jesus as our confidence, we have nothing to fear. The Lord has command over all things and promises to keep us from being taken out of His hand. My Prayer: Lord, I thank you for Your love that keeps me securely in Your hands! Help me to depend on You when evil comes to tempt me. Thank You that I have nothing to fear, for You are always with me. Open the full Blue Letter Bible reading for November 25th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=330",
-      "bookId": 20,
-      "chapter": 3,
-      "verseStart": 25,
-      "verseEnd": 26,
-      "pool": "daily"
     },
     {
       "id": "blb-promise-doy-331",
@@ -2278,7 +2026,7 @@
     {
       "id": "blb-promise-doy-340",
       "reference": "Luke 8:21",
-      "text": "But he answered them, “My mother and my brothers are these who hear the word of God, and do it.”",
+      "text": "And he answered and said unto them, My mother and my brethren are these which hear the word of God, and do it.",
       "translation": "WEB",
       "hook": "Daily promise · December 5th",
       "lesson": "Christ had earthly family members, yet here He defines those who are His true family: it is we who hear the word of God and put it into practice. Paul affirms this idea in Romans 8:17 by saying we are joint-heirs with Christ. So believe and go forth living righteously, knowing that you are of the family of God. Open the full Blue Letter Bible reading for December 5th.",
@@ -2314,7 +2062,7 @@
     {
       "id": "blb-promise-doy-342",
       "reference": "Hebrews 10:23",
-      "text": "let us hold fast the confession of our hope without wavering; for he who promised is faithful.",
+      "text": "Let us hold fast the profession of  faith without wavering; (for he  faithful that promised;)",
       "translation": "WEB",
       "hook": "Daily promise · December 7th",
       "lesson": "Here the author calls us to hold fast. We must remain strong in the faith! However, our strength comes from our merciful Father alone; for He has promised to be faithful to us. God has promised to never leave nor forsake us (Hebrews 13:5) and as we hold fast to the faith, He will strengthen our hands. Open the full Blue Letter Bible reading for December 7th.",
@@ -2474,6 +2222,24 @@
       "pool": "daily"
     },
     {
+      "id": "blb-promise-doy-351",
+      "reference": "Psalm 18:2",
+      "text": "Yahweh is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+      "translation": "WEB",
+      "hook": "Daily promise · December 16th",
+      "lesson": "Strong is the defense of the Lord and great the might of His sword-arm! And ever is He able to grant you His protection! No danger shall threaten His people and forever shall He lend aid to His sons. Rejoice in the strength of your high tower! Rejoice in your soul's shelter! Praise His name forever! Open the full Blue Letter Bible reading for December 16th.",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=351",
+      "bookId": 19,
+      "chapter": 18,
+      "verseStart": 2,
+      "verseEnd": 2,
+      "pool": "daily"
+    },
+    {
       "id": "blb-checkbook-doy-292",
       "reference": "Psalm 126:5",
       "text": "Those who sow in tears will reap in joy.",
@@ -2512,7 +2278,7 @@
     {
       "id": "blb-checkbook-doy-294",
       "reference": "Matthew 1:21",
-      "text": "She shall give birth to a son. You shall call his name Jesus, for it is he who shall save his people from their sins.”",
+      "text": "He shall save his people from their sins",
       "translation": "WEB",
       "hook": "Faith's Checkbook · October 20th",
       "lesson": "Lord, save me from my sins. By thy name of Jesus I am encouraged thus to pray. Save me from my past sins, that the habit of them may not hold me captive. Save me from my constitutional sins, that I may not be the slave of my own weaknesses. Save me from the sins which are continually under my eye that I may not lose my horror of them. Save me from secret sins; sins unperceived by me from my want of light. Save me…",
@@ -2548,7 +2314,7 @@
     {
       "id": "blb-checkbook-doy-296",
       "reference": "2 Samuel 7:29",
-      "text": "Now therefore let it please you to bless the house of your servant, that it may continue forever before you; for you, Lord Yahweh, have spoken it. Let the house of your servant be blessed forever with your blessing.”",
+      "text": "Thou, O Lord God, hast spoken it: and with thy blessing let the house of thy servant be blessed for ever",
       "translation": "WEB",
       "hook": "Faith's Checkbook · October 22nd",
       "lesson": "This is a promise pleaded, and so it yields double instruction to us. Anything which the Lord God has spoken we should receive as surely true, and then plead it at the throne. Oh, how sweet to quote what our own God has spoken! How precious to use a \"therefore\" which the promise suggests, as David does in this verse!",
@@ -2584,7 +2350,7 @@
     {
       "id": "blb-checkbook-doy-298",
       "reference": "Jeremiah 15:20",
-      "text": "I will make you to this people a fortified bronze wall; and they shall fight against you, but they shall not prevail against you; for I am with you to save you and to deliver you,” says Yahweh.",
+      "text": "And I will make thee unto this people a fenced brazen wall: and they shall fight against thee, but they shall not prevail against thee; for I am with thee to save thee and to deliver thee, saith the Lord",
       "translation": "WEB",
       "hook": "Faith's Checkbook · October 24th",
       "lesson": "Stability in the fear and faith of God will make a man like a wall of brass, which no one can batter down or break. Only the Lord can make such; but we need such men in the church, and in the world, but specially in the pulpit. Against uncompromising men of truth this age of shams will fight tooth and nail. Nothing seems to offend Satan and his seed like decision. They attack holy firmness even as the Assyrians be…",
@@ -2692,7 +2458,7 @@
     {
       "id": "blb-checkbook-doy-304",
       "reference": "Ezekiel 36:25",
-      "text": "I will sprinkle clean water on you, and you shall be clean: from all your filthiness, and from all your idols, will I cleanse you.",
+      "text": "Then will I sprinkle clean water upon you, and ye shall be clean: from all your filthiness, and from all your idols, will I cleanse you",
       "translation": "WEB",
       "hook": "Faith's Checkbook · October 30th",
       "lesson": "What an exceeding joy is this! He who has purified us with the blood of Jesus will also cleanse us by the water of the Holy Spirit. God hath said it, and so it must be, \"Ye shall be clean.\" Lord, we feel and mourn our uncleanness, and it is cheering to be assured by thine own mouth that we shall be clean. Oh, that thou wouldst make a speedy work of it! He will deliver us from our worst sins. The uprisings of unbel…",
@@ -2710,7 +2476,7 @@
     {
       "id": "blb-checkbook-doy-305",
       "reference": "Psalm 118:17",
-      "text": "I will not die, but live, and declare Yah’s works.",
+      "text": "I shall not die, but live, and declare the works of the Lord",
       "translation": "WEB",
       "hook": "Faith's Checkbook · October 31st",
       "lesson": "A fair assurance this! It was no doubt based upon a promise, inwardly whispered in the Psalmist's heart, which he seized upon and enjoyed. Is my case like that of David? Am I depressed because the enemy affronts me? Are there multitudes against me, and few on my side? Does unbelief bid me lie down and die in despair - a defeated, dishonored man? Do my enemies begin to dig my grave? What then? Shall I yield to the…",
@@ -3016,7 +2782,7 @@
     {
       "id": "blb-checkbook-doy-322",
       "reference": "Psalm 94:14",
-      "text": "For Yahweh won’t reject his people, neither will he forsake his inheritance.",
+      "text": "For the Lord will not cast off his people, neither will he forsake his inheritance",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 17th",
       "lesson": "No, nor will He cast even so much as one of them. Man has his cast-offs, but God has none; for His choice is unchangeable, and His love is everlasting. None can find out a single person whom God has forsaken after having revealed Himself savingly to him. This grand truth is mentioned in the psalm to cheer the heart of the afflicted. The Lord chastens His own; but He never forsakes them. The result of the double wo…",
@@ -3034,7 +2800,7 @@
     {
       "id": "blb-checkbook-doy-323",
       "reference": "Zechariah 12:8",
-      "text": "In that day Yahweh will defend the inhabitants of Jerusalem. He who is feeble among them at that day will be like David, and David’s house will be like God, like Yahweh’s angel before them.",
+      "text": "In that day shall the Lord defend the inhabitants of Jerusalem: and he that is feeble among them at that day shall be as David; and the house of David shall be as God, as the angel of the Lord before them",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 18th",
       "lesson": "One of the best methods of the Lord's defending His people is to make them strong in inward might. Men are better than walls, and faith is stronger than castles. The Lord can take the feeblest among us and make him like David, the champion of Israel. Lord, do this with me! Infuse thy power into me, and fill me with sacred courage that I may face the giant with sling and stone, confident in God.",
@@ -3124,7 +2890,7 @@
     {
       "id": "blb-checkbook-doy-328",
       "reference": "Deuteronomy 7:22",
-      "text": "Yahweh your God will cast out those nations before you little by little. You may not consume them at once, lest the animals of the field increase on you.",
+      "text": "The Lord thy God will put out those nations before thee by little and little",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 23rd",
       "lesson": "We are not to expect to win victories for the Lord Jesus by a single blow. Evil principles and practices die hard. In some places it takes years of labor to drive out even one of the many vices which defile the inhabitants. We must carry on the war with all our might, even when favored with little manifest success. Our business in this world is to conquer it for Jesus. We are not to make compromises, but to exterm…",
@@ -3142,7 +2908,7 @@
     {
       "id": "blb-checkbook-doy-329",
       "reference": "Psalm 103:9",
-      "text": "He will not always accuse; neither will he stay angry forever.",
+      "text": "He will not always chide: neither will he keep his anger for ever",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 24th",
       "lesson": "He will chide sometimes, or He would not be a wise Father for such poor erring children as we are. His chiding is very painful to those who are true, because they feel how sadly they deserve it, and how wrong it is on their part to grieve Him. We know what this chiding means, and we bow before the Lord, mourning that we should cause Him to be angry with us. But what a comfort we find in these lines! \"Not always\" w…",
@@ -3160,7 +2926,7 @@
     {
       "id": "blb-checkbook-doy-330",
       "reference": "Zechariah 4:7",
-      "text": "Who are you, great mountain? Before Zerubbabel you are a plain; and he will bring out the capstone with shouts of ‘Grace, grace, to it!’”",
+      "text": "Who art thou, O great mountain? before Zerubbabel thou shalt become a plain: and he shall bring forth the headstone thereof with shoutings, crying, Grace, grace unto it",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 25th",
       "lesson": "At this hour a mountain of difficulty, distress, or necessity, may be in our way, and natural reason sees no path over it, or through it, or round it. Let faith come in, and straightway the mountain disappears and becomes a plain. But faith must first hear the word of the Lord - \"Not by might, nor by power, but by my Spirit, saith the Lord of hosts.\" This grand truth is a prime necessity for meeting the insurmount…",
@@ -3196,7 +2962,7 @@
     {
       "id": "blb-checkbook-doy-332",
       "reference": "Exodus 33:14",
-      "text": "He said, “My presence will go with you, and I will give you rest.”",
+      "text": "And he said, My presence shall go with thee, and I will give thee rest",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 27th",
       "lesson": "Precious promise! Lord, enable me to appropriate it as all my own. We must go at certain times from our abode, for here we have no continuing city. It often happens that when we feel most at home in a place, we are suddenly called away from it. Here is the antidote for this ill. The Lord Himself will keep us company. His presence, which includes His favor, His fellowship, His care, and His power, shall be ever wit…",
@@ -3232,7 +2998,7 @@
     {
       "id": "blb-checkbook-doy-334",
       "reference": "Isaiah 28:16",
-      "text": "Therefore thus says the Lord Yahweh, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.",
+      "text": "He that believeth shall not make haste",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 29th",
       "lesson": "He shall make haste to keep the Lord's commandments; but he shall not make haste in any impatient or improper sense. He shall not haste to run away, for he shall not be overcome with the fear which causes panic. When others are flying hither and thither as if their wits had failed them, the believer shall be quiet, calm, and deliberate, and so shall be able to act wisely in the hour of trial.",
@@ -3250,7 +3016,7 @@
     {
       "id": "blb-checkbook-doy-335",
       "reference": "Deuteronomy 31:8",
-      "text": "Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
+      "text": "The Lord, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed",
       "translation": "WEB",
       "hook": "Faith's Checkbook · November 30th",
       "lesson": "In the presence of a great work or a great warfare, here is a text which should help us to buckle on our harness. If Jehovah Himself goes before us, it must be safe to follow. Who can obstruct our progress if the Lord Himself is in the van? Come, brother soldiers, let us make a prompt advance! Why do we hesitate to pass on to victory? Nor is the Lord before us only; He is with us. Above, beneath, around, within is…",
@@ -3268,7 +3034,7 @@
     {
       "id": "blb-checkbook-doy-337",
       "reference": "Psalm 16:8",
-      "text": "I have set Yahweh always before me. Because he is at my right hand, I shall not be moved.",
+      "text": "I have set the Lord always before me: because he is at my right hand, I shall not be moved",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 2nd",
       "lesson": "This is the way to live. With God always before us, we shall have the noblest companionship, the holiest example, the sweetest consolation, and the mightiest influence. This must be a resolute act of the mind. \"I have set,\" and it must be maintained as a set and settled thing. Always to have an eye to the Lord's eye, and an ear for the Lord's voice - this is the right state for the godly man. His God is near him,…",
@@ -3322,7 +3088,7 @@
     {
       "id": "blb-checkbook-doy-340",
       "reference": "Isaiah 33:16",
-      "text": "he will dwell on high. His place of defense will be the fortress of rocks. His bread will be supplied. His waters will be sure.",
+      "text": "He shall dwell on high: his place of defense shall be the munitions of rocks: bread shall be given him; his waters shall be sure",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 5th",
       "lesson": "The man to whom God has given grace to be of blameless life dwells in perfect security. He dwells on high, above the world, out of gunshot of the enemy, and near to Heaven. He has high aims and motives, and he finds high comforts and company. He rejoices in the mountains of eternal love, wherein he has his abode.",
@@ -3358,7 +3124,7 @@
     {
       "id": "blb-checkbook-doy-342",
       "reference": "Psalm 29:11",
-      "text": "Yahweh will give strength to his people. Yahweh will bless his people with peace.",
+      "text": "The Lord will give strength unto his people; the Lord will bless his people with peace",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 7th",
       "lesson": "David had just heard the voice of the Lord in a thunderstorm, and had seen His power in the hurricane whose path he had described; and now, in the cool calm after the storm, that overwhelming power by which Heaven and earth are shaken is promised to be the strength of the chosen. He who wings the unerring bolt will give to His redeemed the wings of eagles; He who shakes the earth with His voice will terrify the en…",
@@ -3394,7 +3160,7 @@
     {
       "id": "blb-checkbook-doy-344",
       "reference": "Mark 9:23",
-      "text": "Jesus said to him, “If you can believe, all things are possible to him who believes.”",
+      "text": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 9th",
       "lesson": "Our unbelief is the greatest hindrance in our way; in fact, there is no other real difficulty as to our spiritual progress and prosperity. The Lord can do everything; but when He makes a rule that according to our faith so shall it be unto us, our unbelief ties the hands of His Omnipotence. Yes, the confederacies of evil shall be scattered if we can but believe. Despised truth shall lift its head if we will but ha…",
@@ -3412,7 +3178,7 @@
     {
       "id": "blb-checkbook-doy-345",
       "reference": "Exodus 23:22",
-      "text": "But if you indeed listen to his voice, and do all that I speak, then I will be an enemy to your enemies, and an adversary to your adversaries.",
+      "text": "But if thou shalt indeed obey his voice, and do all that I speak; then I will be an enemy unto thine enemies, and an adversary unto thine adversaries",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 10th",
       "lesson": "The Lord Christ in the midst of His people is to be acknowledged and obeyed. He is the vicegerent of God, and speaks in the Father's name, and it is ours implicitly and immediately to do as He commands. We shall lose the promise if we disregard the precept. To full obedience how large the blessing! The Lord enters into a league with His people, offensive and defensive. He will bless those who bless us, and curse t…",
@@ -3484,7 +3250,7 @@
     {
       "id": "blb-checkbook-doy-349",
       "reference": "Revelation 21:5",
-      "text": "He who sits on the throne said, “Behold, I am making all things new.” He said, “Write, for these words of God are faithful and true.”",
+      "text": "And he that sat upon the throne said, Behold, I make all things new",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 14th",
       "lesson": "Glory be to His name! All things need making new, for they are sadly battered and worn by sin. It is time that the old vesture was rolled up and laid aside, and that creation put on her Sunday suit. But no one else can make all things new except the Lord who made them at the first; for it needs as much power to make out of evil as to make out of nothing. Our Lord Jesus has undertaken the task, and He is fully comp…",
@@ -3502,7 +3268,7 @@
     {
       "id": "blb-checkbook-doy-350",
       "reference": "Isaiah 2:4",
-      "text": "He will judge between the nations, and will decide concerning many peoples; and they shall beat their swords into plowshares, and their spears into pruning hooks. Nation shall not lift up sword against nation, neither shall they learn war any more.",
+      "text": "And they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more",
       "translation": "WEB",
       "hook": "Faith's Checkbook · December 15th",
       "lesson": "Oh, that these happy times were come! At present the nations are heavily armed, and are inventing weapons more and more terrible, as if the chief end of man could only be answered by destroying myriads of his fellows. Yet peace will prevail one day; yes, and so prevail that the instruments of destruction shall be beaten into other shapes and used for better purposes. How will this come about? By trade? By civiliza…",
@@ -3518,21 +3284,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-291",
-      "reference": "1 Samuel 27:1",
-      "text": "David said in his heart, “I will now perish one day by the hand of Saul. There is nothing better for me than that I should escape into the land of the Philistines; and Saul will despair of me, to seek me any more in all the borders of Israel. So shall I escape out of his hand.”",
+      "id": "blb-checkbook-doy-351",
+      "reference": "Joshua 17:18",
+      "text": "Thou shalt drive out the Canaanites, though they have iron chariots, and though they be strong",
       "translation": "WEB",
-      "hook": "Morning reading · October 17th",
-      "lesson": "The thought of David's heart at this time was a false thought, because he certainly had no ground for thinking that God's anointing him by Samuel was intended to be left as an empty unmeaning act. On no one occasion had the Lord deserted His servant; he had been placed in perilous positions very often, but not one instance had occurred in which divine interposition had not delivered him. The trials to which he had…",
+      "hook": "Faith's Checkbook · December 16th",
+      "lesson": "It is a great encouragement to valor to be assured of victory, for then a man goes forth to war in confidence, and ventures where else he had been afraid to go. Our warfare is with evil within us and around us, and we ought to be persuaded that we are able to get the victory, and that we shall do so in the name of the Lord Jesus. We are not riding for a fall, but to win; and win we shall. The grace of God in its O…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=291&Time=am",
-      "bookId": 9,
-      "chapter": 27,
-      "verseStart": 1,
-      "verseEnd": 1,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=351",
+      "bookId": 6,
+      "chapter": 17,
+      "verseStart": 18,
+      "verseEnd": 18,
       "pool": "evergreen"
     },
     {
@@ -3556,7 +3322,7 @@
     {
       "id": "blb-morning-doy-293",
       "reference": "1 Corinthians 3:1",
-      "text": "Brothers, I couldn’t speak to you as to spiritual, but as to fleshly, as to babies in Christ.",
+      "text": "Babes in Christ.",
       "translation": "WEB",
       "hook": "Morning reading · October 19th",
       "lesson": "Are you mourning, believer, because you are so weak in the divine life: because your faith is so little, your love so feeble? Cheer up, for you have cause for gratitude. Remember that in some things you are equal to the greatest and most full-grown Christian. You are as much bought with blood as he is. You are as much an adopted child of God as any other believer. An infant is as truly a child of its parents as is…",
@@ -3574,7 +3340,7 @@
     {
       "id": "blb-morning-doy-294",
       "reference": "Ephesians 4:15",
-      "text": "but speaking truth in love, we may grow up in all things into him, who is the head, Christ;",
+      "text": "Grow up into Him in all things.",
       "translation": "WEB",
       "hook": "Morning reading · October 20th",
       "lesson": "Many Christians remain stunted and dwarfed in spiritual things, so as to present the same appearance year after year. No up-springing of advanced and refined feeling is manifest in them. They exist but do not \"grow up into Him in all things.\" But should we rest content with being in the \"green blade,\" when we might advance to \"the ear,\" and eventually ripen into the \"full corn in the ear?\" Should we be satisfied t…",
@@ -3664,7 +3430,7 @@
     {
       "id": "blb-morning-doy-299",
       "reference": "2 John 1:2",
-      "text": "for the truth’s sake, which remains in us, and it will be with us forever:",
+      "text": "For the truths sake, which dwelleth in us, and shall be with us for ever.",
       "translation": "WEB",
       "hook": "Morning reading · October 25th",
       "lesson": "Once let the truth of God obtain an entrance into the human heart and subdue the whole man unto itself, no power human or infernal can dislodge it. We entertain it not as a guest but as the master of the house-this is a Christian necessity, he is no Christian who doth not thus believe. Those who feel the vital power of the gospel, and know the might of the Holy Ghost as He opens, applies, and seals the Lord's Word…",
@@ -3682,7 +3448,7 @@
     {
       "id": "blb-morning-doy-300",
       "reference": "Haggai 1:9",
-      "text": "“You looked for much, and, behold, it came to little; and when you brought it home, I blew it away. Why?” says Yahweh of Armies, “Because of my house that lies waste, while each of you is busy with his own house.",
+      "text": "Ye looked for much, and, lo, it came to little; and when ye brought it home, I did blow upon it. Why? saith the Lord of hosts. Because of mine house that is waste, and ye run every man unto his own house.",
       "translation": "WEB",
       "hook": "Morning reading · October 26th",
       "lesson": "Churlish souls stint their contributions to the ministry and missionary operations, and call such saving good economy; little do they dream that they are thus impoverishing themselves. Their excuse is that they must care for their own families, and they forget that to neglect the house of God is the sure way to bring ruin upon their own houses. Our God has a method in providence by which He can succeed our endeavo…",
@@ -3772,7 +3538,7 @@
     {
       "id": "blb-morning-doy-305",
       "reference": "Psalm 51:10",
-      "text": "Create in me a clean heart, O God. Renew a right spirit within me.",
+      "text": "Renew a right spirit within me.",
       "translation": "WEB",
       "hook": "Morning reading · October 31st",
       "lesson": "A backslider, if there be a spark of life left in him will groan after restoration. In this renewal the same exercise of grace is required as at our conversion. We needed repentance then; we certainly need it now. We wanted faith that we might come to Christ at first; only the like grace can bring us to Jesus now. We wanted a word from the Most High, a word from the lip of the loving One, to end our fears then; we…",
@@ -3790,7 +3556,7 @@
     {
       "id": "blb-morning-doy-306",
       "reference": "Philemon 1:2",
-      "text": "to the beloved Apphia, to Archippus, our fellow soldier, and to the assembly in your house:",
+      "text": "The Church in thy house.",
       "translation": "WEB",
       "hook": "Morning reading · November 1st",
       "lesson": "Is there a Church in this house? Are parents, children, friends, servants, all members of it? or are some still unconverted? Let us pause here and let the question go round-Am I a member of the Church in this house? How would father's heart leap for joy, and mother's eyes fill with holy tears if from the eldest to the youngest all were saved! Let us pray for this great mercy until the Lord shall grant it to us. Pr…",
@@ -3826,7 +3592,7 @@
     {
       "id": "blb-morning-doy-308",
       "reference": "Acts 9:11",
-      "text": "The Lord said to him, “Arise, and go to the street which is called Straight, and inquire in the house of Judah for one named Saul, a man of Tarsus. For behold, he is praying,",
+      "text": "Behold, he prayeth.",
       "translation": "WEB",
       "hook": "Morning reading · November 3rd",
       "lesson": "Prayers are instantly noticed in heaven. The moment Saul began to pray the Lord heard him. Here is comfort for the distressed but praying soul. Oftentimes a poor broken-hearted one bends his knee, but can only utter his wailing in the language of sighs and tears; yet that groan has made all the harps of heaven thrill with music; that tear has been caught by God and treasured in the lachrymatory of heaven. \"Thou pu…",
@@ -4186,7 +3952,7 @@
     {
       "id": "blb-morning-doy-328",
       "reference": "1 John 1:6",
-      "text": "If we say that we have fellowship with him and walk in the darkness, we lie, and don’t tell the truth.",
+      "text": "Fellowship with Him.",
       "translation": "WEB",
       "hook": "Morning reading · November 23rd",
       "lesson": "When we were united by faith to Christ, we were brought into such complete fellowship with Him, that we were made one with Him, and His interests and ours became mutual and identical. We have fellowship with Christ in His love. What He loves we love. He loves the saints-so do we. He loves sinners-so do we. He loves the poor perishing race of man, and pants to see earth's deserts transformed into the garden of the…",
@@ -4204,7 +3970,7 @@
     {
       "id": "blb-morning-doy-329",
       "reference": "Isaiah 33:21",
-      "text": "But there Yahweh will be with us in majesty, a place of wide rivers and streams, in which no galley with oars will go, neither will any gallant ship pass by there.",
+      "text": "The glorious Lord will be unto us a place of broad rivers and streams.",
       "translation": "WEB",
       "hook": "Morning reading · November 24th",
       "lesson": "Broad rivers and streams produce fertility, and abundance in the land. Places near broad rivers are remarkable for the variety of their plants and their plentiful harvests. God is all this to His Church. Having God she has abundance. What can she ask for that He will not give her? What want can she mention which He will not supply? \"In this mountain shall the Lord of Hosts make unto all people a feast of fat thing…",
@@ -4402,7 +4168,7 @@
     {
       "id": "blb-morning-doy-341",
       "reference": "1 Corinthians 15:48",
-      "text": "As is the one made of dust, such are those who are also made of dust; and as is the heavenly, such are they also that are heavenly.",
+      "text": "As is the heavenly, such are they also that are heavenly.",
       "translation": "WEB",
       "hook": "Morning reading · December 6th",
       "lesson": "The head and members are of one nature, and not like that monstrous image which Nebuchadnezzar saw in his dream. The head was of fine gold, but the belly and thighs were of brass, the legs of iron, and the feet, part of iron and part of clay. Christ's mystical body is no absurd combination of opposites; the members were mortal, and therefore Jesus died; the glorified head is immortal, and therefore the body is imm…",
@@ -4420,7 +4186,7 @@
     {
       "id": "blb-morning-doy-342",
       "reference": "1 Corinthians 1:28",
-      "text": "and God chose the lowly things of the world, and the things that are despised, and the things that are not, that he might bring to nothing the things that are:",
+      "text": "Base things of the world hath God chosen.",
       "translation": "WEB",
       "hook": "Morning reading · December 7th",
       "lesson": "Walk the streets by moonlight, if you dare, and you will see sinners then. Watch when the night is dark, and the wind is howling, and the picklock is grating in the door, and you will see sinners then. Go to yon jail, and walk through the wards, and mark the men with heavy over-hanging brows, men whom you would not like to meet at night, and there are sinners there. Go to the Reformatories, and note those who have…",
@@ -4474,7 +4240,7 @@
     {
       "id": "blb-morning-doy-345",
       "reference": "1 Thessalonians 4:17",
-      "text": "then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever.",
+      "text": "So shall we ever be with the Lord.",
       "translation": "WEB",
       "hook": "Morning reading · December 10th",
       "lesson": "Even the sweetest visits from Christ, how short they are-and how transitory! One moment our eyes see Him, and we rejoice with joy unspeakable and full of glory, but again a little time and we do not see Him, for our beloved withdraws Himself from us; like a roe or a young hart He leaps over the mountains of division; He is gone to the land of spices, and feeds no more among the lilies. Oh, how sweet the prospect o…",
@@ -4577,6 +4343,24 @@
       "chapter": 1,
       "verseStart": 14,
       "verseEnd": 14,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-351",
+      "reference": "Matthew 11:28",
+      "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 16th",
+      "lesson": "The cry of the Christian religion is the gentle word, \"Come.\" The Jewish law harshly said, \"Go, take heed unto thy steps as to the path in which thou shalt walk. Break the commandments, and thou shalt perish; keep them, and thou shalt live.\" The law was a dispensation of terror, which drove men before it as with a scourge; the gospel draws with bands of love. Jesus is the good Shepherd going before His sheep, bidd…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=351&Time=am",
+      "bookId": 40,
+      "chapter": 11,
+      "verseStart": 28,
+      "verseEnd": 28,
       "pool": "evergreen"
     }
   ]
