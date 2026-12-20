@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:50:59.642Z",
+  "updatedAt": "2026-12-20T17:05:41.203Z",
   "source": "https://philosophersapi.com/api/philosophers",
   "batchSize": 36,
   "catalogSize": 114,
@@ -17,7 +17,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Judith_Butler",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-karl-marx-4952ae75",
@@ -32,7 +32,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Marx",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-karl-popper-e3315583",
@@ -47,7 +47,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Karl_Popper",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-leo-strauss-2cea35db",
@@ -62,7 +62,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Leo_Strauss",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-louis-althusser-cb9d4e17",
@@ -77,7 +77,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Althusser",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-luce-irigaray-a0060293",
@@ -92,7 +92,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Luce_Irigaray",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-ludwig-wittgenstein-ddf1b09f",
@@ -107,7 +107,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-marcus-aurelius-9167c1c4",
@@ -122,7 +122,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-marshall-mcluhan-7c09b8ab",
@@ -137,7 +137,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_McLuhan",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-martin-heidegger-8b5af904",
@@ -152,7 +152,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Heidegger",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-mary-wollstonecraft-ccc2816d",
@@ -167,7 +167,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-maurice-merleau-ponty-e869677c",
@@ -182,7 +182,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Maurice_Merleau-Ponty",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-max-weber-96db522e",
@@ -197,7 +197,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Max_Weber",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-michel-de-montaigne-c3897de8",
@@ -212,7 +212,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-michel-foucault-3998c923",
@@ -227,7 +227,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Michel_Foucault",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-montesquieu-a9272ac1",
@@ -242,7 +242,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Montesquieu",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-niccol-machiavelli-4ecf88a5",
@@ -257,7 +257,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-noam-chomsky-3cc9b965",
@@ -272,7 +272,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Noam_Chomsky",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-parmenides-73e6f183",
@@ -287,7 +287,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Parmenides",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-peter-singer-2c530dbe",
@@ -302,7 +302,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Singer",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-pierre-joseph-proudhon-ea176c3b",
@@ -317,7 +317,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pierre-Joseph_Proudhon",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-plato-4b7b8e3a",
@@ -332,7 +332,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plato",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-plotinus-33931ceb",
@@ -347,7 +347,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Plotinus",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-protagoras-a839315f",
@@ -362,7 +362,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Protagoras",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-pythagoras-f8e59a25",
@@ -377,7 +377,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pythagoras",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-ralph-waldo-emerson-3e3804e0",
@@ -392,7 +392,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-ren-descartes-3c6bcb23",
@@ -407,7 +407,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-richard-rorty-5f255a15",
@@ -422,7 +422,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Rorty",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-robert-nozick-236b155a",
@@ -437,7 +437,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Nozick",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-roger-bacon-b312f276",
@@ -452,7 +452,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roger_Bacon",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-roland-barthes-2d20127d",
@@ -467,7 +467,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roland_Barthes",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-rosa-luxemburg-20b6af0e",
@@ -482,7 +482,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Rosa_Luxemburg",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-seneca-8cdfdb0c",
@@ -497,7 +497,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Seneca_the_Younger",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-sigmund-freud-197b49d7",
@@ -512,7 +512,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sigmund_Freud",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-simone-de-beauvoir-0515f212",
@@ -527,7 +527,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     },
     {
       "id": "phil-slavoj-i-ek-8d8b3352",
@@ -542,7 +542,7 @@
       "sourceType": "site",
       "sourceUrl": "https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek",
       "readMinutes": 2,
-      "ingestedAt": "2026-12-19T16:50:59.642Z"
+      "ingestedAt": "2026-12-20T17:05:41.203Z"
     }
   ]
 }

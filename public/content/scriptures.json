@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:50:57.817Z",
+  "updatedAt": "2026-12-20T17:05:39.535Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-333",
-      "reference": "Isaiah 54:10",
-      "text": "For the mountains may depart, and the hills be removed; but my loving kindness will not depart from you, and my covenant of peace will not be removed,” says Yahweh who has mercy on you.",
-      "translation": "WEB",
-      "hook": "Daily promise · November 28th",
-      "lesson": "God gives this promise to His people-that no matter what happens on this earth, God will always love us and walk beside us. There is nothing that can separate us from the love of God (Romans 8:38-39). My Prayer: Dear Jesus, I thank You for Your wonderful love for me! Thank you that no matter what happens, Your love will never leave me. Open the full Blue Letter Bible reading for November 28th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=333",
-      "bookId": 23,
-      "chapter": 54,
-      "verseStart": 10,
-      "verseEnd": 10,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-334",
       "reference": "John 6:51",
       "text": "I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”",
@@ -2474,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-294",
-      "reference": "Matthew 1:21",
-      "text": "She shall give birth to a son. You shall call his name Jesus, for it is he who shall save his people from their sins.”",
+      "id": "blb-promise-doy-354",
+      "reference": "Psalm 27:1",
+      "text": "By David. Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 20th",
-      "lesson": "Lord, save me from my sins. By thy name of Jesus I am encouraged thus to pray. Save me from my past sins, that the habit of them may not hold me captive. Save me from my constitutional sins, that I may not be the slave of my own weaknesses. Save me from the sins which are continually under my eye that I may not lose my horror of them. Save me from secret sins; sins unperceived by me from my want of light. Save me…",
+      "hook": "Daily promise · December 19th",
+      "lesson": "The Lord is ever with the child of His right hand. Mercy, protection, grace, and love are ever the believer's company. By the precious blood of Christ, we are made partakers of the heavenly promise. Hide yourself in Christ, O believer, and embrace the true rest He so lovingly grants His children! Rest and do good! Open the full Blue Letter Bible reading for December 19th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=294",
-      "bookId": 40,
-      "chapter": 1,
-      "verseStart": 21,
-      "verseEnd": 21,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=354",
+      "bookId": 19,
+      "chapter": 27,
+      "verseStart": 1,
+      "verseEnd": 1,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-295",
@@ -3536,21 +3518,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-294",
-      "reference": "Ephesians 4:15",
-      "text": "but speaking truth in love, we may grow up in all things into him, who is the head, Christ;",
+      "id": "blb-checkbook-doy-354",
+      "reference": "Psalm 34:20",
+      "text": "He protects all of his bones. Not one of them is broken.",
       "translation": "WEB",
-      "hook": "Morning reading · October 20th",
-      "lesson": "Many Christians remain stunted and dwarfed in spiritual things, so as to present the same appearance year after year. No up-springing of advanced and refined feeling is manifest in them. They exist but do not \"grow up into Him in all things.\" But should we rest content with being in the \"green blade,\" when we might advance to \"the ear,\" and eventually ripen into the \"full corn in the ear?\" Should we be satisfied t…",
+      "hook": "Faith's Checkbook · December 19th",
+      "lesson": "This promise by the context is referred to the much afflicted righteous man: \"Many are the afflictions of the righteous, but the Lord delivereth him out of them all.\" He may suffer skin-wounds and flesh-wounds, but no great harm shall be done, \"not a bone of him shall be broken.\" This is great comfort to a tried child of God, and comfort which I dare accept; for up to this hour I have suffered no real damage from…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=294&Time=am",
-      "bookId": 49,
-      "chapter": 4,
-      "verseStart": 15,
-      "verseEnd": 15,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=354",
+      "bookId": 19,
+      "chapter": 34,
+      "verseStart": 20,
+      "verseEnd": 20,
       "pool": "evergreen"
     },
     {
@@ -4595,6 +4577,24 @@
       "chapter": 2,
       "verseStart": 13,
       "verseEnd": 13,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-354",
+      "reference": "Proverbs 16:33",
+      "text": "The lot is cast into the lap, but its every decision is from Yahweh.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 19th",
+      "lesson": "If the disposal of the lot is the Lord's whose is the arrangement of our whole life? If the simple casting of a lot is guided by Him, how much more the events of our entire lifeespecially when we are told by our blessed Saviour: \"The very hairs of your head are all numbered: not a sparrow falleth to the ground without your Father.\" It would bring a holy calm over your mind, dear friend, if you were always to reme…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=354&Time=am",
+      "bookId": 20,
+      "chapter": 16,
+      "verseStart": 33,
+      "verseEnd": 33,
       "pool": "evergreen"
     }
   ]
