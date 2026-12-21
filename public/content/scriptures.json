@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:05:39.535Z",
+  "updatedAt": "2026-12-21T20:58:42.475Z",
   "translation": "WEB",
   "source": "bolls.life + blueletterbible.org (promises, faiths-checkbook, morning)",
   "blbWindowDays": 21,
@@ -2096,24 +2096,6 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-promise-doy-334",
-      "reference": "John 6:51",
-      "text": "I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”",
-      "translation": "WEB",
-      "hook": "Daily promise · November 29th",
-      "lesson": "Jesus speaks of Himself as the Living Bread of life. For those of us who are in Christ, we shall never again experience the spiritual hunger that existed before our conversion. Jesus Christ, the Living Manna, provides all that we need to live day by day with God. Open the full Blue Letter Bible reading for November 29th.",
-      "topicIds": [
-        "mental-models",
-        "current-events"
-      ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=334",
-      "bookId": 43,
-      "chapter": 6,
-      "verseStart": 51,
-      "verseEnd": 51,
-      "pool": "daily"
-    },
-    {
       "id": "blb-promise-doy-335",
       "reference": "Lamentations 3:31–33",
       "text": "For the Lord will not cast off forever. For though he cause grief, yet he will have compassion according to the multitude of his loving kindnesses. For he does not afflict willingly, nor grieve the children of men.",
@@ -2474,22 +2456,22 @@
       "pool": "daily"
     },
     {
-      "id": "blb-checkbook-doy-295",
-      "reference": "Isaiah 60:22",
-      "text": "The little one will become a thousand, and the small one a strong nation. I, Yahweh, will do this quickly in its time.”",
+      "id": "blb-promise-doy-355",
+      "reference": "1 Corinthians 1:8",
+      "text": "who will also confirm you until the end, blameless in the day of our Lord Jesus Christ.",
       "translation": "WEB",
-      "hook": "Faith's Checkbook · October 21st",
-      "lesson": "Works for the Lord often begin on a small scale, and they are none the worse for this. Feebleness educates faith, brings God near, and wins glory for His name. Prize promises of increase! Mustard seed is the smallest among seeds, and yet it becomes a tree-like plant, with branches which lodge the birds of Heaven. We may begin with one, and that \"a little one,\" and yet it will \"become a thousand.\" The Lord is great…",
+      "hook": "Daily promise · December 20th",
+      "lesson": "Fear not the wickedness of your own inclinations, O believer, for Christ will ever sustain you in spite of your weakness! Trust in Him. Lean on His might. Throw yourself into the redemptive mercy of His hands and seek not the power to remain of your own might. Have faith in the Lord for He shall save you in that final day! Open the full Blue Letter Bible reading for December 20th.",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=295",
-      "bookId": 23,
-      "chapter": 60,
-      "verseStart": 22,
-      "verseEnd": 22,
-      "pool": "evergreen"
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/promises/view.cfm?doy=355",
+      "bookId": 46,
+      "chapter": 1,
+      "verseStart": 8,
+      "verseEnd": 8,
+      "pool": "daily"
     },
     {
       "id": "blb-checkbook-doy-296",
@@ -3536,21 +3518,21 @@
       "pool": "evergreen"
     },
     {
-      "id": "blb-morning-doy-295",
-      "reference": "2 Corinthians 5:14",
-      "text": "For the love of Christ constrains us; because we judge thus, that one died for all, therefore all died.",
+      "id": "blb-checkbook-doy-355",
+      "reference": "Isaiah 51:12–13",
+      "text": "“I, even I, am he who comforts you. Who are you, that you are afraid of man who shall die, and of the son of man who will be made as grass? Have you forgotten Yahweh your Maker, who stretched out the heavens, and laid the foundations of the earth? Do you live in fear continually all day because of the fury of the oppressor, when he prepares to destroy? Where is the fury of the oppressor?",
       "translation": "WEB",
-      "hook": "Morning reading · October 21st",
-      "lesson": "How much owest thou unto my Lord? Has He ever done anything for thee? Has He forgiven thy sins? Has He covered thee with a robe of righteousness? Has He set thy feet upon a rock? Has He established thy goings? Has He prepared heaven for thee? Has He prepared thee for heaven? Has He written thy name in His book of life? Has He given thee countless blessings? Has He laid up for thee a store of mercies, which eye hat…",
+      "hook": "Faith's Checkbook · December 20th",
+      "lesson": "Let the text itself be taken as the portion for today. There is no need to enlarge upon it. Trembling one, read it, believe it, feed on it, and plead it before the Lord. He whom you fear is only a man after all; while He who promises to comfort you is God, your Maker, and the Creator of Heaven and earth. Infinite comfort more than covers a very limited danger. \"Where is the fury of the oppressor?\" It is in the Lor…",
       "topicIds": [
         "mental-models",
         "current-events"
       ],
-      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=295&Time=am",
-      "bookId": 47,
-      "chapter": 5,
-      "verseStart": 14,
-      "verseEnd": 14,
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/faiths-checkbook/view.cfm?doy=355",
+      "bookId": 23,
+      "chapter": 51,
+      "verseStart": 12,
+      "verseEnd": 13,
       "pool": "evergreen"
     },
     {
@@ -4595,6 +4577,24 @@
       "chapter": 16,
       "verseStart": 33,
       "verseEnd": 33,
+      "pool": "evergreen"
+    },
+    {
+      "id": "blb-morning-doy-355",
+      "reference": "Jeremiah 31:3",
+      "text": "Yahweh appeared of old to me, saying, “Yes, I have loved you with an everlasting love. Therefore I have drawn you with loving kindness.",
+      "translation": "WEB",
+      "hook": "Morning reading · December 20th",
+      "lesson": "Sometimes the Lord Jesus tells His Church His love thoughts. \"He does not think it enough behind her back to tell it, but in her very presence He says, 'Thou art all fair, my love.' It is true, this is not His ordinary method; He is a wise lover, and knows when to keep back the intimation of love and when to let it out; but there are times when He will make no secret of it; times when He will put it beyond all dis…",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "sourceUrl": "https://www.blueletterbible.org/devotionals/me/view.cfm?doy=355&Time=am",
+      "bookId": 24,
+      "chapter": 31,
+      "verseStart": 3,
+      "verseEnd": 3,
       "pool": "evergreen"
     }
   ]
