@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:58:44.059Z",
+  "updatedAt": "2026-12-22T19:48:07.112Z",
   "source": "https://5minutebooksummary.com + https://www.20minutebooks.com/rss/",
   "items": [
     {
@@ -262,6 +262,20 @@
       "sourceType": "book",
       "sourceUrl": "https://www.20minutebooks.com/cant-even",
       "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.20minutebooks.com/mp3/Can%27t%20Even.mp3",
+      "readMinutes": 23
+    },
+    {
+      "id": "20min-ce85cab053b7",
+      "topicId": "mental-models",
+      "title": "Captivate",
+      "hook": "A ~23-minute listen on “Captivate”",
+      "body": "The Science of Succeeding with People",
+      "lesson": "The Science of Succeeding with People. Hit play, note one idea you’d try this week, then come back.",
+      "takeaway": "Listen · Vanessa Van Edwards",
+      "source": "20 Minute Books · Vanessa Van Edwards",
+      "sourceType": "book",
+      "sourceUrl": "https://www.20minutebooks.com/captivate",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.20minutebooks.com/mp3/Captivate.mp3",
       "readMinutes": 23
     },
     {
@@ -667,20 +681,6 @@
       "sourceUrl": "https://www.20minutebooks.com/happy-money",
       "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.20minutebooks.com/mp3/Happy%20Money.mp3",
       "readMinutes": 20
-    },
-    {
-      "id": "20min-c9be66fe0b9c",
-      "topicId": "mental-models",
-      "title": "Helgoland",
-      "hook": "A ~27-minute listen on “Helgoland”",
-      "body": "Making Sense of the Quantum Revolution",
-      "lesson": "Making Sense of the Quantum Revolution. Hit play, note one idea you’d try this week, then come back.",
-      "takeaway": "Listen · Carlo Rovelli",
-      "source": "20 Minute Books · Carlo Rovelli",
-      "sourceType": "book",
-      "sourceUrl": "https://www.20minutebooks.com/helgoland",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.20minutebooks.com/mp3/Helgoland.mp3",
-      "readMinutes": 27
     },
     {
       "id": "booksum-8c2ef3dbb7e8",
