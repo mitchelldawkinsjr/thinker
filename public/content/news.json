@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-23T18:51:59.277Z",
+  "updatedAt": "2026-12-24T18:32:11.034Z",
   "items": [
     {
-      "id": "rss-85d06ade99f6",
-      "hook": "The Birth of the Black Panthers",
-      "title": "The Birth of the Black Panthers",
-      "lesson": "The Birth of the Black Panthers — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "id": "rss-1ae9824be4aa",
+      "hook": "The Birth of Jazz",
+      "title": "The Birth of Jazz",
+      "lesson": "The Birth of Jazz — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
       "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=6UBOl5Yq-ms",
-      "publishedAt": "2026-12-23T18:51:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=1eRNRzyX3ac",
+      "publishedAt": "2026-12-24T18:31:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
       "topicIds": [
         "history"
       ],
       "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/6UBOl5Yq-ms/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCPKJL_FcBAVapusGp9tNKnPHVQ1Q",
+      "imageUrl": "https://i.ytimg.com/vi/1eRNRzyX3ac/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDtZG2zJk-kRsYmFyfLNNHNFkOmiA",
       "angles": [
         {
           "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=6UBOl5Yq-ms"
+          "url": "https://www.youtube.com/watch?v=1eRNRzyX3ac"
         },
         {
           "label": "Channel",
@@ -27,10 +27,3133 @@
       ]
     },
     {
+      "id": "rss-b658d41235ca",
+      "hook": "The Civil Rights Movement",
+      "title": "The Civil Rights Movement",
+      "lesson": "The Civil Rights Movement — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=9ppTiyxFSs0",
+      "publishedAt": "2026-12-24T18:30:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/9ppTiyxFSs0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8YJTfMvXBqQf4IkDY4ewPm6N0ew",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=9ppTiyxFSs0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-a4de286c2ca2",
+      "hook": "Warning: Watch at your own risk! Channing gives advice on how to eat…",
+      "title": "Warning: Watch at your own risk! Channing gives advice on how to eat crawfish 😂",
+      "lesson": "Warning: Watch at your own risk! Channing gives advice on how to eat crawfish 😂",
+      "source": "The Pivot Podcast · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/0Z5VMcszIkE",
+      "publishedAt": "2026-12-24T18:30:07.000Z",
+      "expiresAt": "2027-01-07T18:31:55.452Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/0Z5VMcszIkE/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/0Z5VMcszIkE"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-455c795257fc",
+      "hook": "The Harlem Hellfighters of World War I",
+      "title": "The Harlem Hellfighters of World War I",
+      "lesson": "The Harlem Hellfighters of World War I — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=3VBh_qNCz5U",
+      "publishedAt": "2026-12-24T18:29:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/3VBh_qNCz5U/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCyRNTI88AFubsKl9_JvwpTP2SPrw",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=3VBh_qNCz5U"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-134757b0bb77",
+      "hook": "Christmas ceasefire takes hold in Ukraine after deadly Russian barrage",
+      "title": "Christmas ceasefire takes hold in Ukraine after deadly Russian barrage",
+      "lesson": "A temporary Christmas truce between Russia and Ukraine that began hours after Moscow unleashed one of the heaviest attacks of the war was broadly holding on Thursday, despite accusations of some",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-24-0800/ukraine-war-christmas-ceasefire-takes-hold-ukraine-after-deadly-russian-barrage",
+      "publishedAt": "2026-12-24T18:29:05.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-24-0800/ukraine-war-christmas-ceasefire-takes-hold-ukraine-after-deadly-russian-barrage"
+        }
+      ]
+    },
+    {
+      "id": "rss-a11402b14543",
+      "hook": "Black Power",
+      "title": "Black Power",
+      "lesson": "Black Power — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=OE6oS_3HSlM",
+      "publishedAt": "2026-12-24T18:28:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/OE6oS_3HSlM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvz96sgl6KRKyETgViPJzb03ij3Q",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=OE6oS_3HSlM"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-5e2eb0ecbda3",
+      "hook": "The Origins of Black Service Organizations",
+      "title": "The Origins of Black Service Organizations",
+      "lesson": "The Origins of Black Service Organizations — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=IGjdIo-Kowo",
+      "publishedAt": "2026-12-24T18:27:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/IGjdIo-Kowo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADHuwz791s0VP-sG1giE6bN2qWEQ",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=IGjdIo-Kowo"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-db143c68d6b1",
+      "hook": "New Zealand Soldier in Ukraine on Christmas Truce Amid Reported…",
+      "title": "New Zealand Soldier in Ukraine on Christmas Truce Amid Reported Violations",
+      "lesson": "A soldier spending his Christmas Day 10,000 miles from home in a freezing basement in Ukraine has spoken of his desire to see the ceasefire",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-24-0800/ukraine-war-new-zealand-soldier-ukraine-christmas-truce-amid-reported-violations",
+      "publishedAt": "2026-12-24T18:27:51.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-24-0800/ukraine-war-new-zealand-soldier-ukraine-christmas-truce-amid-reported-violations"
+        }
+      ]
+    },
+    {
+      "id": "rss-8e362f8f099f",
+      "hook": "Billie Holiday",
+      "title": "Billie Holiday",
+      "lesson": "Billie Holiday — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=Jx588KwIZeo",
+      "publishedAt": "2026-12-24T18:26:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/Jx588KwIZeo/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsjLgR04ipBPZBap4vcl-VyW_bvw",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=Jx588KwIZeo"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-98cb73e1b290",
+      "hook": "Frederick Douglass | The Most Photographed American of the 19th Century",
+      "title": "Frederick Douglass | The Most Photographed American of the 19th Century",
+      "lesson": "Frederick Douglass | The Most Photographed American of the 19th Century — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=IqkSEjiBU-s",
+      "publishedAt": "2026-12-24T18:25:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/IqkSEjiBU-s/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5cdbBgcdbg977ViiMJQHVrzikmQ",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=IqkSEjiBU-s"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-b5eaeff1993d",
+      "hook": "Abolition in the North | Elizabeth Freeman Sues for Freedom",
+      "title": "Abolition in the North | Elizabeth Freeman Sues for Freedom",
+      "lesson": "Abolition in the North | Elizabeth Freeman Sues for Freedom — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
+      "source": "Black History in Two Minutes",
+      "sourceUrl": "https://www.youtube.com/watch?v=FjW5COr2plw",
+      "publishedAt": "2026-12-24T18:24:54.564Z",
+      "expiresAt": "2027-01-05T18:31:54.564Z",
+      "topicIds": [
+        "history"
+      ],
+      "feedId": "yt-black-history-two-min",
+      "imageUrl": "https://i.ytimg.com/vi/FjW5COr2plw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnPo3A-cvLb5R8DVWUG-hx3RccUg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=FjW5COr2plw"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
+        }
+      ]
+    },
+    {
+      "id": "rss-c8eb2179dfa9",
+      "hook": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,'…",
+      "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+      "lesson": "A Christmas ceasefire between Russia and Ukraine is now in effect, President Donald Trump announced Wednesday evening, calling the holiday pause a \"step forward toward PEACE\" nearly five years into the",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-24-0800/ukraine-war-trump-says-russia-ukraine-christmas-ceasefire-effect-now-calls-it-step-forward-toward-peace",
+      "publishedAt": "2026-12-24T18:24:11.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/2026-12/trump-g20-presser.webp",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-24-0800/ukraine-war-trump-says-russia-ukraine-christmas-ceasefire-effect-now-calls-it-step-forward-toward-peace"
+        }
+      ]
+    },
+    {
+      "id": "rss-96a299f0d957",
+      "hook": "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
+      "title": "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
+      "lesson": "After releasing his 10th studio album with Statik Selektah earlier this month, 2 Chainz eyes more wins in 2027.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/",
+      "publishedAt": "2026-12-24T18:21:12.000Z",
+      "expiresAt": "2027-01-07T18:31:34.602Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://i.imgur.com/2HpFicp.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/"
+        }
+      ]
+    },
+    {
+      "id": "rss-8354c988b845",
+      "hook": "1pm ET, December 24 | The latest headlines from NPR",
+      "title": "1pm ET, December 24 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/089d9803-ecd7-4da6-af44-7c5182c43b05/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=089d9803-ecd7-4da6-af44-7c5182c43b05&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1300-long&p=500005&d=280&size=4586728",
+      "publishedAt": "2026-12-24T18:09:27.000Z",
+      "expiresAt": "2027-01-07T18:31:30.623Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/089d9803-ecd7-4da6-af44-7c5182c43b05/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=089d9803-ecd7-4da6-af44-7c5182c43b05&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1300-long&p=500005&d=280&size=4586728"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-25262a71f3bc",
+      "hook": "Rudolph out there moving like the OTC 😮‍💨",
+      "title": "Rudolph out there moving like the OTC 😮‍💨",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/dYnbAa55Igg",
+      "publishedAt": "2026-12-24T18:09:04.000Z",
+      "expiresAt": "2027-01-07T18:32:08.842Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/dYnbAa55Igg/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/dYnbAa55Igg"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-bb572ea38d4d",
+      "hook": "Got You, Ma! BenDaDonnn Tears Up While Surprising His Mother With A…",
+      "title": "Got You, Ma! BenDaDonnn Tears Up While Surprising His Mother With A Drone Show Announcing Her Retirement (VIDEO)",
+      "lesson": "BenDaDonnn is presumably putting his Twitch coins to work so his mother doesn’t have to ever again! On Wednesday (Dec. 23), he hosted a livestream titled ‘A Night For Mama Ben.’ It has since drawn thousands of views and hundreds of comments as fans watched him retire his mom during a drone show. By the [...] The post",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/bendadonnn-twitch-streamer-cries-surprises-mother-drone-show-retirement-video/",
+      "publishedAt": "2026-12-24T18:08:02.000Z",
+      "expiresAt": "2027-01-07T18:31:35.776Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/BenDaDonnn-Twitch-Streamer-Cries-Surprises-Mother-Drone-Show-Retirement-Video-e1798134257667.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/bendadonnn-twitch-streamer-cries-surprises-mother-drone-show-retirement-video/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d5060ed65cbf",
+      "hook": "Dow ends holiday-shortened session up 430 points as 'Santa rally'…",
+      "title": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
+      "lesson": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T18:06:36.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-31dc410d81e0",
+      "hook": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "lesson": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "publishedAt": "2026-12-24T18:01:52.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-167a09057448",
+      "hook": "I'm Actually Shocked Bart Ehrman Didn't Know This...",
+      "title": "I'm Actually Shocked Bart Ehrman Didn't Know This...",
+      "lesson": "Check Out The Christmas Sale Here: https://blessgod.co/ I'm Actually Shocked Bart Ehrman Didn't Know This... 🆓: Get my a FREE 60 Day Devotional Here: https://blessgod.co/pages/occupy-free 🙏: Check Out the Bless God Shop: http://blessgod.shop 👉 Free Discover Your Calling worksheet: https://blessgod.co/pages/calling",
+      "source": "Ruslan KD",
+      "sourceUrl": "https://www.youtube.com/watch?v=uLgRffKpLXU",
+      "publishedAt": "2026-12-24T18:00:15.000Z",
+      "expiresAt": "2027-01-07T18:31:57.019Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "yt-ruslan-kd",
+      "imageUrl": "https://i2.ytimg.com/vi/uLgRffKpLXU/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=uLgRffKpLXU"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@RuslanKD"
+        }
+      ]
+    },
+    {
+      "id": "rss-414e5cc0a169",
+      "hook": "Jerusalem Daily: Palestinians mark a muted Christmas eve",
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas eve",
+      "lesson": "Palestinians mark a muted Christmas Eve under occupation. An Israeli strike kills two parents in Khan Younis. And chaos erupts in Israel's Knesset as Ahmad Tibi is approved to chair its health committee. Al Jazeera’s Nour Hegazy has the latest. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X :",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3672679c-805d-4171-b93e-b52a01284d8b/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T17:59:05.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3672679c-805d-4171-b93e-b52a01284d8b/image.jpg?t=1798135130&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3672679c-805d-4171-b93e-b52a01284d8b/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-dc601743e432",
+      "hook": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+      "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+      "lesson": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+      "publishedAt": "2026-12-24T17:56:22.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-2d744b1d9b8e",
+      "hook": "Christians can’t watch DOOMSDAY!?",
+      "title": "Christians can’t watch DOOMSDAY!?",
+      "lesson": "Christians can’t watch DOOMSDAY!?",
+      "source": "Ruslan KD · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/PrG99qfUvz0",
+      "publishedAt": "2026-12-24T17:49:39.000Z",
+      "expiresAt": "2027-01-07T18:31:57.019Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "yt-ruslan-kd-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/PrG99qfUvz0/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/PrG99qfUvz0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@RuslanKD"
+        }
+      ]
+    },
+    {
+      "id": "rss-4449fd2d1ab3",
+      "hook": "Suicide attack kills dozens at funeral in Pakistan",
+      "title": "Suicide attack kills dozens at funeral in Pakistan",
+      "lesson": "Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook: https://www.facebook.com/aljazeera Check our website: http://www.aljazeera.com/ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/ Download AJE Mobile App:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/fe181d92-bf26-4569-95a8-b52a01253902/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T17:47:44.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/fe181d92-bf26-4569-95a8-b52a01253902/image.jpg?t=1798134457&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/fe181d92-bf26-4569-95a8-b52a01253902/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ed16a449c961",
+      "hook": "Tragedy Khadafi, New York Rap Architect, Dies at 55",
+      "title": "Tragedy Khadafi, New York Rap Architect, Dies at 55",
+      "lesson": "Tributes have since poured in from N.O.R.E., Havoc, and NYC Mayor Zohran Mamdani.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/",
+      "publishedAt": "2026-12-24T17:47:39.000Z",
+      "expiresAt": "2027-01-07T18:31:34.602Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://www.billboard.com/wp-content/uploads/media/nas-illmatic-cover-billboard-650.jpg?w=237&h=147&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/"
+        }
+      ]
+    },
+    {
+      "id": "rss-99ebca9b588d",
+      "hook": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are…",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "lesson": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=e608f1d9-2a42-4605-9bbe-68f6a15c702c&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T17:42:15.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e608f1d9-2a42-4605-9bbe-68f6a15c702c&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-3bfca3c15083",
+      "hook": "Yemen’s children take on the burden of feeding families as war rages",
+      "title": "Yemen’s children take on the burden of feeding families as war rages",
+      "lesson": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "publishedAt": "2026-12-24T17:38:04.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f5c6a6939a6c",
+      "hook": "Congrats! Yung Miami’s ‘Spend Dat’ Crowned No. 1 On Billboard’s 10…",
+      "title": "Congrats! Yung Miami’s ‘Spend Dat’ Crowned No. 1 On Billboard’s 10 Best Rap Songs Of 2026",
+      "lesson": "Yung Miami‘s summer jam ‘Spend Dat’ was named the Best Rap Song of 2026! The single is listed in the No. 1 spot on Billboard’s 10 Best Rap Songs of the year list, and fans are weighing in.RELATED: Spent Dat! Usher Turns Yung Miami’s Hit Song Into Reality With Surprise Gift During “R&B Tour” Stop (VIDEOS)‘Spend [...]",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/yung-miami-spend-dat-crowned-no-1-on-billboard-best-rap-songs-2026/",
+      "publishedAt": "2026-12-24T17:25:10.000Z",
+      "expiresAt": "2027-01-07T18:31:35.776Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Spend-Dat-Yung-Miami-Caresha-Romeka-Brownlee-No.-1-Best-Rap-Song-2026-Billboard-To-10-fans.jpg?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/yung-miami-spend-dat-crowned-no-1-on-billboard-best-rap-songs-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d5ed5bf87c79",
+      "hook": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "lesson": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+      "publishedAt": "2026-12-24T17:21:51.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-3e9110cd1d69",
+      "hook": "1996 Throwback: Patti LaBelle sings at National Tree Lighting",
+      "title": "1996 Throwback: Patti LaBelle sings at National Tree Lighting",
+      "lesson": "30 years ago this holiday season, two-time Grammy winner Patti LaBelle was calm and collected under pressure as logistical difficulties plagued her performance of Donny Hathaway's \"This Christmas\" at the 1996 National Christmas Tree Lighting. Eventually, she got to see the cue card again and found her background",
+      "source": "C-SPAN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/-Z5NGRxA_Hs",
+      "publishedAt": "2026-12-24T17:16:42.000Z",
+      "expiresAt": "2026-12-27T18:32:02.216Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-cspan-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/-Z5NGRxA_Hs/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/-Z5NGRxA_Hs"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@CSPAN"
+        }
+      ]
+    },
+    {
+      "id": "rss-33ceec363c78",
+      "hook": "12pm ET, December 24 | The latest headlines from NPR",
+      "title": "12pm ET, December 24 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8edaba56-9971-488c-a355-deb6b8f8c6fc/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=8edaba56-9971-488c-a355-deb6b8f8c6fc&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1200-long&p=500005&d=280&size=4586728",
+      "publishedAt": "2026-12-24T17:09:23.000Z",
+      "expiresAt": "2027-01-07T18:31:30.623Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8edaba56-9971-488c-a355-deb6b8f8c6fc/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=8edaba56-9971-488c-a355-deb6b8f8c6fc&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1200-long&p=500005&d=280&size=4586728"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-e5e2d5dd0101",
+      "hook": "Stocks up in final hour of holiday-shortened trade as 'Santa rally'…",
+      "title": "Stocks up in final hour of holiday-shortened trade as 'Santa rally' window opens",
+      "lesson": "Stocks up in final hour of holiday-shortened trade as 'Santa rally' window opens",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=986612f1-1ff2-4508-afea-cb6f0dac8440&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T17:07:17.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=986612f1-1ff2-4508-afea-cb6f0dac8440&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-e7e15daba0f8",
+      "hook": "Almost 80% of Americans now use artificial trees, survey finds",
+      "title": "Almost 80% of Americans now use artificial trees, survey finds",
+      "lesson": "The Christmas tree industry faces growing challenges — from artificial trees to climate change.⁠ ⁠ Washington State University scientist Gary Chastagner has been studying Christmas trees for nearly four decades. For years, he’s been testing to see if Eurasian fir trees handle drought better than native Northwest",
+      "source": "NPR · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/h1dJ4SZvMYw",
+      "publishedAt": "2026-12-24T17:00:36.000Z",
+      "expiresAt": "2026-12-27T18:32:03.988Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "yt-npr-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/h1dJ4SZvMYw/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/h1dJ4SZvMYw"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@NPR"
+        }
+      ]
+    },
+    {
+      "id": "rss-79195a7a2214",
+      "hook": "Trump ABANDONED by Gulf States Who Move Fast to Get OUT of the Trump…",
+      "title": "Trump ABANDONED by Gulf States Who Move Fast to Get OUT of the Trump Business!!!",
+      "lesson": "Subscribe: https://www.youtube.com/@LegalAFMTN?sub_confirmation=1 Become a member of Legal AF YouTube community: https://www.youtube.com/channel/UCJgZJZZbnLFPr5GJdCuIwpA/join Become a member of the Legal AF Substack: https://michaelpopok.substack.com/20off Follow Legal AF on Bluesky:",
+      "source": "Legal AF · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/Ef6wAmOAUTs",
+      "publishedAt": "2026-12-24T17:00:30.000Z",
+      "expiresAt": "2026-12-27T18:32:11.028Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-legal-af-mtn-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/Ef6wAmOAUTs/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/Ef6wAmOAUTs"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@LegalAFMTN"
+        }
+      ]
+    },
+    {
+      "id": "rss-90070cca88c6",
+      "hook": "Dutch court orders Meta to halt sales of smart glasses over privacy…",
+      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "lesson": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+      "publishedAt": "2026-12-24T17:00:29.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-b5093fc4046c",
+      "hook": "LOL NFL Vets CAN'T BELIEVE Packers LB Ty'Ron Hopper's TEETH GOT…",
+      "title": "LOL NFL Vets CAN'T BELIEVE Packers LB Ty'Ron Hopper's TEETH GOT KNOCKED OUT #nfl #shorts #packers",
+      "lesson": "NFL veteran cornerback Jalen Collins, former Eagles and Chargers offensive lineman King Dunlap, and former NFL defensive lineman, and current TNA Wrestling International Champion, AJ Francis crack up at Green Bay Packers linebacker Ty'Ron Hopper losing his teeth after a big hit in a game against the Miami Dolphins.",
+      "source": "Raw Room · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/vf7CHFlcpOo",
+      "publishedAt": "2026-12-24T17:00:09.000Z",
+      "expiresAt": "2027-01-07T18:31:59.441Z",
+      "topicIds": [
+        "sports-biz",
+        "football-film",
+        "current-events"
+      ],
+      "feedId": "yt-raw-room-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/vf7CHFlcpOo/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/vf7CHFlcpOo"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@raw__room"
+        }
+      ]
+    },
+    {
+      "id": "rss-6b76fd631ae7",
+      "hook": "Get the most out of GPT-6.3 Astra",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "lesson": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "publishedAt": "2026-12-24T17:00:02.000Z",
+      "expiresAt": "2027-01-07T18:31:45.060Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-0b17807b7096",
+      "hook": "How much can a Democratic Congress do on the economy?",
+      "title": "How much can a Democratic Congress do on the economy?",
+      "lesson": "Democrats celebrated a big win in the midterms, taking control of both houses of Congress on messages largely centered around affordability. But, government will be divided & President Trump has signaled he's not too interested in helping Democrats get legislation passed when they take charge in January. We look at",
+      "source": "NPR Politics Podcast",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/595f6f56-36cf-40c0-8013-2cd303b1825e/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=595f6f56-36cf-40c0-8013-2cd303b1825e&feed=iDPaKWvZ&t=podcast&e=nx-s1-6080201&p=510310&d=949&size=15187008",
+      "publishedAt": "2026-12-24T17:00:01.000Z",
+      "expiresAt": "2026-12-27T18:31:30.923Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics-podcast",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F3a%2F0719d1b84e82bc3d238170f269b5%2F6acdf9ae-40fd-410e-932f-cfedb9c211dc.jpg",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/595f6f56-36cf-40c0-8013-2cd303b1825e/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=595f6f56-36cf-40c0-8013-2cd303b1825e&feed=iDPaKWvZ&t=podcast&e=nx-s1-6080201&p=510310&d=949&size=15187008"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/510310/npr-politics-podcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-624640aaf3ed",
+      "hook": "Can India challenge China’s manufacturing dominance?",
+      "title": "Can India challenge China’s manufacturing dominance?",
+      "lesson": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-89a858de0971",
+      "hook": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "lesson": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+      "publishedAt": "2026-12-24T16:57:21.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-b5d5412920ae",
+      "hook": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "lesson": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "source": "Two Minute Papers · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "publishedAt": "2026-12-24T16:44:59.000Z",
+      "expiresAt": "2027-01-07T18:31:39.990Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-two-minute-papers-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/sv32lXG0BRQ/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/sv32lXG0BRQ"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@TwoMinutePapers"
+        }
+      ]
+    },
+    {
+      "id": "rss-8b86691b934e",
+      "hook": "All eyes on the Pats 👀",
+      "title": "All eyes on the Pats 👀",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/TyWRGSGITrk",
+      "publishedAt": "2026-12-24T16:40:26.000Z",
+      "expiresAt": "2027-01-07T18:32:08.842Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/TyWRGSGITrk/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/TyWRGSGITrk"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-c376885b6d9a",
+      "hook": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "lesson": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "publishedAt": "2026-12-24T16:36:17.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-2f639c52acfa",
+      "hook": "Weaponized AI makes cybersecurity my top play in 2027, says early…",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "lesson": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven",
+      "source": "CNBC · Finance",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "publishedAt": "2026-12-24T16:34:28.000Z",
+      "expiresAt": "2026-12-27T18:31:36.528Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "cnbc-finance",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-3fac15f2883b",
+      "hook": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "lesson": "26 miners were rescued in northern Bolivia after being trapped since Monday night in the flooded San Lorenzo de Luriacani gold mine. One miner died. Heavy rains tied to a record El Nino triggered the flooding, which has killed at least seven people across northern La Paz. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3c0bf544-6772-4d7e-be27-b52a01110f0d/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T16:34:19.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3c0bf544-6772-4d7e-be27-b52a01110f0d/image.jpg?t=1798130053&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/3c0bf544-6772-4d7e-be27-b52a01110f0d/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-385508bd6fa3",
+      "hook": "Too Cute To Handle! G Herbo Reacts To Taina Williams’ Holiday Photos…",
+      "title": "Too Cute To Handle! G Herbo Reacts To Taina Williams’ Holiday Photos With Emmy & Essex",
+      "lesson": "It looks like the holiday season is bringing out all the picture-perfect family moments, and Taina Williams is making sure to capture a few of her own! The proud mama recently gave followers a glimpse into her festive celebrations, stepping in front of the camera with her little ones, Essex and Emmy, for a set [...]",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/taina-williams-g-herbo-reacts-to-holiday-photos-with-their-kids-photos/",
+      "publishedAt": "2026-12-24T16:17:32.000Z",
+      "expiresAt": "2027-01-07T18:31:35.776Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Desjahs-Split-FIs-4.png?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/taina-williams-g-herbo-reacts-to-holiday-photos-with-their-kids-photos/"
+        }
+      ]
+    },
+    {
+      "id": "rss-74ece0722c8b",
+      "hook": "11am ET, December 24 | The latest headlines from NPR",
+      "title": "11am ET, December 24 | The latest headlines from NPR",
+      "lesson": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists. Learn more about the standards of our journalism at npr.org/ethics . Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include",
+      "source": "NPR News Now",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2daa8c17-2d9a-4e1e-9ccd-a23ff6b82ca5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=2daa8c17-2d9a-4e1e-9ccd-a23ff6b82ca5&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1100-long&p=500005&d=280&size=4586728",
+      "publishedAt": "2026-12-24T16:09:25.000Z",
+      "expiresAt": "2027-01-07T18:31:30.623Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "npr-news-now",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2daa8c17-2d9a-4e1e-9ccd-a23ff6b82ca5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=2daa8c17-2d9a-4e1e-9ccd-a23ff6b82ca5&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1100-long&p=500005&d=280&size=4586728"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/500005/npr-news-now"
+        }
+      ]
+    },
+    {
+      "id": "rss-38d5928706c1",
+      "hook": "Internet Users Are Mentioning Chris Brown AGAIN After Paula DeAnda…",
+      "title": "Internet Users Are Mentioning Chris Brown AGAIN After Paula DeAnda Reveals Her Newborn Daughter’s Face (PHOTO)",
+      "lesson": "Paula DeAnda will soon celebrate her first Christmas with her newborn daughter! And she recently let her Instagram followers know how much the upcoming memory means to her. DeAnda, a pop and R&B singer, revealed just days ago that she had given birth and shared a sneak peek of the newborn. However, Thursday (Dec. 24)",
+      "source": "The Shade Room",
+      "sourceUrl": "https://theshaderoom.com/paula-deanda-first-post-reveal-daughter-photo-face-chris-brown-daddy-rumors/",
+      "publishedAt": "2026-12-24T16:09:13.000Z",
+      "expiresAt": "2027-01-07T18:31:35.776Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "the-shade-room",
+      "imageUrl": "https://theshaderoom.com/wp-content/uploads/2026/12/Paula-DeAnda-First-Post-Reveal-Daughter-Photo-Face-Chris-Brown-Daddy-Rumors.png?w=60&h=60&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://theshaderoom.com/paula-deanda-first-post-reveal-daughter-photo-face-chris-brown-daddy-rumors/"
+        }
+      ]
+    },
+    {
+      "id": "rss-9b7236694911",
+      "hook": "Two Indian crew missing after tankers struck off Oman coast",
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "lesson": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "publishedAt": "2026-12-24T16:04:11.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-ce5ce050f47f",
+      "hook": "Why tech made us feel insane this year",
+      "title": "Why tech made us feel insane this year",
+      "lesson": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "expiresAt": "2027-01-07T18:31:36.790Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+        }
+      ]
+    },
+    {
+      "id": "rss-4da051d9e389",
+      "hook": "The Alien has landed, and he is putting the league on notice. 🛸…",
+      "title": "The Alien has landed, and he is putting the league on notice. 🛸 Presented by our friends @geico.",
+      "lesson": "The Alien has landed, and he is putting the league on notice. 🛸 Presented by our friends @geico.",
+      "source": "Mind the Game · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/JR6Y_tOvnWI",
+      "publishedAt": "2026-12-24T16:00:17.000Z",
+      "expiresAt": "2027-01-07T18:32:00.633Z",
+      "topicIds": [
+        "nba-analytics",
+        "sports-biz"
+      ],
+      "feedId": "yt-mind-the-game-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/JR6Y_tOvnWI/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/JR6Y_tOvnWI"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@MindTheGamePodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-80a70e284e4e",
+      "hook": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "lesson": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "publishedAt": "2026-12-24T15:55:10.000Z",
+      "expiresAt": "2026-12-27T18:31:30.265Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1a3e93c36df3",
+      "hook": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "lesson": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace while addressing the genocide in Gaza and restrictions in the occupied West Bank, ahead of Christmas celebrations in Bethlehem. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/a5a11275-c551-495c-8d70-b52a0105e9fe/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T15:53:43.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/a5a11275-c551-495c-8d70-b52a0105e9fe/image.jpg?t=1798127617&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/a5a11275-c551-495c-8d70-b52a0105e9fe/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-92b05c4cc456",
+      "hook": "Usher, Big Sean, and Industry Partners Commit $5 Million to Train…",
+      "title": "Usher, Big Sean, and Industry Partners Commit $5 Million to Train Young Music and Live Event Workers",
+      "lesson": "The funding will grow Spark Lab Studios in Atlanta, Detroit, and Los Angeles, with paid internships at next year's ESSENCE",
+      "source": "Vibe",
+      "sourceUrl": "https://www.vibe.com/news/entertainment/usher-big-sean-commit-millions-train-live-event-workers-1235208789/",
+      "publishedAt": "2026-12-24T15:45:34.000Z",
+      "expiresAt": "2027-01-07T18:31:35.130Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "vibe",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.vibe.com/news/entertainment/usher-big-sean-commit-millions-train-live-event-workers-1235208789/"
+        }
+      ]
+    },
+    {
+      "id": "rss-6e1b24132b80",
+      "hook": "The year’s most popular Moneyist letter came from a Walmart worker…",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "lesson": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=dab27fd4-4add-492a-9154-914b04b3e275&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T15:40:24.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=dab27fd4-4add-492a-9154-914b04b3e275&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-14c0f3c403ab",
+      "hook": "Will the Knicks get back on track? 👀",
+      "title": "Will the Knicks get back on track? 👀",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/4royV22Z4CA",
+      "publishedAt": "2026-12-24T15:39:28.000Z",
+      "expiresAt": "2027-01-07T18:32:08.842Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/4royV22Z4CA/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/4royV22Z4CA"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-1d036cc678c8",
+      "hook": "Popular to-do app Things now works with ChatGPT and Claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "lesson": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "expiresAt": "2027-01-07T18:31:36.790Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        }
+      ]
+    },
+    {
+      "id": "rss-aefefb1440ab",
+      "hook": "Seasonal reminder to not throw balls in the house 😂 (via…",
+      "title": "Seasonal reminder to not throw balls in the house 😂 (via @annabagley__/TT)",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/R7kRibDxsj0",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "expiresAt": "2027-01-07T18:32:08.842Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/R7kRibDxsj0/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/R7kRibDxsj0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-6d3068a1a88d",
+      "hook": "Trump HIDES in Florida and Plans White House Demolition?!?",
+      "title": "Trump HIDES in Florida and Plans White House Demolition?!?",
+      "lesson": "Subscribe: https://www.youtube.com/@LegalAFMTN?sub_confirmation=1 Become a member of Legal AF YouTube community: https://www.youtube.com/channel/UCJgZJZZbnLFPr5GJdCuIwpA/join Become a member of the Legal AF Substack: https://michaelpopok.substack.com/20off Follow Legal AF on Bluesky:",
+      "source": "Legal AF · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/ZtzmZjEebvM",
+      "publishedAt": "2026-12-24T14:59:03.000Z",
+      "expiresAt": "2026-12-27T18:32:11.028Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-legal-af-mtn-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/ZtzmZjEebvM/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/ZtzmZjEebvM"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@LegalAFMTN"
+        }
+      ]
+    },
+    {
+      "id": "rss-aef0d5c8cde2",
+      "hook": "Stock-market ‘Santa Claus rally’ period kicks off with gains — live…",
+      "title": "Stock-market ‘Santa Claus rally’ period kicks off with gains — live updates",
+      "lesson": "Stock-market ‘Santa Claus rally’ period kicks off with gains — live updates",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=0b55eb14-a576-4395-8479-a5b6c78bb5c3&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T14:44:33.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0b55eb14-a576-4395-8479-a5b6c78bb5c3&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-04b46bd9d0ce",
+      "hook": "Mariah Carey Exhausted At Final Christmas Concert … She Needs Rest!",
+      "title": "Mariah Carey Exhausted At Final Christmas Concert … She Needs Rest!",
+      "lesson": "EXCLUSIVE: Back Into The Deep Freeze You Go, Mimi! Mariah Carey Wraps Her Final Christmas Performance Of 2026 Looking Completely EXHAUSTED — Just In Time To Hibernate For The Next 11 Months! Break out the sleigh and fluff the silk pillows, Lambily—because Christmas is tomorrow, which means the Queen of Christmas has",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/wp-content/uploads/2026/12/ssstwitter.com_1798121499072-2.mp4",
+      "publishedAt": "2026-12-24T14:19:41.000Z",
+      "expiresAt": "2027-01-07T18:31:35.862Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/wp-content/uploads/2026/12/ssstwitter.com_1798121499072-2.mp4"
+        }
+      ]
+    },
+    {
+      "id": "rss-b0f794e73e9f",
+      "hook": "‘Ebola hard to contain due to fighting in eastern DRC’, says Africa CDC",
+      "title": "‘Ebola hard to contain due to fighting in eastern DRC’, says Africa CDC",
+      "lesson": "Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X : https://twitter.com/AJEnglish Find us on Facebook: https://www.facebook.com/aljazeera Check our website: http://www.aljazeera.com/ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/ Download AJE Mobile App:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/aa514f06-58ff-4d28-9f8c-b52a00ea8fe5/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T14:14:13.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/aa514f06-58ff-4d28-9f8c-b52a00ea8fe5/image.jpg?t=1798121643&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/aa514f06-58ff-4d28-9f8c-b52a00ea8fe5/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ae700a5a6bdb",
+      "hook": "Hawk weighs in on Shedeur's work ethic 🏈",
+      "title": "Hawk weighs in on Shedeur's work ethic 🏈",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/PIfgR-olYjE",
+      "publishedAt": "2026-12-24T14:05:09.000Z",
+      "expiresAt": "2027-01-07T18:32:08.842Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/PIfgR-olYjE/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/PIfgR-olYjE"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-0a205e9dd841",
+      "hook": "Diddy’s Twin Daughters Turn 20 Yrs Old … All Grown Up! (PICS)",
+      "title": "Diddy’s Twin Daughters Turn 20 Yrs Old … All Grown Up! (PICS)",
+      "lesson": "EXCLUSIVE: All Grown Up & Turning 20! Diddy & Kim Porter’s Twin Daughters Jessie & D’Lila Combs Celebrate Their 20th Birthday — As Kimora Lee Simmons & Yung Miami Lead The Emotional Tributes While Diddy Sits Behind Bars! Hold onto your party horns, folks—because time is flying faster than a private jet! Sean “Diddy”",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/diddys-twin-daughters-turn-20-yrs-old-all-grown-up-pics/",
+      "publishedAt": "2026-12-24T14:01:09.000Z",
+      "expiresAt": "2027-01-07T18:31:35.862Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "imageUrl": "https://mediatakeout.com/wp-content/uploads/2026/12/Diddys-Twins-578x1024.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/diddys-twin-daughters-turn-20-yrs-old-all-grown-up-pics/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f347e5ee7cff",
+      "hook": "Should Trump get his arch, as a treat?",
+      "title": "Should Trump get his arch, as a treat?",
+      "lesson": "Should Trump get his arch, as a treat?",
+      "source": "NPR Podcasts · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/TXkTBbx2qr4",
+      "publishedAt": "2026-12-24T14:00:29.000Z",
+      "expiresAt": "2026-12-27T18:32:02.790Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "yt-npr-podcasts-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/TXkTBbx2qr4/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/TXkTBbx2qr4"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@nprpodcasts"
+        }
+      ]
+    },
+    {
+      "id": "rss-353f530b42e8",
+      "hook": "How Deepening My Sleep Became My Holiday Beauty Ritual",
+      "title": "How Deepening My Sleep Became My Holiday Beauty Ritual",
+      "lesson": "One ESSENCE beauty editor spent her holiday in the Equinox Hotel sleep lab—here’s how to deepen your sleep at home this season.",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/beauty/deep-sleep-holiday-beauty-ritual-equinox-hotel/",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "expiresAt": "2027-01-07T18:31:34.431Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2025/12/04/GettyImages-534274334-Cropped-scaled-1.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/beauty/deep-sleep-holiday-beauty-ritual-equinox-hotel/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7d5c218adcdd",
+      "hook": "Mamas At Work: Lauren Speed-Hamilton On Welcoming Her Son While…",
+      "title": "Mamas At Work: Lauren Speed-Hamilton On Welcoming Her Son While Grieving The Loss Of Her Father",
+      "lesson": "The \"Love Is Blind\" alum also dished on the inspiration for her new podcast \"The Pull Up,\" what marriage has been like after having son Ezra, and why the first year of motherhood has been a \"beautiful",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/lifestyle/mamas-at-work-lauren-speed-hamilton/",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "expiresAt": "2027-01-07T18:31:34.431Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/23/riverside_copy_of-edit-lauren-victoria-shelby-1_efoc_2026.00_34_32_11.Still003.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/lifestyle/mamas-at-work-lauren-speed-hamilton/"
+        }
+      ]
+    },
+    {
+      "id": "rss-6e3154d9fab0",
+      "hook": "AI is getting smarter than people, Sam Altman warns. His pitch: a…",
+      "title": "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator.",
+      "lesson": "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator.",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=5c2602c2-9158-4031-9c1a-3baf5a8b542e&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T13:51:20.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5c2602c2-9158-4031-9c1a-3baf5a8b542e&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-1f8211c71cdb",
+      "hook": "Yung Miami WINS AGAIN … Nigerian BILLIONAIRE Flew Her Out!",
+      "title": "Yung Miami WINS AGAIN … Nigerian BILLIONAIRE Flew Her Out!",
+      "lesson": "EXCLUSIVE: Out With The Incarcerated Billionaire, In With An African Dynasty?! Media Take Out Has Learned Yung Miami Was Personally Invited To Lagos By The Son Of One Of Africa’s Wealthiest Men — Looks Like Caresha Just Bagged ANOTHER Billionaire! Hold onto your passports, ladies—because Yung Miami has officially",
+      "source": "MediaTakeOut",
+      "sourceUrl": "https://mediatakeout.com/yung-miami-wins-again-nigerian-billionaire-flew-her-out/",
+      "publishedAt": "2026-12-24T13:50:23.000Z",
+      "expiresAt": "2027-01-07T18:31:35.862Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "mediatakeout",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://mediatakeout.com/yung-miami-wins-again-nigerian-billionaire-flew-her-out/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a1b07699a1b0",
+      "hook": "Who will win this AFC matchup?",
+      "title": "Who will win this AFC matchup?",
+      "lesson": "✔️ Subscribe to ESPN Unlimited: https://plus.espn.com/ #ESPN",
+      "source": "ESPN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/IfQuc-eXjFA",
+      "publishedAt": "2026-12-24T13:35:45.000Z",
+      "expiresAt": "2027-01-07T18:32:08.842Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film",
+        "wnba"
+      ],
+      "feedId": "yt-espn-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/IfQuc-eXjFA/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/IfQuc-eXjFA"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@espn"
+        }
+      ]
+    },
+    {
+      "id": "rss-125264637db6",
+      "hook": "Economic calendar: Trade-gap data and wholesale and retail…",
+      "title": "Economic calendar: Trade-gap data and wholesale and retail inventories up next",
+      "lesson": "Economic calendar: Trade-gap data and wholesale and retail inventories up next",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=589fea90-4691-4d57-b89b-3a349f83f339&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T13:28:37.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=589fea90-4691-4d57-b89b-3a349f83f339&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-214a58e2c17b",
+      "hook": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+      "lesson": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore tells Al Jazeera it’s the reality that Muslims face in the US. Imam Mustafa Brent highlighted how the killing of David Alston at a Milwaukee mosque earlier this month prompted the need for him to bear arms. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/f1e217c8-9148-48f3-ba66-b52a00dc455b/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T13:22:08.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/f1e217c8-9148-48f3-ba66-b52a00dc455b/image.jpg?t=1798118519&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/f1e217c8-9148-48f3-ba66-b52a00dc455b/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f548d89ed284",
+      "hook": "How Nvidia tumbled from its perch as the most valuable company — in…",
+      "title": "How Nvidia tumbled from its perch as the most valuable company — in one chart",
+      "lesson": "How Nvidia tumbled from its perch as the most valuable company — in one chart",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=598cf562-0afa-4f71-b2bf-ff89a1d251ed&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T13:03:34.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=598cf562-0afa-4f71-b2bf-ff89a1d251ed&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-c839971997cf",
+      "hook": "The Ukrainian ballet will still go on this Christmas, despite deadly…",
+      "title": "The Ukrainian ballet will still go on this Christmas, despite deadly attack outside the opera",
+      "lesson": "A Ukrainian ballet performance that is staging this Christmas at the National Opera of Ukraine will still go on, even after a deadly attack outside the opera killed one of their colleagues. Reporter: Joanna Kakissis/NPR Videographer: Hanna Palamarenko/NPR Producer: Keren",
+      "source": "NPR · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/HfiXdP52dO0",
+      "publishedAt": "2026-12-24T12:37:32.000Z",
+      "expiresAt": "2026-12-27T18:32:03.988Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "yt-npr-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/HfiXdP52dO0/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/HfiXdP52dO0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@NPR"
+        }
+      ]
+    },
+    {
+      "id": "rss-7f68b2a21443",
+      "hook": "It’s Christmas Eve. Here’s what that means for the stock and bond…",
+      "title": "It’s Christmas Eve. Here’s what that means for the stock and bond markets.",
+      "lesson": "It’s Christmas Eve. Here’s what that means for the stock and bond markets.",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=7b407e00-4faf-44b2-8188-9487bb00ea68&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-24T12:34:46.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7b407e00-4faf-44b2-8188-9487bb00ea68&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-f86edebb6342",
+      "hook": "Medal thieves are scum of the earth, MP Carns says",
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "lesson": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T12:32:28.000Z",
+      "expiresAt": "2026-12-27T18:31:31.984Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-06fefa446336",
+      "hook": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES…",
+      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "lesson": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance, amid worsening violence in the Sahel. They also announced a framework for engagement with ECOWAS, nearly two years after the three countries left the bloc. Subscribe to our channel:",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7dbc17b9-fa24-441c-b4a9-b52a00c59618/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T11:59:34.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7dbc17b9-fa24-441c-b4a9-b52a00c59618/image.jpg?t=1798113566&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/7dbc17b9-fa24-441c-b4a9-b52a00c59618/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-e12ec4758895",
+      "hook": "Severe weather snarls holiday travel across parts of the country",
+      "title": "Severe weather snarls holiday travel across parts of the country",
+      "lesson": "As a storm moves across the country this Christmas week, travelers are battling snow, wind and rain at the nation's airports.",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6089146/severe-weather-tangles-holiday-travel-across-much-of-the-country",
+      "publishedAt": "2026-12-24T11:45:59.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089146",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6089146/severe-weather-tangles-holiday-travel-across-much-of-the-country"
+        }
+      ]
+    },
+    {
+      "id": "rss-e13baeadbc0b",
+      "hook": "Meteorologist discusses severe weather battering parts of the country",
+      "title": "Meteorologist discusses severe weather battering parts of the country",
+      "lesson": "NPR's Leila Fadel speaks with NOAA meteorologist Brian Hurley about the severe weather hitting much of the country this Christmas.",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6090592/meteorologist-discusses-severe-weather-battering-parts-of-the-country",
+      "publishedAt": "2026-12-24T11:45:53.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090592",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6090592/meteorologist-discusses-severe-weather-battering-parts-of-the-country"
+        }
+      ]
+    },
+    {
+      "id": "rss-dffdc631fcd8",
+      "hook": "Ethics groups express concerns about Trump's picks for inspector…",
+      "title": "Ethics groups express concerns about Trump's picks for inspector general positions",
+      "lesson": "President Trump's newly confirmed inspectors general add to ethics groups' concerns about their qualifications and partisan",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6090368/ethics-groups-express-concerns-about-trumps-picks-for-inspector-general-positions",
+      "publishedAt": "2026-12-24T11:45:47.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090368",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6090368/ethics-groups-express-concerns-about-trumps-picks-for-inspector-general-positions"
+        }
+      ]
+    },
+    {
+      "id": "rss-337966655947",
+      "hook": "We Need Uncertain Heroes",
+      "title": "We Need Uncertain Heroes",
+      "lesson": "Speculative fiction specializes in the heroic ideal, offering new paragons to match humanity’s latest, most pervasive challenges. Today’s costumed champions parry the violence of mentally ill adversaries with compassion as often as combat, ordinary citizens outmaneuver sci-fi despots whose abuses of technology",
+      "source": "Christianity Today",
+      "sourceUrl": "https://www.christianitytoday.com/2026/12/we-need-uncertain-heroes-dune-part-three-review/",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "expiresAt": "2027-01-07T18:31:33.030Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christianity-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christianitytoday.com/2026/12/we-need-uncertain-heroes-dune-part-three-review/"
+        }
+      ]
+    },
+    {
+      "id": "rss-8c4c757cd327",
+      "hook": "International Stabilisation Force to deploy in Gaza by February,…",
+      "title": "International Stabilisation Force to deploy in Gaza by February, official says",
+      "lesson": "An International Stabilisation Force is expected to deploy to Gaza by February 2027, Josh Gruenbaum, a senior adviser to the US-backed Board of Peace and former White House official, has told Al Jazeera. The force’s aim is to ‘demilitarise Hamas’. Subscribe to our channel: http://bit.ly/AJSubscribe Follow us on X :",
+      "source": "Al Jazeera News Feed",
+      "sourceUrl": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/0461454c-6fc7-47b9-96d2-b52a00b0af0d/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f",
+      "publishedAt": "2026-12-24T10:43:25.000Z",
+      "expiresAt": "2026-12-27T18:31:30.406Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "al-jazeera-news-feed",
+      "imageUrl": "https://www.omnycontent.com/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/0461454c-6fc7-47b9-96d2-b52a00b0af0d/image.jpg?t=1798108999&size=Large",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/b10cdeda-cd0d-41ea-a737-ad8a01050808/0461454c-6fc7-47b9-96d2-b52a00b0af0d/audio.mp3?utm_source=Podcast&in_playlist=cee1148d-ea1d-4149-9475-ad8a0105363f"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.aljazeera.com/podcasts/news-updates/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fd794d919aa5",
+      "hook": "Christmas Eve Travel Challenges, 2026 Holiday Spending, Ukraine…",
+      "title": "Christmas Eve Travel Challenges, 2026 Holiday Spending, Ukraine Christmas Ceasefire",
+      "lesson": "A major winter storm is threatening Christmas Eve travel along the East Coast, prompting a state of emergency in New Jersey and causing thousands of flight delays across the country. Americans are on track to spend more than a trillion dollars this holiday shopping season, even as inflation accelerates and spending",
+      "source": "Up First",
+      "sourceUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/2d486652-f6bd-4a4d-a244-277929e41478/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=2d486652-f6bd-4a4d-a244-277929e41478&feed=HMwRVgVt&t=podcast&e=nx-s1-6091106&p=510318&d=735&size=11769775",
+      "publishedAt": "2026-12-24T10:36:29.000Z",
+      "expiresAt": "2026-12-27T18:31:31.055Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-up-first",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/2d486652-f6bd-4a4d-a244-277929e41478/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=2d486652-f6bd-4a4d-a244-277929e41478&feed=HMwRVgVt&t=podcast&e=nx-s1-6091106&p=510318&d=735&size=11769775"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.npr.org/podcasts/510318/up-first"
+        }
+      ]
+    },
+    {
+      "id": "rss-f95a37da9464",
+      "hook": "Chris Mason: How a chart about disposable income helps explain…",
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "lesson": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T10:01:04.000Z",
+      "expiresAt": "2026-12-27T18:31:31.984Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-4d74f85019d6",
+      "hook": "AI threatens security online, but these secret Cold War broadcasts…",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "lesson": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "expiresAt": "2026-12-27T18:31:30.600Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations"
+        }
+      ]
+    },
+    {
+      "id": "rss-23fef744484c",
+      "hook": "The Most Read ProPublica Stories of 2026",
+      "title": "The Most Read ProPublica Stories of 2026",
+      "lesson": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
+      "source": "ProPublica",
+      "sourceUrl": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "expiresAt": "2026-12-27T18:31:31.613Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "propublica",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-most-read-01.jpg?w=1149",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.propublica.org/article/propublica-most-read-stories-2026"
+        }
+      ]
+    },
+    {
+      "id": "rss-a267ac70dcc3",
+      "hook": "AI is giving people an extreme case of future shock",
+      "title": "AI is giving people an extreme case of future shock",
+      "lesson": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI",
+      "source": "MIT Technology Review · AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "expiresAt": "2027-01-07T18:31:36.981Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "current-events"
+      ],
+      "feedId": "mit-tr-ai",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b93fa9db2325",
+      "hook": "Morning news brief",
+      "title": "Morning news brief",
+      "lesson": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+      "publishedAt": "2026-12-24T09:48:13.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081711",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief"
+        }
+      ]
+    },
+    {
+      "id": "rss-9f1f0c68973a",
+      "hook": "'Cookie Queen' Susan Spungen discusses her new book and baking for…",
+      "title": "'Cookie Queen' Susan Spungen discusses her new book and baking for the holidays",
+      "lesson": "NPR's Leila Fadel speaks with Susan Spungen about baking holiday recipes from her new book \"Cookie Queen.\"",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6075889/cookie-queen-susan-spungen-discusses-her-new-book-and-baking-for-the-holidays",
+      "publishedAt": "2026-12-24T09:48:09.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6075889",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6075889/cookie-queen-susan-spungen-discusses-her-new-book-and-baking-for-the-holidays"
+        }
+      ]
+    },
+    {
+      "id": "rss-5c5bf817fe4f",
+      "hook": "After Democrats won big in the midterms, there could be more swing…",
+      "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+      "lesson": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+      "publishedAt": "2026-12-24T09:48:04.000Z",
+      "expiresAt": "2026-12-27T18:31:30.600Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078525",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028"
+        }
+      ]
+    },
+    {
+      "id": "rss-b6f72810d6d9",
+      "hook": "Reports reveal how Anthropic could be vulnerable to internal agents…",
+      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+      "lesson": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+      "publishedAt": "2026-12-24T09:47:59.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090381",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue"
+        }
+      ]
+    },
+    {
+      "id": "rss-476abfbbd499",
+      "hook": "As AI advances, more cyberattacks are being reported. Here's how to…",
+      "title": "As AI advances, more cyberattacks are being reported. Here's how to protect yourself",
+      "lesson": "Advances in AI mean we're seeing more cyberattacks. The team at The Indicator looks at ways to prepare for that.",
+      "source": "Morning Edition",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6087883/as-ai-advances-more-cyberattacks-are-being-reported-heres-how-to-protect-yourself",
+      "publishedAt": "2026-12-24T09:47:50.000Z",
+      "expiresAt": "2026-12-27T18:31:31.337Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "npr-morning-edition",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6087883",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6087883/as-ai-advances-more-cyberattacks-are-being-reported-heres-how-to-protect-yourself"
+        }
+      ]
+    },
+    {
+      "id": "rss-dc961576366f",
+      "hook": "What can science tell us about the Christmas story?",
+      "title": "What can science tell us about the Christmas story?",
+      "lesson": "Professor Walter R Schumm explores how statistical analysis offers alternative explanations for the apparent contradictions between Matthew’s and Luke’s accounts of Jesus’",
+      "source": "Christian Today",
+      "sourceUrl": "https://www.christiantoday.com/news/what-can-science-tell-us-about-the-christmas-story",
+      "publishedAt": "2026-12-24T09:27:00.000Z",
+      "expiresAt": "2027-01-07T18:31:32.871Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christian-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christiantoday.com/news/what-can-science-tell-us-about-the-christmas-story"
+        }
+      ]
+    },
+    {
+      "id": "rss-dcb1da3902c1",
+      "hook": "Drone restrictions introduced at over 150 UK defence sites",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "lesson": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T09:11:03.000Z",
+      "expiresAt": "2026-12-27T18:31:31.984Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-d9329cad298c",
+      "hook": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking…",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "lesson": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/ainews-agent-oversight/",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "expiresAt": "2027-01-07T18:31:38.615Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "building-products"
+      ],
+      "feedId": "latent-space",
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9e317bdc-9fa2-43cc-a4fd-6d23bef44506/agent-oversight.png?t=1798098468",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://latent.space/p/ainews-agent-oversight/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3cff48148ef7",
+      "hook": "U.S. and China agree to extend their trade truce for 6 months",
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
+      "lesson": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "publishedAt": "2026-12-24T06:33:05.000Z",
+      "expiresAt": "2026-12-27T18:31:30.600Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        }
+      ]
+    },
+    {
+      "id": "rss-54c2a7fa5fb0",
+      "hook": "£50k reward offered in hunt for ex-minister's stolen medals",
+      "title": "£50k reward offered in hunt for ex-minister's stolen medals",
+      "lesson": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T06:08:43.000Z",
+      "expiresAt": "2026-12-27T18:31:31.984Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-96ed928ca661",
+      "hook": "What Gives Christmas Its Meaning?",
+      "title": "What Gives Christmas Its Meaning?",
+      "lesson": "The meaning of Christmas is found in two verses from Matthew chapter one. Both verses were instructions for Joseph from the angel Gabriel about what to name the Son of",
+      "source": "Crosswalk",
+      "sourceUrl": "https://www.crosswalk.com/church/pastors-or-leadership/christianity-questions-answers/what-gives-christmas-its-meaning.html",
+      "publishedAt": "2026-12-24T05:45:00.000Z",
+      "expiresAt": "2027-01-07T18:31:33.183Z",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "feedId": "crosswalk",
+      "imageUrl": "https://i.swncdn.com/media/970w/via/16818-gettyimages-1243063176-jchizhe.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.crosswalk.com/church/pastors-or-leadership/christianity-questions-answers/what-gives-christmas-its-meaning.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-37c666ca2472",
+      "hook": "Christmas Carols, Their History, and Why to Share it with Your Kids",
+      "title": "Christmas Carols, Their History, and Why to Share it with Your Kids",
+      "lesson": "Christmas Carols, Their History, and Why to Share it with Your Kids",
+      "source": "Crosswalk",
+      "sourceUrl": "https://www.crosswalk.com/family/parenting/christmas-carols-their-history-and-why-to-share-it-with-your-kids.html",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "expiresAt": "2027-01-07T18:31:33.183Z",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "feedId": "crosswalk",
+      "imageUrl": "https://i.swncdn.com/media/970w/via/16687-gettyimages-478837367-mkucova.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.crosswalk.com/family/parenting/christmas-carols-their-history-and-why-to-share-it-with-your-kids.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-74afc7a3001b",
+      "hook": "9 Things to Know about the First Christmas",
+      "title": "9 Things to Know about the First Christmas",
+      "lesson": "9 Things to Know about the First Christmas",
+      "source": "Crosswalk",
+      "sourceUrl": "https://www.crosswalk.com/special-coverage/christmas-and-advent/things-to-know-about-the-first-christmas.html",
+      "publishedAt": "2026-12-24T05:43:00.000Z",
+      "expiresAt": "2027-01-07T18:31:33.183Z",
+      "topicIds": [
+        "mental-models",
+        "current-events"
+      ],
+      "feedId": "crosswalk",
+      "imageUrl": "https://i.swncdn.com/media/970w/via/17306-christmas-ornaments-robert-thiemann-unsplash.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.crosswalk.com/special-coverage/christmas-and-advent/things-to-know-about-the-first-christmas.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-1bb1b5926554",
+      "hook": "Emirati royal pulls out of Trump crypto-venture World Liberty Financial",
+      "title": "Emirati royal pulls out of Trump crypto-venture World Liberty Financial",
+      "lesson": "The United Arab Emirates' so-called \"spy sheikh\" has pulled out of President Trump's cryptocurrency company ahead of anticipated investigations by congressional",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/business-emirati-royal-pulls-out-trump-crypto-venture-world-liberty-financial",
+      "publishedAt": "2026-12-24T04:10:28.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/2026-12/screenshot-2026-12-23-211109.png",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/business-emirati-royal-pulls-out-trump-crypto-venture-world-liberty-financial"
+        }
+      ]
+    },
+    {
+      "id": "rss-4402be08f32d",
+      "hook": "Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic…",
+      "title": "Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "lesson": "The 49% stake in World Liberty is donated to trust overseen by former Democratic senator from Iowa",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/business-emirati-royal-exits-trump-crypto-venture-ahead-looming-democratic-probes",
+      "publishedAt": "2026-12-24T04:10:26.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/business-emirati-royal-exits-trump-crypto-venture-ahead-looming-democratic-probes"
+        }
+      ]
+    },
+    {
+      "id": "rss-030d0eec78ef",
+      "hook": "UAE investors are pulling stake in Trump family-linked crypto firm",
+      "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+      "lesson": "The United Arab Emirates said on Wednesday that investors tied to the country's ruling family are pulling their investment in the Trump family's crypto firm World Liberty Financial as Democrats prepare for more oversight of the president's",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/business-uae-investors-are-pulling-stake-trump-family-linked-crypto-firm",
+      "publishedAt": "2026-12-24T04:10:25.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/business-uae-investors-are-pulling-stake-trump-family-linked-crypto-firm"
+        }
+      ]
+    },
+    {
+      "id": "rss-a8907842d422",
+      "hook": "The Traditions We Keep",
+      "title": "The Traditions We Keep",
+      "lesson": "As the years pass and our family gatherings change, I reflect on the people who made the holidays special and what it means to carry on their",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/culture/the-traditions-we-keep/",
+      "publishedAt": "2026-12-24T03:56:29.000Z",
+      "expiresAt": "2027-01-07T18:31:34.431Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/23/AdobeStock_1055486033.jpeg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/culture/the-traditions-we-keep/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7ed402300a36",
+      "hook": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "lesson": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+      "source": "BBC Politics",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T01:50:32.000Z",
+      "expiresAt": "2026-12-27T18:31:31.984Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "bbc-politics",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-b657d2902c9a",
+      "hook": "Fred Taylor on Joe Brady: \"You didn't let Cook cook\"",
+      "title": "Fred Taylor on Joe Brady: \"You didn't let Cook cook\"",
+      "lesson": "Fred Taylor couldn't sleep after the Bills called that quarterback sneak again instead of handing it to James Cook: \"If you ask Beyoncé which way they running it, she gonna say to the left, to the left.\" Full episode on the channel. #NFL #Bills #JamesCook",
+      "source": "The Pivot Podcast · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/4JIt3fmPplY",
+      "publishedAt": "2026-12-24T01:00:22.000Z",
+      "expiresAt": "2027-01-07T18:31:55.452Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/4JIt3fmPplY/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/4JIt3fmPplY"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-22f0bf2bfc09",
+      "hook": "Lizzo Reveals She Underwent Hair Transplant After Struggling With…",
+      "title": "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
+      "lesson": "The singer opened up about her experience with hair loss.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/",
+      "publishedAt": "2026-12-24T00:40:51.000Z",
+      "expiresAt": "2027-01-07T18:31:34.602Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://www.billboard.com/wp-content/uploads/2026/12/P1186FBC-e1797639971336.jpg?w=237&h=147&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/"
+        }
+      ]
+    },
+    {
+      "id": "rss-9229ba236268",
+      "hook": "I Was Supposed to Be Taking a Break From Building 😂",
+      "title": "I Was Supposed to Be Taking a Break From Building 😂",
+      "lesson": "One Christmas train turned into three. Then I built a track up in our loft. That first test run showed me where I needed a little more wood.",
+      "source": "Raven Rock Homestead",
+      "sourceUrl": "https://www.youtube.com/shorts/2QgIEco6V5I",
+      "publishedAt": "2026-12-24T00:30:36.000Z",
+      "expiresAt": "2027-01-07T18:31:58.308Z",
+      "topicIds": [
+        "mental-models",
+        "building-products"
+      ],
+      "feedId": "yt-raven-rock-homestead",
+      "imageUrl": "https://i3.ytimg.com/vi/2QgIEco6V5I/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/shorts/2QgIEco6V5I"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@RavenRockHomestead"
+        }
+      ]
+    },
+    {
+      "id": "rss-8656ccc512c1",
+      "hook": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take…",
+      "title": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
+      "lesson": "The Grand Theft Auto VI: The Album track reached No. 61 on the Billboard Hot 100.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/",
+      "publishedAt": "2026-12-24T00:23:53.000Z",
+      "expiresAt": "2027-01-07T18:31:34.602Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://www.billboard.com/wp-content/uploads/2025/11/diddy-fox-theatre-2021-billboard-1800.jpg?w=237&h=147&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/"
+        }
+      ]
+    },
+    {
+      "id": "rss-80b02fd33c09",
+      "hook": "PM Burnham gives Christmas message",
+      "title": "PM Burnham gives Christmas message",
+      "lesson": "British Prime Minister Andy Burnham gave his Christmas message on Wednesday from Your Place, a London-based homelessness charity, emphasizing the importance of helping others. \"Christianity teaches us that we should always make room for others in our lives,\" he said. \"It's that care for people that I believe should be",
+      "source": "C-SPAN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/D-GyqNgdtSw",
+      "publishedAt": "2026-12-24T00:15:23.000Z",
+      "expiresAt": "2026-12-27T18:32:02.216Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-cspan-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/D-GyqNgdtSw/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/D-GyqNgdtSw"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@CSPAN"
+        }
+      ]
+    },
+    {
+      "id": "rss-e88831446b58",
+      "hook": "Def Sec Hegseth serves Christmas meals to troops at base on…",
+      "title": "Def Sec Hegseth serves Christmas meals to troops at base on U.S.-Mexico border | Pres. Trump signs Farm Bill | Rep. Meng (D-NY) presents 'get home safe' agenda after subway beating death",
+      "lesson": "Defense Secretary Pete Hegseth serves Christmas meals to troops stationed at Fort Bliss, Texas who are part of the U.S.-Mexico border enforcement mission; United Nations Secretary General Antonio Gutteres makes an urgent year-end holiday appeal to 'choose peace' as he laments the number of wars still raging around the",
+      "source": "C-SPAN · Washington Today",
+      "sourceUrl": "https://traffic.megaphone.fm/CSPAN2169629146.mp3",
+      "publishedAt": "2026-12-24T00:07:00.000Z",
+      "expiresAt": "2026-12-27T18:31:33.667Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "cspan-washington-today",
+      "angles": [
+        {
+          "label": "Listen",
+          "url": "https://traffic.megaphone.fm/CSPAN2169629146.mp3"
+        },
+        {
+          "label": "Show page",
+          "url": "https://www.c-span.org/"
+        }
+      ]
+    },
+    {
+      "id": "rss-318a7c1e29e2",
+      "hook": "Meet The Kyles Sisters, The Creative Minds Behind Myth Lab Entertainment",
+      "title": "Meet The Kyles Sisters, The Creative Minds Behind Myth Lab Entertainment",
+      "lesson": "With their award-winning horror-comedy series Home for the Holidays, Kyra and Kozi are demonstrating the value of owning your intellectual",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/entertainment/the-kyles-sisters-myth-lab-entertainment/",
+      "publishedAt": "2026-12-23T23:56:03.000Z",
+      "expiresAt": "2027-01-07T18:31:34.431Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/23/KylesSister.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/entertainment/the-kyles-sisters-myth-lab-entertainment/"
+        }
+      ]
+    },
+    {
+      "id": "rss-81d26acf903b",
+      "hook": "Datasette Edit (Datasette Advent Day 23)",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "lesson": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "publishedAt": "2026-12-23T23:55:15.000Z",
+      "expiresAt": "2027-01-07T18:31:38.394Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting",
+        "rag-context"
+      ],
+      "feedId": "simon-willison",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a3fa751b7fc2",
+      "hook": "Red Cross HQ deal puts Trump's presidential library foundation in…",
+      "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+      "lesson": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for",
+      "source": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+      "publishedAt": "2026-12-23T23:36:02.000Z",
+      "expiresAt": "2026-12-27T18:31:30.600Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "npr-politics",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089965",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight"
+        }
+      ]
+    },
+    {
+      "id": "rss-b458a2d450bc",
+      "hook": "The Noah's Ark Situation Just Took A DARK Turn...",
+      "title": "The Noah's Ark Situation Just Took A DARK Turn...",
+      "lesson": "Check Out The Christmas Sale Here: https://blessgod.co/ The Noahs Ark Situation Just Took A DARK Turn... 🆓: Get my a FREE 60 Day Devotional Here: https://blessgod.co/pages/occupy-free 🙏: Check Out the Bless God Shop: http://blessgod.shop 👉 Free Discover Your Calling worksheet: https://blessgod.co/pages/calling 🆓:",
+      "source": "Ruslan KD",
+      "sourceUrl": "https://www.youtube.com/watch?v=4YG7cWMRVn0",
+      "publishedAt": "2026-12-23T23:30:13.000Z",
+      "expiresAt": "2027-01-07T18:31:57.019Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "yt-ruslan-kd",
+      "imageUrl": "https://i1.ytimg.com/vi/4YG7cWMRVn0/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=4YG7cWMRVn0"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@RuslanKD"
+        }
+      ]
+    },
+    {
+      "id": "rss-0d7bd663f3e7",
+      "hook": "Trump: \"We're gonna work with the Democrats\"",
+      "title": "Trump: \"We're gonna work with the Democrats\"",
+      "lesson": "President Trump said he would \"work with the Democrats\" during a signing ceremony for the 5-year Farm Bill on Wednesday. \"We're gonna get a lot of things done,\" remarked the President. \"I feel like I'm a ship standing alone in the ocean,\" he continued. \"I have the power of veto, so I could veto everything they do, but",
+      "source": "C-SPAN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/M4I-TK_nLFY",
+      "publishedAt": "2026-12-23T23:21:00.000Z",
+      "expiresAt": "2026-12-27T18:32:02.216Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-cspan-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/M4I-TK_nLFY/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/M4I-TK_nLFY"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@CSPAN"
+        }
+      ]
+    },
+    {
+      "id": "rss-fbea0d675288",
+      "hook": "Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital…",
+      "title": "Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital Archive & Merch: ‘This Was the Album I Was Destined to Make’",
+      "lesson": "Titled Seventy States, the digital archive features personal poems, old photographs and footage from the 2016 era.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/",
+      "publishedAt": "2026-12-23T23:16:13.000Z",
+      "expiresAt": "2027-01-07T18:31:34.602Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "imageUrl": "https://www.billboard.com/wp-content/uploads/2026/08/hayden-panettiere-solange-knowles-bring-it-on-billboard-1800.jpg?w=237&h=147&crop=1",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/"
+        }
+      ]
+    },
+    {
+      "id": "rss-e537e0796bef",
+      "hook": "How can I get out of the annual holiday gift exchange with my friends?",
+      "title": "How can I get out of the annual holiday gift exchange with my friends?",
+      "lesson": "How can I get out of the annual holiday gift exchange with my friends?",
+      "source": "MarketWatch · Bulletins",
+      "sourceUrl": "https://www.marketwatch.com/bulletins/redirect/go?g=d97c97c5-0eff-49ca-bd26-b22ae3ef6403&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-23T23:13:25.000Z",
+      "expiresAt": "2026-12-27T18:31:36.229Z",
+      "topicIds": [
+        "finance",
+        "current-events"
+      ],
+      "feedId": "marketwatch-bulletins",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=d97c97c5-0eff-49ca-bd26-b22ae3ef6403&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-0e5fd279ff97",
+      "hook": "Meek Mill Rejects Karma Claims Over Exposing Drake's Ghostwriter",
+      "title": "Meek Mill Rejects Karma Claims Over Exposing Drake's Ghostwriter",
+      "lesson": "Meek calls it propaganda. Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/meek-mill-denies-karma-exposing-quentin-miller-drake-ghostwriter/",
+      "publishedAt": "2026-12-23T22:25:28.000Z",
+      "expiresAt": "2027-01-07T18:31:34.925Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/12/attachment-meek-mill-quentin-miller-drake.jpg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/meek-mill-denies-karma-exposing-quentin-miller-drake-ghostwriter/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f1007becec1d",
+      "hook": "Sam Altman proposes a new federal agency, says AI safety ‘requires…",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "lesson": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "expiresAt": "2027-01-07T18:31:36.790Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d5f9b52c8f3c",
+      "hook": "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow…",
+      "title": "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
+      "lesson": "Free from creative boundaries, Mr. Rager dances into 2027, bringing old friends like Diplo and A-Trak along for the ride.",
+      "source": "Billboard R&B/Hip-Hop",
+      "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/kid-cudi-visions-in-the-night-dance-album-ye-movies-1236409845/",
+      "publishedAt": "2026-12-23T22:13:04.000Z",
+      "expiresAt": "2027-01-07T18:31:34.602Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "billboard-rb-hip-hop",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.billboard.com/music/rb-hip-hop/kid-cudi-visions-in-the-night-dance-album-ye-movies-1236409845/"
+        }
+      ]
+    },
+    {
+      "id": "rss-de790299c7d1",
+      "hook": "‘RHONY’ Star Sai De Silva On Bottling Her Mom’s Memory, Being A…",
+      "title": "‘RHONY’ Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance ‘Snob’ And What NYC Smells Like",
+      "lesson": "PS, Never Forgotten may be the New York native's first foray into fragrance-making, but she's certainly not new to the world of signature",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/beauty/sai-de-silva-perfume/",
+      "publishedAt": "2026-12-23T21:44:17.000Z",
+      "expiresAt": "2027-01-07T18:31:34.431Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2026/12/23/870ed7b0-faa3-43cc-a295-cdd0e40a71da.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/beauty/sai-de-silva-perfume/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3f23d3b3dacb",
+      "hook": "The Ideal Winter Skincare Routine– According To A Leading Esthetician",
+      "title": "The Ideal Winter Skincare Routine– According To A Leading Esthetician",
+      "lesson": "Esthetician Samantha Mims walks us through her go-to winter skincare tips for hydrated, glowing skin all season long.",
+      "source": "Essence",
+      "sourceUrl": "https://www.essence.com/beauty/ideal-winter-skincare-steps/",
+      "publishedAt": "2026-12-23T21:20:14.000Z",
+      "expiresAt": "2027-01-07T18:31:34.431Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "essence",
+      "imageUrl": "https://media.essence.com/essence_pubp/uploads/2023/12/06/Image-3-essence-Cropped-scaled-1.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.essence.com/beauty/ideal-winter-skincare-steps/"
+        }
+      ]
+    },
+    {
+      "id": "rss-20cda4128512",
+      "hook": "New York doctor fired amid allegations of prescribing medications to…",
+      "title": "New York doctor fired amid allegations of prescribing medications to pregnant patients without disclosing potential risks",
+      "lesson": "Dozens of pregnant patients, most of them women of color, were allegedly prescribed medications at a private New York City hospital, but there was no documented evidence they were informed of potential risks to their babies or themselves, according to New York officials. Dr. Daniel Martingano, a doctor at St. John's",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/healthcare-new-york-doctor-fired-amid-allegations-prescribing-medications-pregnant-patients-without-disclosing-potential-risks",
+      "publishedAt": "2026-12-23T21:03:25.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/healthcare-new-york-doctor-fired-amid-allegations-prescribing-medications-pregnant-patients-without-disclosing-potential-risks"
+        }
+      ]
+    },
+    {
+      "id": "rss-4ba4b620abef",
+      "hook": "NY hospital cited after doctor experiments on unsuspecting pregnant…",
+      "title": "NY hospital cited after doctor experiments on unsuspecting pregnant Black women",
+      "lesson": "A Queens hospital has been given a severe warning after it was discovered that a doctor performed unauthorized experimentation on majority Black, pregnant women. St. John's Episcopal Hospital in Rockaway, Queens, has been given an immediate jeopardy (IJ) citation, the most severe warning that can be given to a",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/healthcare-ny-hospital-cited-after-doctor-experiments-unsuspecting-pregnant-black-women",
+      "publishedAt": "2026-12-23T21:01:36.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/2026-12/1749500203-gettyimages-79394521-doctor-_1_.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/healthcare-ny-hospital-cited-after-doctor-experiments-unsuspecting-pregnant-black-women"
+        }
+      ]
+    },
+    {
+      "id": "rss-045f20b665fb",
+      "hook": "Deportees overpower ICE officers on plane in Ecuador in attempted…",
+      "title": "Deportees overpower ICE officers on plane in Ecuador in attempted escape: Report",
+      "lesson": "About half of 76 deportees on a plane bound for Chile and Argentina overpowered the federal immigration officers and private security guards while they were stuck in Ecuador for 21 hours earlier this month, according to a New York Times report. The Chilean and Argentine nationals were aboard a second flight back to",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/immigration-deportees-overpower-ice-officers-plane-ecuador-attempted-escape-report",
+      "publishedAt": "2026-12-23T20:51:35.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/immigration-deportees-overpower-ice-officers-plane-ecuador-attempted-escape-report"
+        }
+      ]
+    },
+    {
+      "id": "rss-4975f6c6e348",
+      "hook": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
+      "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
+      "lesson": "After months in immigration detention, many of the Argentines and Chileans on the deportation flight wanted only one thing: to get home. Instead, they were trapped inside a plane on the tarmac in Ecuador without explanation and short of their destination. Two weeks earlier, dozens of the same passengers had spent 28",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/immigration-stranded-tarmac-deportees-overpower-guards-and-jump-out-plane",
+      "publishedAt": "2026-12-23T20:51:35.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/immigration-stranded-tarmac-deportees-overpower-guards-and-jump-out-plane"
+        }
+      ]
+    },
+    {
+      "id": "rss-32ef7d138150",
+      "hook": "38 deportees jump from stranded ICE flight in Ecuador, agency says",
+      "title": "38 deportees jump from stranded ICE flight in Ecuador, agency says",
+      "lesson": "Over three dozen Chilean and Argentine deportees leaped from an Immigration and Customs Enforcement charter flight stranded on a tarmac in Ecuador earlier this month after shackled passengers confronted guards and forced open an exit door, according to ICE and passengers. The episode was the second failed deportation",
+      "source": "AllSides",
+      "sourceUrl": "https://www.allsides.com/news/2026-12-23-0800/immigration-38-deportees-jump-stranded-ice-flight-ecuador-agency-says",
+      "publishedAt": "2026-12-23T20:51:35.000Z",
+      "expiresAt": "2026-12-27T18:31:30.111Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "allsides",
+      "imageUrl": "https://img.allsides.com/sites/default/files/2026-12/immigration_asylum_00103_s878x586.jpg",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.allsides.com/news/2026-12-23-0800/immigration-38-deportees-jump-stranded-ice-flight-ecuador-agency-says"
+        }
+      ]
+    },
+    {
+      "id": "rss-e7ad7a45995f",
+      "hook": "Holiday Fireplace with dots",
+      "title": "Holiday Fireplace with dots",
+      "lesson": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+      "source": "OpenAI · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "publishedAt": "2026-12-23T20:25:21.000Z",
+      "expiresAt": "2027-01-07T18:31:45.060Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai",
+      "imageUrl": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-3d57ec7ca264",
+      "hook": "Hegseth addresses Ft. Bliss troops, serves Christmas meal",
+      "title": "Hegseth addresses Ft. Bliss troops, serves Christmas meal",
+      "lesson": "Defense Secretary Pete Hegseth visited Fort Bliss in El Paso, Texas, on Wednesday to address troops who will be away from their families assisting southern border operations over the holidays, and took time to \"carve the roast beast.\" \"This Christmas, I thought, 'Where better to go than to come on down and hang out",
+      "source": "C-SPAN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/gy4YHWDAxPY",
+      "publishedAt": "2026-12-23T20:11:24.000Z",
+      "expiresAt": "2026-12-27T18:32:02.216Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-cspan-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/gy4YHWDAxPY/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/gy4YHWDAxPY"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@CSPAN"
+        }
+      ]
+    },
+    {
+      "id": "rss-b8d4aa4dce12",
+      "hook": "Mamdani mourns Liang & Frimpong amid holidays",
+      "title": "Mamdani mourns Liang & Frimpong amid holidays",
+      "lesson": "NYC Mayor Zohran Mamdani (D) mourned the deaths of Jacky Liang and Javits Frimpong during a press conference on public safety policies Wednesday. \"This week, as we mark the holidays as a city, we do so amidst grief.\" Jacky Liang was a 42-year-old chef who had immigrated from China and was killed in an attack on the",
+      "source": "C-SPAN · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/vA6_wZUirIk",
+      "publishedAt": "2026-12-23T20:01:18.000Z",
+      "expiresAt": "2026-12-27T18:32:02.216Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-cspan-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/vA6_wZUirIk/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/vA6_wZUirIk"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@CSPAN"
+        }
+      ]
+    },
+    {
+      "id": "rss-56f0894d5e5a",
+      "hook": "Open Source for Cyber Defense. 🦾",
+      "title": "Open Source for Cyber Defense. 🦾",
+      "lesson": "Open Source for Cyber Defense. 🦾",
+      "source": "NVIDIA Developer · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/UN-adq4Lj9E",
+      "publishedAt": "2026-12-23T20:00:29.000Z",
+      "expiresAt": "2027-01-07T18:31:48.183Z",
+      "topicIds": [
+        "ai-agents",
+        "rag-context"
+      ],
+      "feedId": "yt-nvidia-dev-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/UN-adq4Lj9E/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/UN-adq4Lj9E"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@NVIDIADeveloper"
+        }
+      ]
+    },
+    {
+      "id": "rss-5803243f7123",
+      "hook": "Trump SLIPS as GOP Senators Seriously Consider Impeachment and…",
+      "title": "Trump SLIPS as GOP Senators Seriously Consider Impeachment and Removal in Next Congress!",
+      "lesson": "Subscribe: https://www.youtube.com/@LegalAFMTN?sub_confirmation=1 Become a member of Legal AF YouTube community: https://www.youtube.com/channel/UCJgZJZZbnLFPr5GJdCuIwpA/join Become a member of the Legal AF Substack: https://michaelpopok.substack.com/20off Follow Legal AF on Bluesky:",
+      "source": "Legal AF · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/3h43GrXHs0I",
+      "publishedAt": "2026-12-23T20:00:23.000Z",
+      "expiresAt": "2026-12-27T18:32:11.028Z",
+      "topicIds": [
+        "politics",
+        "current-events"
+      ],
+      "feedId": "yt-legal-af-mtn-shorts",
+      "imageUrl": "https://i4.ytimg.com/vi/3h43GrXHs0I/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/3h43GrXHs0I"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@LegalAFMTN"
+        }
+      ]
+    },
+    {
+      "id": "rss-b655888c8d22",
+      "hook": "Nick Cannon Reveals the True Cost of Supporting His 12 Kids",
+      "title": "Nick Cannon Reveals the True Cost of Supporting His 12 Kids",
+      "lesson": "Whoa! Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/nick-cannon-costs-support-12-kids/",
+      "publishedAt": "2026-12-23T19:58:53.000Z",
+      "expiresAt": "2027-01-07T18:31:34.925Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/12/attachment-nick-cannon-cost-12-kids.jpg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/nick-cannon-costs-support-12-kids/"
+        }
+      ]
+    },
+    {
+      "id": "rss-8fb5b8ceba20",
+      "hook": "Fredo Bang Challenges Court Order to Testify in YNW Melly Retrial",
+      "title": "Fredo Bang Challenges Court Order to Testify in YNW Melly Retrial",
+      "lesson": "His legal team argues that prosecutors are attempting to get around a previous ruling. Continue reading…",
+      "source": "XXL",
+      "sourceUrl": "https://www.xxlmag.com/fredo-bang-challenges-court-order-testify-ynw-melly-trial/",
+      "publishedAt": "2026-12-23T19:41:41.000Z",
+      "expiresAt": "2027-01-07T18:31:34.925Z",
+      "topicIds": [
+        "current-events"
+      ],
+      "feedId": "xxl",
+      "imageUrl": "https://townsquare.media/site/812/files/2026/12/attachment-fredo-bang-ynw-melly-retrial-1.jpeg?format=natural",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.xxlmag.com/fredo-bang-challenges-court-order-testify-ynw-melly-trial/"
+        }
+      ]
+    },
+    {
+      "id": "rss-361d60361c79",
+      "hook": "What did you ship in 2026 that you’re most proud of?",
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "lesson": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than",
+      "source": "OpenAI · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+      "publishedAt": "2026-12-23T19:01:17.000Z",
+      "expiresAt": "2027-01-07T18:31:45.060Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-openai-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/HW7Z91FmVYU/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/HW7Z91FmVYU"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "rss-44dd2315df55",
+      "hook": "What's the most unhinged thing you sincerely believe?",
+      "title": "What's the most unhinged thing you sincerely believe?",
+      "lesson": "For poet and lawyer Reginald Dwayne Betts, optimism allows him to dream big. “I really believe that you find what you look for,” said Betts. As the founder of Freedom Reads, an organization that builds libraries within prisons, Betts’ optimism is a lifeline for himself, and those he helps. Find “It’s Been a Minute”",
+      "source": "NPR Podcasts · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/904pLCPStyo",
+      "publishedAt": "2026-12-23T19:00:20.000Z",
+      "expiresAt": "2026-12-27T18:32:02.790Z",
+      "topicIds": [
+        "current-events",
+        "politics"
+      ],
+      "feedId": "yt-npr-podcasts-shorts",
+      "imageUrl": "https://i2.ytimg.com/vi/904pLCPStyo/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/904pLCPStyo"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@nprpodcasts"
+        }
+      ]
+    },
+    {
       "id": "rss-8ad5fed32f44",
       "hook": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "lesson": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier",
+      "lesson": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier",
       "source": "TechCrunch · AI",
       "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -45,181 +3168,6 @@
         {
           "label": "Full story",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-        }
-      ]
-    },
-    {
-      "id": "rss-5737d9a2abae",
-      "hook": "Jesse Jackson's Run for the Presidency (1984)",
-      "title": "Jesse Jackson's Run for the Presidency (1984)",
-      "lesson": "Jesse Jackson's Run for the Presidency (1984) — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=KLVaqE3J5Uk",
-      "publishedAt": "2026-12-23T18:50:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/KLVaqE3J5Uk/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBdz23rtk8Wstnw_G2lqwBnGbm1RQ",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=KLVaqE3J5Uk"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-2ff695b23ce5",
-      "hook": "The Double V Campaign of World War II",
-      "title": "The Double V Campaign of World War II",
-      "lesson": "The Double V Campaign of World War II — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=OAPLbfnbKE4",
-      "publishedAt": "2026-12-23T18:49:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/OAPLbfnbKE4/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBzcxzlTKdlShW6qh2krnHMSR3bgQ",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=OAPLbfnbKE4"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-07a2545f6641",
-      "hook": "Affirmative Action",
-      "title": "Affirmative Action",
-      "lesson": "Affirmative Action — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=9Pcm00E-DEM",
-      "publishedAt": "2026-12-23T18:48:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/9Pcm00E-DEM/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCQDwvDcoGIR-N5Kq4B26qFWiHJEg",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=9Pcm00E-DEM"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-7d23854e1ef3",
-      "hook": "Poor People's Campaign",
-      "title": "Poor People's Campaign",
-      "lesson": "Poor People's Campaign — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=iaLTPMKoxCQ",
-      "publishedAt": "2026-12-23T18:47:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/iaLTPMKoxCQ/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBiwsIt1qnNbi6I0xby7TSFXv40gA",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=iaLTPMKoxCQ"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-855ed35802e9",
-      "hook": "Congressional Black Caucus",
-      "title": "Congressional Black Caucus",
-      "lesson": "Congressional Black Caucus — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=YplgmsZpx4o",
-      "publishedAt": "2026-12-23T18:46:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/YplgmsZpx4o/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBOvCN0H2tYgYy2wS49QJROME4g3Q",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=YplgmsZpx4o"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-160511056e90",
-      "hook": "Father Divine",
-      "title": "Father Divine",
-      "lesson": "Father Divine — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=1Vqwu4lL8B8",
-      "publishedAt": "2026-12-23T18:45:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/1Vqwu4lL8B8/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLARIJMHI0a89De8y3a3IDKaP1rJ7A",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=1Vqwu4lL8B8"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
-        }
-      ]
-    },
-    {
-      "id": "rss-59baf01f2708",
-      "hook": "Elite Black Public High Schools",
-      "title": "Elite Black Public High Schools",
-      "lesson": "Elite Black Public High Schools — a short episode from Black History in Two Minutes. Watch, then keep one detail that complicates the usual textbook version.",
-      "source": "Black History in Two Minutes",
-      "sourceUrl": "https://www.youtube.com/watch?v=O7NFQs5CR1U",
-      "publishedAt": "2026-12-23T18:44:55.871Z",
-      "expiresAt": "2026-12-29T17:48:54.964Z",
-      "topicIds": [
-        "history"
-      ],
-      "feedId": "yt-black-history-two-min",
-      "imageUrl": "https://i.ytimg.com/vi/O7NFQs5CR1U/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBQZQrWYHy4NqPmlluYok17DprVLA",
-      "angles": [
-        {
-          "label": "Watch",
-          "url": "https://www.youtube.com/watch?v=O7NFQs5CR1U"
-        },
-        {
-          "label": "Channel",
-          "url": "https://www.youtube.com/@BlackHistoryinTwoMinutes"
         }
       ]
     },
@@ -297,6 +3245,33 @@
       "sourceUrl": "https://www.youtube.com/shorts/21y4a8esNkc",
       "publishedAt": "2026-12-23T18:31:28.000Z",
       "expiresAt": "2027-01-06T18:51:57.148Z",
+      "topicIds": [
+        "sports-biz",
+        "football-film",
+        "current-events"
+      ],
+      "feedId": "yt-raw-room-shorts",
+      "imageUrl": "https://i3.ytimg.com/vi/21y4a8esNkc/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/21y4a8esNkc"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@raw__room"
+        }
+      ]
+    },
+    {
+      "id": "rss-3188e339d0ce",
+      "hook": "LOL NFL Vets Go CRAZY At TNA International Champ AJ Francis WINNING…",
+      "title": "LOL NFL Vets Go CRAZY At TNA International Champ AJ Francis WINNING THE BELT #tna #shorts",
+      "lesson": "TNA International Champion AJ Francis, aka Top Dolla, tells NFL veteran cornerback Jalen Collins and former Eagles and Chargers offensive lineman King Dunlap about earning the championship belt and breaks down his title match against Jason Hotch as the guys go crazy over the wild moves in the ring. Full Raw Room",
+      "source": "Raw Room · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/21y4a8esNkc",
+      "publishedAt": "2026-12-23T18:31:28.000Z",
+      "expiresAt": "2027-01-07T18:31:59.441Z",
       "topicIds": [
         "sports-biz",
         "football-film",
@@ -473,6 +3448,28 @@
         {
           "label": "Full story",
           "url": "https://www.marketwatch.com/bulletins/redirect/go?g=61fc0e4a-0a12-4be3-bc10-dcd027ffcec7&mod=mw_rss_bulletins"
+        }
+      ]
+    },
+    {
+      "id": "rss-8a68b83bb332",
+      "hook": "Palo Alto Networks to acquire Terra Security to tackle AI security…",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "lesson": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "source": "TechCrunch · AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "expiresAt": "2027-01-07T18:31:36.790Z",
+      "topicIds": [
+        "ai-agents",
+        "current-events",
+        "building-products"
+      ],
+      "feedId": "techcrunch-ai",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
         }
       ]
     },
@@ -2170,6 +5167,27 @@
       ]
     },
     {
+      "id": "rss-47107927001e",
+      "hook": "Rowan Williams faces backlash over criticism of JK Rowling",
+      "title": "Rowan Williams faces backlash over criticism of JK Rowling",
+      "lesson": "The former Archbishop of Canterbury has been accused of failing to appreciate the concerns of women in the debate over transgender",
+      "source": "Christian Today",
+      "sourceUrl": "https://www.christiantoday.com/news/rowan-williams-faces-backlash-over-criticism-of-jk-rowling",
+      "publishedAt": "2026-12-23T13:33:00.000Z",
+      "expiresAt": "2027-01-07T18:31:32.871Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christian-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christiantoday.com/news/rowan-williams-faces-backlash-over-criticism-of-jk-rowling"
+        }
+      ]
+    },
+    {
       "id": "rss-37135a2cc6b9",
       "hook": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
       "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
@@ -2243,6 +5261,27 @@
       ]
     },
     {
+      "id": "rss-4cc01c6dea26",
+      "hook": "From Bethlehem to Egypt: the biblical place names hiding in the…",
+      "title": "From Bethlehem to Egypt: the biblical place names hiding in the British countryside",
+      "lesson": "You can visit Palestine, journey from Nazareth to Bethlehem and then escape to Egypt, all without leaving Britain.",
+      "source": "Christian Today",
+      "sourceUrl": "https://www.christiantoday.com/news/from-bethlehem-to-egypt-the-biblical-place-names-hiding-in-the-british-countryside",
+      "publishedAt": "2026-12-23T13:10:00.000Z",
+      "expiresAt": "2027-01-07T18:31:32.871Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christian-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christiantoday.com/news/from-bethlehem-to-egypt-the-biblical-place-names-hiding-in-the-british-countryside"
+        }
+      ]
+    },
+    {
       "id": "rss-d80f7cc401d9",
       "hook": "Solange Launches ‘A Seat at the Table’ 10th Anniversary Site…",
       "title": "Solange Launches ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
@@ -2259,6 +5298,27 @@
         {
           "label": "Full story",
           "url": "https://www.vibe.com/music/music-news/solange-seat-at-the-table-anniversary-reissues-charity-1235208646/"
+        }
+      ]
+    },
+    {
+      "id": "rss-5243c6032d34",
+      "hook": "Islamic State militants deliberately targeting Christians in Mozambique",
+      "title": "Islamic State militants deliberately targeting Christians in Mozambique",
+      "lesson": "Church leaders have appealed for peace ahead of Christmas amid growing concerns over the targeting of Christian communities by Islamist extremists across",
+      "source": "Christian Today",
+      "sourceUrl": "https://www.christiantoday.com/news/islamic-state-militants-deliberately-targeting-christians-in-mozambique",
+      "publishedAt": "2026-12-23T12:59:00.000Z",
+      "expiresAt": "2027-01-07T18:31:32.871Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christian-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christiantoday.com/news/islamic-state-militants-deliberately-targeting-christians-in-mozambique"
         }
       ]
     },
@@ -2367,19 +5427,61 @@
       ]
     },
     {
+      "id": "rss-e13b8f106c2a",
+      "hook": "The humble origins of ‘Silent Night’",
+      "title": "The humble origins of ‘Silent Night’",
+      "lesson": "Musicologist Sarah Eyerly explores how a Christmas carol born out of war, poverty and famine in a small Austrian town became a universal song of peace and",
+      "source": "Christian Today",
+      "sourceUrl": "https://www.christiantoday.com/news/the-humble-origins-of-silent-night",
+      "publishedAt": "2026-12-23T12:10:00.000Z",
+      "expiresAt": "2027-01-07T18:31:32.871Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christian-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christiantoday.com/news/the-humble-origins-of-silent-night"
+        }
+      ]
+    },
+    {
+      "id": "rss-225abb79bfc6",
+      "hook": "ECHR rules against Turkey in historic church property case",
+      "title": "ECHR rules against Turkey in historic church property case",
+      "lesson": "Turkey is bound by ECHR rulings as a member of the Council of Europe, but it has ignored at least one past judgment.",
+      "source": "Christian Today",
+      "sourceUrl": "https://www.christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case",
+      "publishedAt": "2026-12-23T11:52:00.000Z",
+      "expiresAt": "2027-01-07T18:31:32.871Z",
+      "topicIds": [
+        "current-events",
+        "mental-models"
+      ],
+      "feedId": "christian-today",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://www.christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case"
+        }
+      ]
+    },
+    {
       "id": "rss-d38c3b7ee1e4",
       "hook": "Groups raise concerns about Trump's plan to sell Red Cross building…",
       "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
       "lesson": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal",
-      "source": "Morning Edition",
+      "source": "NPR Politics",
       "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
       "publishedAt": "2026-12-23T11:41:50.000Z",
       "expiresAt": "2026-12-26T18:51:43.685Z",
       "topicIds": [
-        "current-events",
-        "politics"
+        "politics",
+        "current-events"
       ],
-      "feedId": "npr-morning-edition",
+      "feedId": "npr-politics",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088918",
       "angles": [
         {
@@ -2393,15 +5495,15 @@
       "hook": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell…",
       "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
       "lesson": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington",
-      "source": "Morning Edition",
+      "source": "NPR Politics",
       "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
       "publishedAt": "2026-12-23T11:41:43.000Z",
       "expiresAt": "2026-12-26T18:51:43.685Z",
       "topicIds": [
-        "current-events",
-        "politics"
+        "politics",
+        "current-events"
       ],
-      "feedId": "npr-morning-edition",
+      "feedId": "npr-politics",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088890",
       "angles": [
         {
@@ -2787,7 +5889,7 @@
       "id": "rss-bbe2fc83fc67",
       "hook": "Christianity Today in 2026",
       "title": "Christianity Today in 2026",
-      "lesson": "In this series, we’ve curated several categories of CT articles that we think are worth returning to. Browse our lists of 2026’s big stories, book reviews, podcasts, obituaries, testimonies, and more. You can also catch up on this year’s top 10 discoveries in biblical archeology, along with our most-read stories of",
+      "lesson": "In this series, we’ve curated several categories of CT articles that we think are worth returning to. Browse our lists of 2026’s big stories, reviews, podcasts, obituaries, testimonies, and more. You can also catch up on this year’s top 10 discoveries in biblical archeology, along with our most-read stories of the",
       "source": "Christianity Today",
       "sourceUrl": "https://www.christianitytoday.com/2026/12/christianity-today-in-2026-list/",
       "publishedAt": "2026-12-23T09:00:00.000Z",
@@ -2930,6 +6032,33 @@
         {
           "label": "Watch Short",
           "url": "https://www.youtube.com/shorts/MSyrdtruS08"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@thepivotpodcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-c5978fe6912e",
+      "hook": "Channing Crowder gives Fernando Mendoza the worst pep talk",
+      "title": "Channing Crowder gives Fernando Mendoza the worst pep talk",
+      "lesson": "Channing Crowder tries to lift up Raiders rookie quarterback Fernando Mendoza after his long touchdown run: \"Don't let them call you Bambi.\" Then he hears Mendoza's press conference: \"Hey, brother, what the hell are you talking about?\" Full episode on the channel. #NFL #Raiders #FernandoMendoza",
+      "source": "The Pivot Podcast · Shorts",
+      "sourceUrl": "https://www.youtube.com/shorts/PS-MkOyA0Qg",
+      "publishedAt": "2026-12-23T02:05:15.000Z",
+      "expiresAt": "2027-01-07T18:31:55.452Z",
+      "topicIds": [
+        "sports-biz",
+        "nba-analytics",
+        "football-film"
+      ],
+      "feedId": "yt-the-pivot-shorts",
+      "imageUrl": "https://i1.ytimg.com/vi/PS-MkOyA0Qg/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch Short",
+          "url": "https://www.youtube.com/shorts/PS-MkOyA0Qg"
         },
         {
           "label": "Channel",
@@ -3092,6 +6221,27 @@
         {
           "label": "Full story",
           "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    },
+    {
+      "id": "rss-1a4dce01745d",
+      "hook": "A Sonnet for Another Machine",
+      "title": "A Sonnet for Another Machine",
+      "lesson": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and",
+      "source": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "expiresAt": "2027-01-07T18:31:37.153Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "openai-news",
+      "angles": [
+        {
+          "label": "Full story",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         }
       ]
     },
@@ -4106,6 +7256,32 @@
       ]
     },
     {
+      "id": "rss-c72a42538758",
+      "hook": "We Turned Our Pole Barn Home Into a Christmas Wonderland!",
+      "title": "We Turned Our Pole Barn Home Into a Christmas Wonderland!",
+      "lesson": "We turned our DIY pole barn home into a cozy Christmas wonderland—with three Christmas trains, an overhead loft train track AC built with his drill, LouLou’s coffee table Christmas village, homemade sugar cookies, and decorations we’ve carried since our first Christmas in the RV. 😂❤️ AC wanted one little train to go",
+      "source": "Raven Rock Homestead",
+      "sourceUrl": "https://www.youtube.com/watch?v=ORQJhRZOCEI",
+      "publishedAt": "2026-12-22T18:30:17.000Z",
+      "expiresAt": "2027-01-07T18:31:58.308Z",
+      "topicIds": [
+        "mental-models",
+        "building-products"
+      ],
+      "feedId": "yt-raven-rock-homestead",
+      "imageUrl": "https://i4.ytimg.com/vi/ORQJhRZOCEI/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=ORQJhRZOCEI"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@RavenRockHomestead"
+        }
+      ]
+    },
+    {
       "id": "rss-a29c31feb0bd",
       "hook": "France’s Macron proposes new multinational force in Lebanon",
       "title": "France’s Macron proposes new multinational force in Lebanon",
@@ -4580,6 +7756,32 @@
       ]
     },
     {
+      "id": "rss-d9e18719787d",
+      "hook": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+      "lesson": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 We would like to thank our generous Patreon",
+      "source": "Two Minute Papers",
+      "sourceUrl": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "publishedAt": "2026-12-22T17:09:08.000Z",
+      "expiresAt": "2027-01-07T18:31:39.990Z",
+      "topicIds": [
+        "ai-agents",
+        "llms-prompting"
+      ],
+      "feedId": "yt-two-minute-papers",
+      "imageUrl": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@TwoMinutePapers"
+        }
+      ]
+    },
+    {
       "id": "rss-ddd5e165961b",
       "hook": "Israeli attacks kill five Palestinians across Gaza",
       "title": "Israeli attacks kill five Palestinians across Gaza",
@@ -4610,7 +7812,7 @@
       "hook": "Channing Crowder on the Cowboys: \"Give it away, trade it in\"",
       "title": "Channing Crowder on the Cowboys: \"Give it away, trade it in\"",
       "lesson": "Channing Crowder on Dallas: \"I don't even like watching them play no more, man.\" Then he breaks the rules of Buy or Sell, and Ryan Clark tells him that's not how it works. Full episode on the channel. #NFL #Cowboys #ChanningCrowder",
-      "source": "The Pivot Podcast · Shorts",
+      "source": "The Pivot Podcast",
       "sourceUrl": "https://www.youtube.com/shorts/ZfopYuqog1c",
       "publishedAt": "2026-12-22T17:00:37.000Z",
       "expiresAt": "2027-01-05T18:59:39.924Z",
@@ -4619,11 +7821,11 @@
         "nba-analytics",
         "football-film"
       ],
-      "feedId": "yt-the-pivot-shorts",
+      "feedId": "yt-the-pivot",
       "imageUrl": "https://i3.ytimg.com/vi/ZfopYuqog1c/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/ZfopYuqog1c"
         },
         {
@@ -6009,7 +9211,7 @@
       "hook": "Ryan Clark on Bryce Young being worth every penny he’s about to make…",
       "title": "Ryan Clark on Bryce Young being worth every penny he’s about to make this year",
       "lesson": "Ryan Clark breaks down Bryce Young’s journey to NFC South Champion and Carolina Panthers offense is rolling #nfl #football",
-      "source": "The Pivot Podcast · Shorts",
+      "source": "The Pivot Podcast",
       "sourceUrl": "https://www.youtube.com/shorts/SR9HmB_jDGM",
       "publishedAt": "2026-12-22T11:31:37.000Z",
       "expiresAt": "2027-01-05T18:59:39.924Z",
@@ -6018,11 +9220,11 @@
         "nba-analytics",
         "football-film"
       ],
-      "feedId": "yt-the-pivot-shorts",
+      "feedId": "yt-the-pivot",
       "imageUrl": "https://i4.ytimg.com/vi/SR9HmB_jDGM/hqdefault.jpg",
       "angles": [
         {
-          "label": "Watch Short",
+          "label": "Watch",
           "url": "https://www.youtube.com/shorts/SR9HmB_jDGM"
         },
         {
@@ -32671,6 +35873,32 @@
       "sourceUrl": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
       "publishedAt": "2026-11-19T03:15:09.000Z",
       "expiresAt": "2027-01-05T18:59:26.247Z",
+      "topicIds": [
+        "ai-agents",
+        "mental-models"
+      ],
+      "feedId": "yt-lex-fridman",
+      "imageUrl": "https://i3.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
+      "angles": [
+        {
+          "label": "Watch",
+          "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14"
+        },
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@lexfridman"
+        }
+      ]
+    },
+    {
+      "id": "rss-22dd94d947c5",
+      "hook": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman…",
+      "title": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
+      "lesson": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps keep at-risk youth out of prison. Thank",
+      "source": "Lex Fridman",
+      "sourceUrl": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
+      "publishedAt": "2026-11-19T03:15:09.000Z",
+      "expiresAt": "2027-01-07T18:31:42.916Z",
       "topicIds": [
         "ai-agents",
         "mental-models"
